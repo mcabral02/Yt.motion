@@ -16,7 +16,7 @@ for i, l in enumerate(lines):
     for k in range(2):
         f = f'{out}/l{i:02d}_{k}.wav'
         if not os.path.exists(f):
-            torch.manual_seed(100 * i + k)
+            torch.manual_seed(100 * i + k + int(os.environ.get("SEED_OFF", 0)))
             ex = 0.85 if l.isupper() or '!' in l else 0.55
             w = m.generate(l, audio_prompt_path=REF, exaggeration=ex, cfg_weight=0.4)
             torchaudio.save(f, w, m.sr)

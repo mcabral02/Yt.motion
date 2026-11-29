@@ -132,7 +132,7 @@ export function build(gl, W, H, opt = {}) {
   // 3. bus drivers chew ice all day (driver seated, crunching, cup in hand)
   shot(S0(3), ind, (t) => {
     const u = t - S0(3); place(driver, 80.6, -0.6, 0, 0.32); driver.pose({ t, sit: 1, idle: 4, blink: autoBlink(t, 6), talk: 0.6 * Math.abs(Math.sin(u * 4)), ...exprAt(u, [[0, 'sleepy'], [0.6, 'determined']]), arms: { L: [-1.2, 0.25], R: [-2.0, 0.3], Lw: 1, Rw: 1 } });
-    const hp = headP(driver); cup.visible = true; cup.position.copy(hp).add(V(-0.38, -0.45 + 0.08 * Math.sin(u * 4), 0.55));
+    const hp = headP(driver); cup.visible = true; cup.position.copy(hp).add(V(-0.6, -0.8 + 0.06 * Math.sin(u * 4), 0.5));
     camLerp(ind, t, S0(3), S1(3) + 0.3, V(78.7, 2.3, 1.6), V(79.0, 2.2, 1.3), V(80.5, 1.9, -0.5), V(80.5, 1.9, -0.5), 0.02); ind.focus(2.4, 0.0012);
   });
   // 4. grandpa yawns at dinner -> everyone face-first in the soup
@@ -140,7 +140,7 @@ export function build(gl, W, H, opt = {}) {
     const u = t - S0(4), ty = S0(4) + D(4) * 0.35;
     place(grandpa, 40, -1.35, 0, 0.22); grandpa.pose({ t, sit: 1, idle: 2, blink: autoBlink(t, 7), ...exprAt(t, [[S0(4), 'sleepy'], [ty, 'yawn'], [ty + 0.9, 'confused']]), ...mixPose(gesture('yawnStretch', t, ty, 0.8)) });
     [[mom, -1.3], [bro, 0], [hero, 1.3]].forEach(([c, x], i) => { place(c, 40 + x, 1.35, Math.PI, 0.22); c.pose({ t, idle: i + 3, blink: autoBlink(t, i + 2), ...(u < D(4) * 0.35 + 0.3 ? { sit: 1, expr: 'shock' } : slump(c, t, ty + 0.3 + i * 0.08)) }); });
-    camLerp(ind, t, S0(4), S1(4) + 0.3, V(46.8, 3.0, 1.8), V(46.0, 2.7, 1.4), V(40, 1.2, 0), V(40, 1.1, 0)); ind.focus(6.2, 0.0008);
+    camLerp(ind, t, S0(4), S1(4) + 0.3, V(44.8, 3.0, 4.6), V(44.2, 2.7, 4.0), V(40, 1.2, -0.3), V(40, 1.1, -0.3)); ind.focus(6.0, 0.0008);
   });
   // 5. me? the worst yawner in town (hero close, tired, eyes heavy)
   shot(S0(5), day, (t) => {
@@ -261,7 +261,7 @@ export function build(gl, W, H, opt = {}) {
     const P = [[-6.0, 1.0], [-4.6, 1.6], [-3.0, 0.8], [-1.6, 1.8], [-5.2, 3.4], [-2.4, 3.6]];
     CROWD.forEach((c, i) => { place(c, P[i][0], P[i][1], Math.PI + (i - 2.5) * 0.06); c.pose({ t, idle: i + 2, blink: autoBlink(t, i + 9), ...exprAt(u, [[0, 'neutral'], [0.5 + i * 0.15, i % 3 ? 'sleepy' : 'blank']]), ...mixPose(gesture('slump', t, S0(24) + 0.6 + i * 0.1, 3)) }); });
     place(hero, -2.2, -4.0, -0.6); hero.pose({ t, idle: 1, blink: autoBlink(t, 1), ...exprAt(u, [[0, 'proud'], [1.0, 'sleepy']]) }); const hp = headP(hero); medal.visible = true; medal.position.set(hp.x - 0.12, hp.y - 1.05, hp.z + 0.4); medal.rotation.y = -0.6;
-    camLerp(day, t, S0(24), S1(24) + 0.3, V(-4.8, 1.3, 7.6), V(-4.6, 1.5, 6.6), V(-4, 1.4, -3.5), V(-4, 1.5, -4.0));
+    camLerp(day, t, S0(24), S1(24) + 0.3, V(-1.2, 4.6, 7.4), V(-1.5, 4.4, 6.4), V(-3.8, 1.6, -4.0), V(-3.8, 1.7, -4.4));
   });
   // 25. halfway through... the mayor yawned (mayor close yawning; then everyone drops)
   const tYm = MID(25, 0.55);
@@ -275,13 +275,13 @@ export function build(gl, W, H, opt = {}) {
   });
   // 26. we all woke up three hours later, on the grass (sunset, overhead, everyone asleep; hero sits up, deadpan)
   shot(S0(26), day, (t) => {
-    const u = t - S0(26); day.grade({ tint: '#ffb98a', sat: 1.1 });
+    const u = t - S0(26); day.grade({ tint: '#ffd9b8', sat: 1.08 });
     const P = [[-6.0, 1.0], [-4.6, 1.6], [-3.0, 0.8], [-1.6, 1.8], [-5.2, 3.4], [-2.4, 3.6]];
     CROWD.forEach((c, i) => { place(c, P[i][0], P[i][1], Math.PI); c.pose({ t, blink: 0, ...fallBack(c, t, -10) }); });
     place(mayor, -4, -5.0, 0); mayor.pose({ t, blink: 0, ...fallBack(mayor, t, -10) });
     const up = seg(u, 1.0, 1.8); place(hero, -2.2, -4.0, -0.6); hero.pose({ t, blink: autoBlink(t, 1), ...fallBack(hero, t, -10), lie: 0.98 * (1 - up), sit: 0, ...exprAt(u, [[0, 'asleep'], [1.0, 'sleepy'], [2.2, 'blank']]) });
     if (up > 0) hero.root.position.y = hero.lieY * 0.98 * (1 - up);
-    camLerp(day, t, S0(26), DURATION, V(-0.4, 5.6, 9.2), V(-0.9, 4.4, 7.4), V(-3.8, 0.3, -0.5), V(-3.0, 0.6, -2.6), 0.01);
+    camLerp(day, t, S0(26), DURATION, V(1.6, 6.2, 8.6), V(1.0, 5.0, 6.6), V(-3.2, 0.2, 0.2), V(-2.8, 0.5, -1.2), 0.01);
   });
   SH.sort((a, b) => a[0] - b[0]);
 

@@ -1,0 +1,102 @@
+# Nightly autopilot: make + schedule the next day's 2 Shorts
+
+A scheduled task starts a fresh Claude session every evening at **8:10 pm Toronto** and makes the NEXT day's two Shorts.
+(Moved from 3:10 am on 2026-11-29: one In This Town episode takes about 1.5-2 h end to end on the 2-CPU workspace,
+so two need most of the night.) It runs this playbook unattended.
+**The user's standing approval:** he set this task up himself, so it counts as his daily "make and schedule" go-ahead.
+Schedule both posts; do not hold them for confirmation. To stop it, the user deletes or pauses the scheduled task.
+
+## STEP 0: duplicate-run lock (added 2026-11-30)
+Two identical "Curio.Create nightly Shorts" scheduled tasks exist (the old one trig_01Kk9aZJoVSEMD15dRxachtH could not be paused
+from chat; the user was asked to delete it). Both fire at 8:10 pm. So FIRST, right after cloning Yt.motion:
+`mkdir -p locks && date +%F > locks/$(date +%F).lock && git add locks && git commit -m "nightly lock $(date +%F)" && git -c push.negotiate=true push`.
+If the push is rejected, `git pull --rebase --depth 1`; if `locks/<today>.lock` was already there (another run took it), STOP quietly:
+send no message, make nothing. Only the run whose lock push succeeds makes the Shorts.
+
+## The rule (user, 2026-11-29)
+- **Every day: at least one In This Town episode (Roblox style).** No other story series anymore: no 1st person interactive
+  stories, no hero/A-B stories.
+- **The second Short is chosen from performance data, every day.** Options: Zack D. 3D style (how it works / body),
+  3d counter (what-if), or a second In This Town episode. Pick whatever the numbers say grows subscribers fastest.
+- Default slots: second Short 12:30 pm, In This Town 6:30 pm (keep them at least 4 h apart; move only if data shows a better hour).
+
+## What the data said on 2026-11-29 (last 14 days, YouTube, Windsor)
+- The two breakouts are both COMPLETE one-part In This Town stories, ~84 s, 91-94% average viewed:
+  "whatever you draw becomes real" 13.9k views / +24 subs, "you can't even laugh out loud" 16.9k / +36 subs.
+- Other ITT episodes (part 1 / part 2 splits, fog, mirror, angel) ~1.2-1.5k views, +1 to +7 subs.
+- Education (Zack D.) ~1-3.8k views but ~0-2 subs each. => second slot = another ITT unless the numbers change.
+- So: prefer complete one-part stories of ~75-90 s (about 240-270 words) with a strong "In this town, if you X, Y" hook,
+  a hidden loophole, a crisis, and a funny twist ending. Avoid part 1/part 2 splits.
+
+## Choosing with data
+1. Pull the last 14 days per video from Windsor (`youtube`, account 91495): views, engaged_views, average_view_percentage,
+   subscribers_gained, likes (field for the video id is `video`, not `video_id`). Fallback: `vidiq_channel_analytics` / `vidiq_video_stats`.
+2. Score each format on its last 3-5 videos (only videos up 48 h+): **subscribers gained per 1k views** first, then % viewed, then views.
+3. Second Short = best format; about 1 day in 5 try the runner-up. Within a format, copy the hook pattern of its best video.
+4. Log the numbers and the reason for the pick (one line) below.
+
+## Fresh workspace (everything is in the private repo now, ~5 min)
+- The scheduled task was recreated on 2026-11-30 from a chat that has both repos attached with push access
+  (mcabral02/Yt.motion and mcabral02/curio.upload). If a run still can't push, try add_repo (access "push") for both.
+- Clone Yt.motion (--depth 1); clone curio.upload with `--depth 1 --filter=blob:none --sparse` (it holds every mp4),
+  then `git sparse-checkout add /videos/<new file>.mp4` before copying the new video in. Push with `git -c push.negotiate=true push`.
+- Follow `pipeline/blox/README.md` in Yt.motion: kit v7 + renderer + free ITT voice clone (Chatterbox) + reference voice
+  `assets/voice/itt_ref2.wav` + "Numbers" (`assets/music/`). Template episodes: `pipeline/blox/itt_yawn.js`, `itt_hiccup.js`, `itt_name.js`.
+- Paths: the cloud home is /root, the scripts expect /home/claude/blox and /home/claude/vc: symlink them
+  (`ln -sfn /root/blox /home/claude/blox; ln -sfn /root/vc /home/claude/vc`) and set `ITT_MUSIC=<repo>/assets/music/numbers_temporex.mp3`.
+- The page server: run `python3 -m http.server 8767 --bind 127.0.0.1` in /root/blox as a background command with the
+  max timeout (a nohup'd server was refused by the permission checker; the default background timeout killed it after 30 min).
+
+## Voice + music v2 (user 2026-11-30: "every scene it changes pitch, it's not the same voice" + "I need to hear the music more")
+- `freeclone/gen_voice.py` v2: lines are voiced in chunks of up to 3 sentences per take (one continuous voice), the same settings
+  for every take (exaggeration 0.5, temperature 0.6, voice conditioned once), ONE constant x1.093 record lift for the whole file.
+  NEVER re-add per-sentence pitch/speed "correction": the pitch meter is noisy on short lines, and v1's per-line record-speed
+  fixes (up to +-2.5 semitones) are exactly what made each scene sound like a different narrator. ~15 min per 27-line episode.
+  Output (s00.wav..., list.txt, voice.wav) is unchanged, so align2.py works as before.
+- `voicefirst.ITT_MIX` v2: music ~8 dB louder under the voice (typical voice-over-music gap 16 dB instead of 24.5), lighter ducking.
+  Every In This Town sound.py already uses `**ITT_MIX`, nothing else to change.
+
+## Growth rules (2026-11-30, from the last 14 days: comments are ~0-2 per video even at 17k views)
+- End every episode with ONE short question to the viewer as the last narrated line, tied to the town's rule
+  ("What would YOU draw first?"). Comments are the signal we are missing; it also feeds topic ideas.
+- Make the last image loop into the first frame (same place/pose as the opening) so replays count.
+- About 1 day in 3, make a standalone sequel of a breakout ("whatever you draw becomes real" 13.9k/+24, "can't laugh out loud"
+  16.9k/+35, "everyone hears your thoughts" p2 8.1k/+45): same rule, new complete story, title says it's the same town.
+- Titles: "In this town, <rule>… <twist hook>" (e.g. "…so I thought LOUD", "…except me"), one emoji, #shorts.
+
+## Production recipe (measured 2026-11-29/30)
+- Voice: ElevenLabs credits are out until mid-Dec (check `account_get_usage`). Free clone v2: `ITT_RAW=182 python freeclone/gen_voice.py`
+  (~15 min per 27-line episode). Verify with whisper that every sentence was spoken (give the model at least 3 words
+  per line). Align with `freeclone/align2.py`. Generating both episodes' voices back to back took ~50 min.
+- **Never render while the voice is generating: Chatterbox uses ~4.3 GB of the 8 GB, Chrome on top got the voice job killed (OOM).**
+- Stills at 270x480 (~1-2 s/frame), one per sentence midpoint, tiled into a contact sheet (ffmpeg tile=9x3) to check framing.
+- Render 720x1280, `EX='&msaa=2'`, two halves in parallel (START/END): ~3 s/frame per half => a 78 s episode ~60 min, a 90 s one ~75 min.
+  Then concat + sound.py + mux + upscale (lanczos 1080x1920, **crf 22**: crf 18 made a 116 MB file, GitHub refuses >100 MB).
+  Script: `pipeline/blox/run_ep.sh`.
+- **A background command is killed after 2 h.** Run ONE episode per background command, never two chained. If a half dies,
+  salvage it (`ffmpeg -i x.part.mp4 -frames:v N -c copy`) and render only the missing frames with START/END.
+
+## Posting
+- Push the mp4 to curio.upload `videos/`, `vidiq_video_upload` from the raw GitHub URL, one draft for YouTube + TikTok + Instagram.
+  (vidiq_video_upload with localFile is refused from the cloud sandbox: the GitHub raw URL is the only route.)
+- TikTok + Instagram: `publishAt` = slot time (-05:00), publish only those two publicationIds right away (they go out on their own).
+  YouTube (no publishAt, public, category 24): `send_later` at the slot time in the session to publish that publicationId,
+  never a timed upload (the timed ep.6 upload got no views).
+- TikTok defaults the user chose: PUBLIC_TO_EVERYONE, comments on, music usage confirmed.
+- vidIQ free plan = 3 YouTube uploads/day, reset 3:00 am Toronto. Short captions, always `#viral #trending`.
+- Save: commit episode sources to Yt.motion, add posts to `shorts/UPLOAD.md` and a line to the Log. Report with one SendUserMessage.
+
+## Log
+- 2026-11-29: autopilot created; switched to daily In This Town + one data-picked Short; first run moved to 8:10 pm.
+- 2026-11-29: made by hand: ITT ep.14 "if you yawn, everyone around you falls asleep" (complete story, 81.5 s), posted 7:30 pm.
+  Pick reason: complete ITT stories = 24-36 subs each vs 0-2 for education.
+- 2026-11-29 night run (for Mon Nov 30): made ITT ep.16 "every hiccup makes you float" and ITT ep.17 "you hear every time
+  someone says your name". Pick: second slot = ITT again. Last 14 days, subs per 1k views:
+  ITT last 5 (thoughts p2 34/5.1k, thoughts p1 12/1.9k, angel 12/3.9k, laugh 35/16.8k, fog 1/2.0k) = 94/29.8k = 3.2 per 1k;
+  Zack D. last 5 (neck 1/3.8k, brain freeze 0/1.7k, deja vu 2/1.0k, touchscreen 1/1.3k, key 0/1.7k) = 4/9.5k = 0.4 per 1k;
+  3d counter: no recent video. ITT ~8x better. NOT POSTED that run: no push access to the repos.
+- 2026-11-30 (chat, 11 pm-2 am): repos attached with push, nightly task recreated with them. Re-voiced and re-rendered ep.16
+  (78.2 s) and ep.17 (90.6 s) from the saved sources; both scheduled for Mon Nov 30: hiccups 12:30 pm, name 6:30 pm
+  (TikTok + Instagram timed in vidIQ, YouTube published at slot time by send_later). Lessons: 2 h background limit, crf 22.
+- 2026-11-30 (chat, 4 pm): voice v2 (chunked takes, no per-line pitch/speed shifts) and music +8 dB (ITT_MIX v2), growth rules,
+  duplicate-run lock. Found two identical nightly tasks enabled; pausing the old one was refused from chat, user asked to delete it.

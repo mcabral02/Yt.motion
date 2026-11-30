@@ -10,5 +10,7 @@ Episode: script.txt (one sentence per line, no audio tags) ->
 `ITT_RAW=182 python freeclone/gen_voice.py script.txt v1 <long-gap line idx>` ->
 `python freeclone/align2.py v1 script.txt <ep>_timing.js` -> episode .js (copy itt_yawn.js as a template) ->
 stills `python3 render.py ep.js 360 640 /tmp/st t1 t2 ...` -> render (two halves in parallel, START/END, EX='&ao=0&msaa=2', 720x1280) ->
-sound.py (itt_music + voicefirst ITT_MIX) -> mux + upscale to 1080x1920.
+sound.py (itt_music + voicefirst ITT_MIX v2, music ~8 dB louder) -> mux + upscale to 1080x1920.
 Music: assets/music/numbers_temporex.mp3 (private repo only).
+
+Voice v2 (2026-11-30): gen_voice.py voices up to 3 sentences per take and applies ONE constant x1.093 lift; never per-line pitch fixes.

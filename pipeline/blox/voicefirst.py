@@ -75,4 +75,7 @@ def mix_voice_first(voice, music=None, sfx=None, sr=48000, music_level=0.5, sfx_
     return mix / (np.abs(mix).max() / 0.89)
 
 
-ITT_MIX = dict(music_level=1.8, duck_db=-8, carve_db=-5, floor_db=13, fail_db=11)
+ITT_MIX_V1 = dict(music_level=1.8, duck_db=-8, carve_db=-5, floor_db=13, fail_db=11)
+# v2 (user 2026-11-30: "I need to hear the music more", asked twice): ~8 dB more music under the voice (typical gap 24.5 -> 16 dB),
+# lighter ducking so the song keeps its groove, voice still on top in every 10 ms block (floor 5 dB, refused under 3 dB).
+ITT_MIX = dict(music_level=5.0, duck_db=-3, carve_db=-2, floor_db=5, fail_db=3)

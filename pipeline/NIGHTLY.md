@@ -100,3 +100,12 @@ send no message, make nothing. Only the run whose lock push succeeds makes the S
   (TikTok + Instagram timed in vidIQ, YouTube published at slot time by send_later). Lessons: 2 h background limit, crf 22.
 - 2026-11-30 (chat, 4 pm): voice v2 (chunked takes, no per-line pitch/speed shifts) and music +8 dB (ITT_MIX v2), growth rules,
   duplicate-run lock. Found two identical nightly tasks enabled; pausing the old one was refused from chat, user asked to delete it.
+- 2026-11-30 night run (for Tue Dec 1): made ITT ep.18 "if you sneeze, you swap bodies" (87 s, 12:30 pm) and ITT ep.19
+  "whatever you draw becomes real… so he drew a DRAGON" (82 s, 6:30 pm; first standalone sequel of a breakout, growth rule).
+  Pick: second slot = ITT again. Last 14 days (Windsor), subs per 1k views, last 5 measurable per format (48 h+; ep.14-17 too new):
+  ITT (thoughts p2 45/8.1k, angel 13/5.6k, laugh 35/16.9k, thoughts p1 12/2.0k, shrink p2 4/1.1k) = 109/33.7k = 3.2 per 1k;
+  Zack D. (neck 1/3.8k, brain freeze 0/1.7k, deja vu 2/1.1k, touchscreen 1/1.3k, key 0/1.7k) = 4/9.6k = 0.4 per 1k; 3d counter: none.
+  Lessons: gen_voice.py got OOM-killed (cgroup ~6 GB) on the last chunk of EACH episode; takes are cached, so just rerun it
+  (`~/ep/voices2.sh` loop: rerun until voice.wav exists). Voices took ~75 min for both. Background jobs via `setsid nohup ... & disown`
+  were not killed. Overlap the renders: start ep.2 half A as soon as ep.1 half B finishes (halves are unbalanced: town shots ~3.9 s/frame,
+  indoor ~2.3 s/frame). The town hall's clock tower is at x=-4: put rooftop props at x>=4.5 or they end up inside the tower.

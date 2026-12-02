@@ -109,3 +109,14 @@ send no message, make nothing. Only the run whose lock push succeeds makes the S
   (`~/ep/voices2.sh` loop: rerun until voice.wav exists). Voices took ~75 min for both. Background jobs via `setsid nohup ... & disown`
   were not killed. Overlap the renders: start ep.2 half A as soon as ep.1 half B finishes (halves are unbalanced: town shots ~3.9 s/frame,
   indoor ~2.3 s/frame). The town hall's clock tower is at x=-4: put rooftop props at x>=4.5 or they end up inside the tower.
+- 2026-12-01 night run (for Wed Dec 2): made ITT ep.20 "you only get 10 WORDS a day… Grandma saved hers" (92.4 s, 6:30 pm) and
+  ITT ep.21 "one wish at 13… I wished for a SANDWICH" (~83.5 s, 12:30 pm). Both complete one-part stories with the end question
+  and a last shot that loops into the first. Pick: second slot = ITT again. Last 14 days (Windsor), subs per 1k views, last 5 measurable
+  per format (Windsor had nothing newer than ep.15 yet): ITT (yawn 5/1.17k, pets 2/1.17k, shrink p2 4/1.24k, shrink p1 8/1.11k,
+  thoughts p2 45/9.1k) = 64/13.8k = 4.6 per 1k; Zack D. (neck 1/3.8k, brain freeze 0/1.7k, deja vu 2/1.06k, touchscreen 1/1.3k,
+  key 0/1.65k) = 4/9.5k = 0.4 per 1k; 3d counter: none. ITT ~11x better, so no runner-up test tonight.
+  Lessons: the fresh venv's pip pulls the CUDA torch wheels (~3 GB, ~30 min): start `bash setup` FIRST, write scripts/episodes meanwhile.
+  The vertical frame is narrow (width ~0.4 x camera distance): two characters 2 units apart need the camera ~7-9 units away;
+  close() with side ~PI puts the camera BEHIND the character. Do the stills sheet with fake proportional timings while the voice is
+  being made (render only after it), then once more with the real timings. One wish chunk ("cut it again. And again.") read -2 st in
+  8 takes (likely the meter): kept the best.

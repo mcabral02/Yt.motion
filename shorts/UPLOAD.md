@@ -1,0 +1,86 @@
+# Upload sheet
+
+## Auto-posting (set up Nov 15, 2026)
+Claude posts directly to YouTube, TikTok and Instagram through **vidIQ** (all 3 curio.create accounts connected, can publish).
+1. Finished mp4 is pushed to the public GitHub repo **mcabral02/curio.upload** (`videos/`), only finished videos go there; the main repo Yt.motion stays private.
+2. vidIQ imports it from `https://raw.githubusercontent.com/mcabral02/curio.upload/main/videos/<file>.mp4` (vidiq_video_upload).
+3. One draft for all 3 platforms (vidiq_social_post_draft_create) → vidiq_social_post_publish (TikTok/Instagram with publishAt; YouTube In This Town published straight to public at post time).
+**Defaults:** YouTube public, Entertainment category (24) for stories. TikTok: everyone can view, comments on, music usage confirmed. Instagram: regular Reel.
+**Caption rules:** keep captions short; always include **#viral #trending** in every post.
+**Since Nov 29, 2026:** a nightly scheduled task (8:10 pm) makes and schedules the next day's two Shorts: see `pipeline/NIGHTLY.md`. Every post since Nov 15 is also listed in vidIQ (vidiq_social_post_list), which is the full record.
+**Repo access fixed Nov 30, 2026:** both repos are attached with push access and the nightly task was recreated from that chat.
+
+## Wed Dec 2, 2026 (nightly autopilot)
+### 37. In This Town ep.21: one wish at 13 (complete story, 83.6 s) — 12:30 pm
+**File:** `37_itt_wish.mp4`. Source: `shorts/37-itt-wish/` + `pipeline/blox/itt_wish.js` (birthday cake with 13 candles, Mr Hill stuck in a doorway, a room full of coins, Coach Dan flying scared, rockslide on the only road, empty grocery, endless tuna sandwich + DAY counter, gold sandwich statue). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, you get ONE wish at 13… I wished for a SANDWICH 🥪 #shorts
+**Caption:** In this town, you get ONE wish on your 13th birthday… and I wished for a sandwich 🥪 What would YOU wish for? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** You get ONE wish on your 13th birthday. What are you wishing for? 👇
+vidIQ postId 96191ba0-7033-4920-9d9d-9156ccee31d8 (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later).
+
+### 36. In This Town ep.20: ten words a day (complete story, 92.4 s) — 6:30 pm
+**File:** `36_itt_words.mp4`. Source: `shorts/36-itt-words/` + `pipeline/blox/itt_words.js` (WORDS LEFT counter, silent classroom, pointing diner, midnight yell, shower singing, grandma who signs, block party + pie contest, runaway ice cream truck, bouncy castle bounce). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, you only get 10 WORDS a day… Grandma saved hers 🤐 #shorts
+**Caption:** In this town, you only get 10 words a day… and Grandma saved hers for 30 years 🤐 What would YOU say with yours? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** You only get 10 words today. Use them here 👇
+vidIQ postId 0338023f-e256-4451-8acb-98b959179e94 (TikTok + Instagram timed 6:30; YouTube published at 6:30 by send_later).
+
+## Tue Dec 1, 2026 (nightly autopilot)
+### 34. In This Town ep.18: the sneeze swap (complete story, 87 s) — 12:30 pm
+**File:** `34_itt_sneeze.mp4`. Source: `shorts/34-itt-sneeze/` + `pipeline/blox/itt_sneeze.js` (bus stop swap, grandpa skateboarding as a teen, NO PEPPER restaurant, spelling bee stage with judge's table, swap orbs + name tags). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, if you sneeze, you SWAP bodies 🤧 #shorts
+**Caption:** In this town, if you sneeze, you swap bodies with the closest person 🤧 Who would YOU swap with? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** Who would YOU swap bodies with for a day? 👇
+vidIQ postId 5aa08375-073d-4b95-8963-2781a6db7a5a (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later).
+Links: YouTube https://www.youtube.com/watch?v=3vXdQLf39bY · TikTok https://www.tiktok.com/@curio.create/video/7714389239739190546 · Instagram https://www.instagram.com/reel/DgahQrEBEAs/
+
+### 35. In This Town ep.19: the dragon (standalone sequel of "whatever you draw becomes real", 82 s) — 6:30 pm
+**File:** `35_itt_dragon.mp4`. Source: `shorts/35-itt-dragon/` + `pipeline/blox/itt_dragon.js` (art class extinguishers, potato dog, rolling cat, block dragon on the town hall roof, net/cage, wobbly ladder, eraser). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, whatever you draw becomes real… so he drew a DRAGON 🐉 #shorts
+**Caption:** Same town: whatever you draw becomes real… so someone drew a dragon 🐉 What would YOU draw first? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** What's the first thing YOU would draw? 👇
+vidIQ postId 209db9d3-71de-4152-8dfb-40ddcad0ad18 (TikTok + Instagram timed 6:30; YouTube published at 6:30 by send_later).
+Links: YouTube https://www.youtube.com/watch?v=pSR060By_l8 · TikTok https://www.tiktok.com/@curio.create/video/7714481994985426196 · Instagram https://www.instagram.com/reel/DgbKcn_BtSX/
+
+## Mon Nov 30, 2026
+### 32. In This Town ep.16: the hiccups (complete story, 78 s) — posted 12:30 pm
+**File:** `32_itt_hiccup.mp4`. Source: `shorts/32-itt-hiccup/` + `pipeline/blox/itt_hiccup.js` (gym hoop, cafeteria seatbelts, grandma's ankle weights, fire truck ladder, town hall roof, trampoline). Voice: free ITT clone (Chatterbox). Music: Numbers.
+**YouTube title:** In this town, every hiccup makes you FLOAT 🎈 #shorts
+**Caption:** In this town, every hiccup makes you float… and only a scare brings you down 🎈 What would scare YOU down? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** What's the one thing that would scare you back down? 👇
+vidIQ postId 439d6d25-7922-4493-93dd-34085615ef44.
+Links: YouTube https://www.youtube.com/watch?v=Oj8ld8h02z8 · TikTok https://www.tiktok.com/@curio.create/video/7714018369598393608 · Instagram https://www.instagram.com/reel/DgX8jrKv-DX/
+
+### 33. In This Town ep.17: say my name (complete story, 90.6 s) — posted 6:30 pm
+**File:** `33_itt_name.mp4`. Source: `shorts/33-itt-name/` + `pipeline/blox/itt_name.js` (night woods with flashlights, hollow log, blocky dogs, name tags overlay, earmuffs). Voice: free ITT clone (Chatterbox). Music: Numbers.
+**YouTube title:** In this town, you hear EVERY time someone says your name 👂 #shorts
+**Caption:** In this town, you hear it every time someone says your name… and there are 42 Maxes 😩 Would you survive? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** Comment your name… if you dare 👀👇
+vidIQ postId 06577b13-af39-4a4b-968c-e9dff3c05e00.
+Links: YouTube https://www.youtube.com/watch?v=6TaXSzIm0fE · TikTok https://www.tiktok.com/@curio.create/video/7714110891561651457 · Instagram https://www.instagram.com/reel/DgYlqGfuuNz/
+
+## Posted Nov 29, 2026
+### 30. In This Town ep.14: the yawn (complete story, 81.5 s) — 4:00 pm
+**File:** `30_itt_yawn.mp4`. Source: Yt.motion `shorts/30-itt-yawn/` + `pipeline/blox/itt_yawn.js`. Voice: free ITT clone (Chatterbox). Music: Numbers.
+**YouTube title:** In this town, if you yawn, everyone falls asleep 😴 #shorts
+**Caption:** In this town, if you yawn, everyone around you falls asleep 😴 Could you hold it in? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** Could you hold in a yawn? Be honest 👇
+vidIQ postId 4f7db680-7bde-446b-8ace-1e5ec27d1aeb.
+
+### 31. In This Town ep.15: the one sentence (complete story, 81 s) — 7:30 pm
+**File:** `31_itt_pets.mp4`. Source: Yt.motion `shorts/31-itt-pets/` + `pipeline/blox/itt_pets.js` (blocky cat/dog/parrot + speech bubbles).
+**YouTube title:** In this town, pets can only talk ONCE 🐱 #shorts
+**Caption:** In this town, every pet can talk… but only once in its whole life 🐱 What would yours say? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** What would YOUR pet's one sentence be? 👇
+
+## Early history (Nov 11-15)
+1. Moon (`01_moon_what_if_v2.mp4`) — posted. 2. Knuckles (`02_knuckle_how_it_works_v2.mp4`) — posted.
+3. Day 1: Outbreak (`04_day1_outbreak.mp4`). 4. Hollow Street part 1 (`06_hollow_street_p1.mp4`) — first auto-post, Nov 15.
+Moon title: What if the Moon vanished tonight? 🌙 · Knuckles title: What actually happens when you crack your knuckles 🦴
+Hollow Street links: YouTube https://www.youtube.com/watch?v=f3Q7F9Zywr4 · TikTok https://www.tiktok.com/@curio.create/video/7708466865466576149 · Instagram https://www.instagram.com/reel/DfxbMwozXic/
+(Shelved) The Signal, part 1: `03_the_signal_part1_v3.mp4`.
+
+## Notes
+- Upload as 1080×1920 MP4 under 3 minutes → publishes as a Short automatically. Keep files under 100 MB (GitHub limit): encode at crf 22.
+- vidIQ free plan: 3 YouTube uploads a day, reset 3:00 am Toronto.
+- YouTube may claim "Numbers" (Content ID); TikTok/Instagram may mute it.

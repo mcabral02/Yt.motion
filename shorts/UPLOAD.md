@@ -25,6 +25,7 @@ Links: YouTube https://www.youtube.com/watch?v=ia0R0Nbprl0 · TikTok https://www
 **Caption:** In this town, you only get 10 words a day… and Grandma saved hers for 30 years 🤐 What would YOU say with yours? 👇 #viral #trending #inthistown #roblox #animation #story
 **Pinned comment (add by hand):** You only get 10 words today. Use them here 👇
 vidIQ postId 0338023f-e256-4451-8acb-98b959179e94 (TikTok + Instagram timed 6:30; YouTube published at 6:30 by send_later).
+Links: YouTube https://www.youtube.com/watch?v=Rgv3SkddUAQ · TikTok https://www.tiktok.com/@curio.create/video/7714853077722860821 · Instagram https://www.instagram.com/reel/DgdvPsKK_oe/
 
 ## Tue Dec 1, 2026 (nightly autopilot)
 ### 34. In This Town ep.18: the sneeze swap (complete story, 87 s) — 12:30 pm

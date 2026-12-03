@@ -17,6 +17,7 @@ Claude posts directly to YouTube, TikTok and Instagram through **vidIQ** (all 3 
 **Caption:** In this town, your hair grows a foot every time you get angry 😡 What makes YOU angry the fastest? 👇 #viral #trending #inthistown #roblox #animation #story
 **Pinned comment (add by hand):** How long would YOUR hair be right now? 😤👇
 vidIQ postId 9abd308d-0597-4a73-aa1d-dd7f35e55ea2 (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later).
+Links: YouTube https://www.youtube.com/watch?v=JYXciG50Xh8 · TikTok https://www.tiktok.com/@curio.create/video/7715131605425081607 · Instagram (processing at 12:32)
 
 ### 38. In This Town ep.22: every lie makes it rain on you (complete story, 85.4 s) — 6:30 pm
 **File:** `38_itt_rain.mp4`. Source: `shorts/38-itt-rain/` + `pipeline/blox/itt_rain.js` (personal rain clouds that darken into storms with lightning, umbrella = confession, meatloaf storm, TEST TODAY thunder, squeaky puddle trail, NO RAIN: DAY 60 counter, farm with drying corn + shrinking lake, emergency meeting, hay bale lies, big storm over the farm, LIES: TUESDAYS 12:00 sign). Voice: free ITT clone v2. Music: Numbers.

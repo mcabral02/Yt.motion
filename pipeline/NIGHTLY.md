@@ -120,3 +120,14 @@ send no message, make nothing. Only the run whose lock push succeeds makes the S
   close() with side ~PI puts the camera BEHIND the character. Do the stills sheet with fake proportional timings while the voice is
   being made (render only after it), then once more with the real timings. One wish chunk ("cut it again. And again.") read -2 st in
   8 takes (likely the meter): kept the best.
+- 2026-12-02 night run (for Thu Dec 3): made ITT ep.22 "every LIE makes it rain on you… so I saved the town by lying" (85.4 s, 6:30 pm)
+  and ITT ep.23 "your hair grows when you get ANGRY… and it saved my brother" (80.9 s, 12:30 pm). Both complete one-part stories with the end
+  question and a last shot that loops into the first. Pick: second slot = ITT again, on the LAST MEASURED numbers (Dec 1 run: ITT 4.6 subs
+  per 1k views vs Zack D. 0.4, 3d counter none): no fresh data tonight, Windsor's daily YouTube quota was used up and vidIQ has 0 credits
+  (paid analytics tools refused; uploads/posting still free). No breakout sequel tonight: the laugh/thoughts scripts aren't in the repo.
+  Lessons: rendering stills while Chatterbox ran got BOTH OOM-killed again (rule confirmed; voices.sh retries from cache). With CPU torch
+  wheels (`--extra-index-url https://download.pytorch.org/whl/cpu`) setup took ~5 min instead of ~30. Rain voice 35 min, hair ~60 min.
+  Vertical frame: two people 2.2 apart need the camera ~7.5 away; a close-up "side" must point AWAY from the partner or his back fills the
+  frame; anger/hair growth must show from the front (a spike on top), back hair is invisible in front shots. Big-cloud rain needs thin drops
+  (scale the drop boxes down when the cloud group is scaled up). The kit's bench() backrest faces the camera from the road side: use a plain box seat.
+  `freeclone/verify.py` = whisper check that every sentence was spoken. curio.upload sparse checkout needs `--no-cone` for single files.

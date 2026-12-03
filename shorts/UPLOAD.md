@@ -10,6 +10,21 @@ Claude posts directly to YouTube, TikTok and Instagram through **vidIQ** (all 3 
 **Since Nov 29, 2026:** a nightly scheduled task (8:10 pm) makes and schedules the next day's two Shorts: see `pipeline/NIGHTLY.md`. Every post since Nov 15 is also listed in vidIQ (vidiq_social_post_list), which is the full record.
 **Repo access fixed Nov 30, 2026:** both repos are attached with push access and the nightly task was recreated from that chat.
 
+## Thu Dec 3, 2026 (nightly autopilot)
+### 39. In This Town ep.23: anger makes your hair grow (complete story, 80.9 s) — 12:30 pm
+**File:** `39_itt_hair.mp4`. Source: `shorts/39-itt-hair/` + `pipeline/blox/itt_hair.js` (hair spike + back hair that grows a foot per angry beat, school bus in traffic, referee hug, barber with MY 3/4 BOATS poster, grandpa's hair blanket, controller snatch, 1-2-3 counter, town fair Ferris wheel + fire truck ladder too short, hair shooting up 10/20/50 FEET, twisted hair rope, brother slides down). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, your hair grows when you get ANGRY… and it saved my brother 😡 #shorts
+**Caption:** In this town, your hair grows a foot every time you get angry 😡 What makes YOU angry the fastest? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** How long would YOUR hair be right now? 😤👇
+vidIQ postId 9abd308d-0597-4a73-aa1d-dd7f35e55ea2 (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later).
+
+### 38. In This Town ep.22: every lie makes it rain on you (complete story, 85.4 s) — 6:30 pm
+**File:** `38_itt_rain.mp4`. Source: `shorts/38-itt-rain/` + `pipeline/blox/itt_rain.js` (personal rain clouds that darken into storms with lightning, umbrella = confession, meatloaf storm, TEST TODAY thunder, squeaky puddle trail, NO RAIN: DAY 60 counter, farm with drying corn + shrinking lake, emergency meeting, hay bale lies, big storm over the farm, LIES: TUESDAYS 12:00 sign). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, every LIE makes it rain on you… so I saved the town by lying 🌧️ #shorts
+**Caption:** In this town, every lie makes it rain on your head 🌧️ What lie would YOU tell to make it rain? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** Tell us your best lie… we'll check the sky 🌧️👇
+vidIQ postId 9549461e-075b-4567-b3f9-5cb89fffdf32 (TikTok + Instagram timed 6:30; YouTube published at 6:30 by send_later).
+
 ## Wed Dec 2, 2026 (nightly autopilot)
 ### 37. In This Town ep.21: one wish at 13 (complete story, 83.6 s) — 12:30 pm
 **File:** `37_itt_wish.mp4`. Source: `shorts/37-itt-wish/` + `pipeline/blox/itt_wish.js` (birthday cake with 13 candles, Mr Hill stuck in a doorway, a room full of coins, Coach Dan flying scared, rockslide on the only road, empty grocery, endless tuna sandwich + DAY counter, gold sandwich statue). Voice: free ITT clone v2. Music: Numbers.

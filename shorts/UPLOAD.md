@@ -25,6 +25,7 @@ Links: YouTube https://www.youtube.com/watch?v=JYXciG50Xh8 · TikTok https://www
 **Caption:** In this town, every lie makes it rain on your head 🌧️ What lie would YOU tell to make it rain? 👇 #viral #trending #inthistown #roblox #animation #story
 **Pinned comment (add by hand):** Tell us your best lie… we'll check the sky 🌧️👇
 vidIQ postId 9549461e-075b-4567-b3f9-5cb89fffdf32 (TikTok + Instagram timed 6:30; YouTube published at 6:30 by send_later).
+Links: YouTube https://www.youtube.com/watch?v=ucNZh01hsLQ · TikTok https://www.tiktok.com/@curio.create/video/7715224173773065478 · Instagram https://www.instagram.com/reel/DggUCx6vUyL/
 
 ## Wed Dec 2, 2026 (nightly autopilot)
 ### 37. In This Town ep.21: one wish at 13 (complete story, 83.6 s) — 12:30 pm

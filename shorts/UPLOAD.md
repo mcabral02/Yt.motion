@@ -25,6 +25,7 @@ Links: YouTube https://www.youtube.com/watch?v=AluTAp-8nKg · TikTok https://www
 **Caption:** In this town, everybody gets a superpower on their 12th birthday… except me ⚡ What power would YOU want? 👇 #viral #trending #inthistown #roblox #animation #story
 **Pinned comment (add by hand):** What power would YOU get at 12? 👇⚡
 vidIQ postId 948ac529-ee01-4eca-9515-5e07f099c85d (TikTok + Instagram timed 6:30; YouTube published at 6:30 by send_later).
+Links: YouTube https://www.youtube.com/watch?v=CcUbLmUaQhM · TikTok https://www.tiktok.com/@curio.create/video/7715595259597704468 · Instagram https://www.instagram.com/reel/Dgi41rzPZVP/
 
 ## Thu Dec 3, 2026 (nightly autopilot)
 ### 39. In This Town ep.23: anger makes your hair grow (complete story, 80.9 s) — 12:30 pm

@@ -17,6 +17,7 @@ Claude posts directly to YouTube, TikTok and Instagram through **vidIQ** (all 3 
 **Caption:** In this town, nobody ever forgets anything… except me 🧠 What would YOU want to forget? 👇 #viral #trending #inthistown #roblox #animation #story
 **Pinned comment (add by hand):** What's one thing you WISH you could forget? 👇🧠
 vidIQ postId da30acf1-1157-4d66-b622-949e473c43a4 (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later).
+Links: YouTube https://www.youtube.com/watch?v=AluTAp-8nKg · TikTok https://www.tiktok.com/@curio.create/video/7715502510156549396 · Instagram https://www.instagram.com/reel/DgiPrw_MPAa/
 
 ### 40. In This Town ep.24: superpowers at 12… except me (complete story, 84.7 s) — 6:30 pm
 **File:** `40_itt_powers.mp4`. Source: `shorts/40-itt-powers/` + `pipeline/blox/itt_powers.js` (dad lifts a car, mom flies, speedy sister, stretchy mailman arm, HAPPY 12TH backyard + POWER: NONE, Brad freezes a soda can, mom drops into a bush, dad can't lift a sandwich, winter fair: sneeze ice burst, frozen fountain/cars/dad/mom, hand on the shoulder, everything melts, POWER: OFF, Brad carries the backpacks, flying kid falls into the party cake). Voice: free ITT clone v2. Music: Numbers.

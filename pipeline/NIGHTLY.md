@@ -35,6 +35,16 @@ send no message, make nothing. Only the run whose lock push succeeds makes the S
 3. Second Short = best format; about 1 day in 5 try the runner-up. Within a format, copy the hook pattern of its best video.
 4. Log the numbers and the reason for the pick (one line) below.
 
+## Premise rule (2026-12-03, user: "the last 2 days of followers was bad, it almost didn't rise")
+Subs slowed from ~20/day (Nov 23-29) to ~12/day (Dec 1-3: 158 -> 178). Cause: no new breakout. Windsor, Nov 26-Dec 2 per video:
+- Breakouts are SOCIAL / SECRET-POWER rules where the hero is the exception: "everyone hears your thoughts… except mine" p2 9.0k / +44,
+  "everyone has a guardian angel… except me" 7.2k / +15, thoughts p1 2.0k / +11, "can't laugh out loud" 3.3k this week / +7.
+- Body-quirk rules underperform: yawn 2.2k / +5, hiccup float 1.1k / +6, hear your name 1.3k / +3, pets talk once 1.3k / +2.
+=> Pick premises where EVERYONE in town has a power/curse/rule and the narrator is the ONE exception (or the only one who knows the
+   loophole), with stakes between people (secrets, lies, love, money, school, family). At least 1 of the 2 daily Shorts must be this type.
+   Put "…except me" / "…except mine" or the twist in the title. Avoid pure body-reaction premises (yawn, hiccup, sneeze) for now.
+- Note: YouTube analytics lag ~2 days, so judge a day only after 48 h.
+
 ## Fresh workspace (everything is in the private repo now, ~5 min)
 - The scheduled task was recreated on 2026-11-30 from a chat that has both repos attached with push access
   (mcabral02/Yt.motion and mcabral02/curio.upload). If a run still can't push, try add_repo (access "push") for both.
@@ -131,3 +141,15 @@ send no message, make nothing. Only the run whose lock push succeeds makes the S
   frame; anger/hair growth must show from the front (a spike on top), back hair is invisible in front shots. Big-cloud rain needs thin drops
   (scale the drop boxes down when the cloud group is scaled up). The kit's bench() backrest faces the camera from the road side: use a plain box seat.
   `freeclone/verify.py` = whisper check that every sentence was spoken. curio.upload sparse checkout needs `--no-cone` for single files.
+- 2026-12-03 (chat): added the Premise rule above (social "everyone… except me" premises; avoid body-quirk premises).
+- 2026-12-03 night run (for Fri Dec 4): made ITT ep.24 "everyone gets a superpower at 12… except me" (I turn powers OFF; 84.7 s, 6:30 pm)
+  and ITT ep.25 "nobody EVER forgets… except me" (the town's 100th party; 91.2 s, 12:30 pm). Both follow the Premise rule (everyone has
+  the power/rule, the narrator is the exception), end on a question and loop into the opening shot. Pick: second slot = ITT again, on the
+  last measured numbers (Dec 1 run: ITT 4.6 subs per 1k views vs Zack D. 0.4, 3d counter none; Dec 3 chat: the best ITT are the "except me"
+  social rules, thoughts p2 +44 / 9.0k): Windsor's daily YouTube quota was used up again at 8:15 pm, so no fresh pull tonight.
+  Lessons: voices took ~50 min for both (one OOM kill on the last chunk, retried from cache). Stills caught many framing errors:
+  yaw 0 faces +z (crowds looking at a camera on the +z side need yaw ~0, not PI); a camera behind the brick "wall" prop sees only bricks;
+  keep ice/shard props on the far side of the action so cameras never sit inside them; a 2-unit-wide pair needs ~7 units of camera distance
+  (in a 10-deep room shoot from high up instead). Sound scripts need `D = lambda i: S1(i) - S0(i)` if they call D() (the hair template
+  doesn't define it). Overlap the renders: queue ep.2's halves to start as each ep.1 half finishes (`/root/ep/forget_q.sh` pattern):
+  both episodes rendered in ~2 h 40 min total.

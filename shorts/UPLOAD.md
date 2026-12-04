@@ -10,6 +10,21 @@ Claude posts directly to YouTube, TikTok and Instagram through **vidIQ** (all 3 
 **Since Nov 29, 2026:** a nightly scheduled task (8:10 pm) makes and schedules the next day's two Shorts: see `pipeline/NIGHTLY.md`. Every post since Nov 15 is also listed in vidIQ (vidiq_social_post_list), which is the full record.
 **Repo access fixed Nov 30, 2026:** both repos are attached with push access and the nightly task was recreated from that chat.
 
+## Fri Dec 4, 2026 (nightly autopilot)
+### 41. In This Town ep.25: nobody ever forgets… except me (complete story, 91.2 s) — 12:30 pm
+**File:** `41_itt_forget.mp4`. Source: `shorts/41-itt-forget/` + `pipeline/blox/itt_forget.js` (memory bubbles over heads, Grandpa vs Mr Pike and the 50-year lawnmower, Mrs Lee's MARCH 3, 1990 grudge, forgotten birthday party, HAPPY 100 YEARS square, brick grudge wall between the tables, NO CAKE bakery, "what are we even fighting about?", handshake, SORRY bubbles, FIGHT JUDGE desk). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, nobody EVER forgets… except me 🧠 #shorts
+**Caption:** In this town, nobody ever forgets anything… except me 🧠 What would YOU want to forget? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** What's one thing you WISH you could forget? 👇🧠
+vidIQ postId da30acf1-1157-4d66-b622-949e473c43a4 (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later).
+
+### 40. In This Town ep.24: superpowers at 12… except me (complete story, 84.7 s) — 6:30 pm
+**File:** `40_itt_powers.mp4`. Source: `shorts/40-itt-powers/` + `pipeline/blox/itt_powers.js` (dad lifts a car, mom flies, speedy sister, stretchy mailman arm, HAPPY 12TH backyard + POWER: NONE, Brad freezes a soda can, mom drops into a bush, dad can't lift a sandwich, winter fair: sneeze ice burst, frozen fountain/cars/dad/mom, hand on the shoulder, everything melts, POWER: OFF, Brad carries the backpacks, flying kid falls into the party cake). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, everyone gets a superpower at 12… except me ⚡ #shorts
+**Caption:** In this town, everybody gets a superpower on their 12th birthday… except me ⚡ What power would YOU want? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** What power would YOU get at 12? 👇⚡
+vidIQ postId 948ac529-ee01-4eca-9515-5e07f099c85d (TikTok + Instagram timed 6:30; YouTube published at 6:30 by send_later).
+
 ## Thu Dec 3, 2026 (nightly autopilot)
 ### 39. In This Town ep.23: anger makes your hair grow (complete story, 80.9 s) — 12:30 pm
 **File:** `39_itt_hair.mp4`. Source: `shorts/39-itt-hair/` + `pipeline/blox/itt_hair.js` (hair spike + back hair that grows a foot per angry beat, school bus in traffic, referee hug, barber with MY 3/4 BOATS poster, grandpa's hair blanket, controller snatch, 1-2-3 counter, town fair Ferris wheel + fire truck ladder too short, hair shooting up 10/20/50 FEET, twisted hair rope, brother slides down). Voice: free ITT clone v2. Music: Numbers.

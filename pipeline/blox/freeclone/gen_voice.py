@@ -96,7 +96,7 @@ lst = open(f'{out}/list.txt', 'w'); sil = {}
 for i, (p, l) in enumerate(zip(parts, lines)):
     lst.write(f"file '{os.path.abspath(p)}'\n")
     gap = 0.55 if l.endswith('...') or l.endswith('?') else 0.3
-    if i in LONG: gap = 0.7
+    if i in LONG: gap = float(os.environ.get('LONG_GAP', 0.7))
     g = f'{out}/gap{int(gap*100)}.wav'
     if g not in sil: subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=mono', '-t', str(gap), g], check=True); sil[g] = 1
     lst.write(f"file '{os.path.abspath(g)}'\n")

@@ -1,5 +1,19 @@
 # Upload sheet
 
+## Sat Dec 5, 2026 (nightly autopilot)
+### 42. In This Town ep.26: every HUSS makes electricity (our take on the "Huss Huss Huss" meme, 76 s) — 6:30 pm, POSTED BY THE USER with the trending sound
+**Files:** `42_itt_huss_final.mp4` (Numbers mix) and `42_itt_huss_forsound.mp4` (no music: voice + SFX, 1.1 s gap after the hook for the trending "huss huss huss"). Source: `shorts/42-itt-huss/` + `pipeline/blox/itt_huss.js` (night town, HUSS COURT with 6 lamps that light per huss, Main Street block party with string lights + generator, blackout, 300 people dribbling, bed ending). Voice: free ITT clone v2 (line 18 re-cut by hand). Not scheduled in vidIQ (special request).
+**YouTube title:** In this town, everyone parties… except me. Every HUSS powers the city 🏀⚡ #shorts
+**Caption:** In this town, every huss makes electricity… and I'm the only one training 🏀⚡ What would YOU huss for? 👇 #huss #husshusshuss #viral #trending #inthistown #roblox #animation
+**Pinned comment (add by hand):** What would YOU huss for? 👇
+
+### 43. In This Town ep.27: the pickle surprise party (standalone sequel of "everyone hears your thoughts… except mine", 82 s) — 12:30 pm
+**File:** `43_itt_pickles.mp4`. Source: `shorts/43-itt-pickles/` + `pipeline/blox/itt_pickles.js` (thought bubbles, LOCKED bubble for the hero, kitchen, plan room, bakery square, THINK: PICKLES sign, park with trees + pickle cake). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, everyone hears your thoughts… except mine 🥒 #shorts
+**Caption:** Same town: everyone hears your thoughts… except mine 🤫 So I threw the first surprise party ever 🥒 What word would YOU think to hide a secret? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** What word would YOU think to hide a secret? 👇
+vidIQ postId 245696d1-df92-457b-a134-61edb7789b04 (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later trig_013QvuHmztRnfeWeVM6gm1ue).
+
 ## Auto-posting (set up Nov 15, 2026)
 Claude posts directly to YouTube, TikTok and Instagram through **vidIQ** (all 3 curio.create accounts connected, can publish).
 1. Finished mp4 is pushed to the public GitHub repo **mcabral02/curio.upload** (`videos/`), only finished videos go there; the main repo Yt.motion stays private.

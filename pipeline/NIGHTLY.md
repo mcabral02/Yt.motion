@@ -72,6 +72,8 @@ Subs slowed from ~20/day (Nov 23-29) to ~12/day (Dec 1-3: 158 -> 178). Cause: no
 - Make the last image loop into the first frame (same place/pose as the opening) so replays count.
 - About 1 day in 3, make a standalone sequel of a breakout ("whatever you draw becomes real" 13.9k/+24, "can't laugh out loud"
   16.9k/+35, "everyone hears your thoughts" p2 8.1k/+45): same rule, new complete story, title says it's the same town.
+- Trending memes: when the user asks for one, use the meme's core idea inside a real ITT rule + twist, never a copy of the original clip.
+  A trending SOUND is added by the user inside the app (never ripped into our file): give him a no-music `_forsound.mp4` + steps.
 - Titles: "In this town, <rule>… <twist hook>" (e.g. "…so I thought LOUD", "…except me"), one emoji, #shorts.
 
 ## Production recipe (measured 2026-11-29/30)
@@ -153,3 +155,18 @@ Subs slowed from ~20/day (Nov 23-29) to ~12/day (Dec 1-3: 158 -> 178). Cause: no
   (in a 10-deep room shoot from high up instead). Sound scripts need `D = lambda i: S1(i) - S0(i)` if they call D() (the hair template
   doesn't define it). Overlap the renders: queue ep.2's halves to start as each ep.1 half finishes (`/root/ep/forget_q.sh` pattern):
   both episodes rendered in ~2 h 40 min total.
+- 2026-12-04 (chat): one-time SPECIAL REQUEST for the Sat Dec 5 posts: a "Huss Huss Huss" meme episode, our own version, with the REAL sound
+  added by the user in-app (a no-music `_forsound.mp4` + steps, not auto-posted). Done by the Dec 4 night run; section removed after it.
+- 2026-12-04 night run (for Sat Dec 5): made ITT ep.26 "everybody parties every night… except me: every HUSS makes electricity" (76 s,
+  6:30 pm, handed to the user as `42_itt_huss_final.mp4` + `42_itt_huss_forsound.mp4`, NOT scheduled) and ITT ep.27 "everyone hears
+  your thoughts… except mine" standalone sequel: the first surprise party, hidden behind the word PICKLES (82 s, 12:30 pm, scheduled:
+  TikTok/IG timed in vidIQ, YouTube by send_later). Both follow the Premise rule, end on a question and loop into the opening shot.
+  Pick: second slot = ITT again (a breakout sequel, due 1 day in 3: the last one was Dec 1), on the last measured numbers (Dec 1 run:
+  ITT 4.6 subs per 1k views vs Zack D. 0.4, 3d counter none): Windsor's daily YouTube quota was already used up at 8:15 pm again.
+  Lessons: gen_voice now takes `LONG_GAP=1.1` (env) for a longer pause after the LONG lines (used for the 1.1 s gap after the hook).
+  A chunk of three one-word lines ("Huss. Huss. Huss.") got cut wrong (0.48 s, the rest spilled into the next line): check SENT durations
+  of short lines and re-cut the chunk by silencedetect (or reuse a good take of the same words). Whisper hears "huss" as "hush" (fine).
+  `NS.add(x).rotation...` rotates the whole SCENE (add() returns the parent): always set transforms on the mesh. A lying character's head
+  points to -z: put the root ~1 unit in front of the pillow and shoot from the side, high. Never put a camera behind a character in
+  a row/ring (the back fills the frame) or inside a building/tree crown (bakery at FX, FZ-4; park trees). Renders: huss ~3 s/frame,
+  day park/square ~2.7-4 s/frame; both episodes ~1 h 50 min overlapped. Voices ~45 min for both.

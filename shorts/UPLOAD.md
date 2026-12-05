@@ -13,6 +13,7 @@
 **Caption:** Same town: everyone hears your thoughts… except mine 🤫 So I threw the first surprise party ever 🥒 What word would YOU think to hide a secret? 👇 #viral #trending #inthistown #roblox #animation #story
 **Pinned comment (add by hand):** What word would YOU think to hide a secret? 👇
 vidIQ postId 245696d1-df92-457b-a134-61edb7789b04 (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later trig_013QvuHmztRnfeWeVM6gm1ue).
+Links: YouTube https://www.youtube.com/watch?v=bhAT6z2BZqY
 
 ## Auto-posting (set up Nov 15, 2026)
 Claude posts directly to YouTube, TikTok and Instagram through **vidIQ** (all 3 curio.create accounts connected, can publish).

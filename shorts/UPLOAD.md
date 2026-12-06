@@ -15,6 +15,7 @@ Links: YouTube https://www.youtube.com/watch?v=3pGg6NUpJ9g
 **Caption:** In this town, everyone sees a countdown to their soulmate… except me 💘 How many days do YOU have left? 👇 #viral #trending #inthistown #roblox #animation #story
 **Pinned comment (add by hand):** What number do you think is over YOUR head right now? 💘👇
 vidIQ postId 7de036b9-95b6-4665-b760-296641491d8e (TikTok + Instagram timed 18:30; YouTube published at 18:30 by send_later trig_0148jUsd8PcZwTmVsb9ppRwJ).
+Links: YouTube https://www.youtube.com/watch?v=K006l10TjEU
 
 ## Sat Dec 5, 2026 (nightly autopilot)
 ### 42. In This Town ep.26: every HUSS makes electricity (our take on the "Huss Huss Huss" meme, 76 s) — 6:30 pm, POSTED BY THE USER with the trending sound

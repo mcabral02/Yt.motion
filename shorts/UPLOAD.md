@@ -7,6 +7,7 @@
 **Caption:** In this town, if you get embarrassed, you turn invisible… except me 🫣 What would make YOU disappear? 👇 #viral #trending #inthistown #roblox #animation #story
 **Pinned comment (add by hand):** What's the most embarrassing thing that ever happened to you? 👇 (no going invisible in the comments 👀)
 vidIQ postId 7871aca0-9423-4e69-ab59-17d2d4446735 (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later trig_01EArG6Zap9cTYRiNCSdM9Wz).
+Links: YouTube https://www.youtube.com/watch?v=3pGg6NUpJ9g
 
 ### 44. In This Town ep.28: the soulmate countdown… except me (complete story, 83.1 s) — 6:30 pm
 **File:** `44_itt_soul.mp4`. Source: `shorts/44-itt-soul/` + `pipeline/blox/itt_soul.js` (2D heart counters over every head, dashed EMPTY box over the hero and Mia, Leo's 312-day calendar, doctor's office, moving truck, sepia beach flashback framed as an old photo, grocery store; last shot loops into the first). Voice: free ITT clone v2. Music: Numbers.

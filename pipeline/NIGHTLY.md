@@ -170,3 +170,14 @@ Subs slowed from ~20/day (Nov 23-29) to ~12/day (Dec 1-3: 158 -> 178). Cause: no
   points to -z: put the root ~1 unit in front of the pillow and shoot from the side, high. Never put a camera behind a character in
   a row/ring (the back fills the frame) or inside a building/tree crown (bakery at FX, FZ-4; park trees). Renders: huss ~3 s/frame,
   day park/square ~2.7-4 s/frame; both episodes ~1 h 50 min overlapped. Voices ~45 min for both.
+- 2026-12-05 night run (for Sun Dec 6): made ITT ep.28 "everyone has a soulmate countdown over their head… except me" (his and Mia's
+  numbers hit zero at four, at the beach; 83.1 s, 6:30 pm) and ITT ep.29 "if you get embarrassed you turn invisible… except me" (the talent
+  show saved by the worst dance ever; 79.7 s, 12:30 pm). Both follow the Premise rule, end on a question and loop into the opening shot.
+  Pick: second slot = ITT again, on the last measured numbers (Dec 1 run: ITT 4.6 subs per 1k views vs Zack D. 0.4, 3d counter none):
+  Windsor's daily YouTube quota was used up again at 8:15 pm and vidIQ has 0 credits (renews Dec 14), so no fresh pull tonight.
+  No breakout sequel (last one Dec 4). Lessons: the session clone of Yt.motion starts on a detached HEAD: `git checkout -B main origin/main`
+  before the lock commit. Voices ~55 min for both, no OOM kill this time. 2D overlays (counters, POOF clouds) are cheap and read well.
+  A camera on the road side next to a parked truck ends up INSIDE it: keep road-side shots 10+ units away from the truck. In a seated
+  auditorium, cameras behind the audience see giant heads: shoot from the side or from high on the stage. Walk-ups along z need the camera
+  ~10 units out to keep both people in the narrow vertical frame. Renders ~1 h 50 min for both, overlapped (`~/ep/poof_q.sh` pattern).
+

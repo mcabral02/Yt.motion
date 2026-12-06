@@ -1,5 +1,20 @@
 # Upload sheet
 
+## Sun Dec 6, 2026 (nightly autopilot)
+### 45. In This Town ep.29: embarrassed = invisible… except me (complete story, 79.7 s) — 12:30 pm
+**File:** `45_itt_poof.mp4`. Source: `shorts/45-itt-poof/` + `pipeline/blox/itt_poof.js` (TOWN SCHOOL front, locker hallway, math classroom, auditorium with stage, curtains, spotlight and two benches; 2D POOF clouds, floating guitar + mic, worst-dance gesture loop, Emma vanishes, last shot loops into the first). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, if you get embarrassed, you turn INVISIBLE… except me 🫣 #shorts
+**Caption:** In this town, if you get embarrassed, you turn invisible… except me 🫣 What would make YOU disappear? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** What's the most embarrassing thing that ever happened to you? 👇 (no going invisible in the comments 👀)
+vidIQ postId 7871aca0-9423-4e69-ab59-17d2d4446735 (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later trig_01EArG6Zap9cTYRiNCSdM9Wz).
+
+### 44. In This Town ep.28: the soulmate countdown… except me (complete story, 83.1 s) — 6:30 pm
+**File:** `44_itt_soul.mp4`. Source: `shorts/44-itt-soul/` + `pipeline/blox/itt_soul.js` (2D heart counters over every head, dashed EMPTY box over the hero and Mia, Leo's 312-day calendar, doctor's office, moving truck, sepia beach flashback framed as an old photo, grocery store; last shot loops into the first). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, everyone has a soulmate countdown… except me 💘 #shorts
+**Caption:** In this town, everyone sees a countdown to their soulmate… except me 💘 How many days do YOU have left? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** What number do you think is over YOUR head right now? 💘👇
+vidIQ postId 7de036b9-95b6-4665-b760-296641491d8e (TikTok + Instagram timed 18:30; YouTube published at 18:30 by send_later trig_0148jUsd8PcZwTmVsb9ppRwJ).
+
 ## Sat Dec 5, 2026 (nightly autopilot)
 ### 42. In This Town ep.26: every HUSS makes electricity (our take on the "Huss Huss Huss" meme, 76 s) — 6:30 pm, POSTED BY THE USER with the trending sound
 **Files:** `42_itt_huss_final.mp4` (Numbers mix) and `42_itt_huss_forsound.mp4` (no music: voice + SFX, 1.1 s gap after the hook for the trending "huss huss huss"). Source: `shorts/42-itt-huss/` + `pipeline/blox/itt_huss.js` (night town, HUSS COURT with 6 lamps that light per huss, Main Street block party with string lights + generator, blackout, 300 people dribbling, bed ending). Voice: free ITT clone v2 (line 18 re-cut by hand). Not scheduled in vidIQ (special request).

@@ -15,6 +15,7 @@ Links: YouTube https://www.youtube.com/watch?v=-h2V1TYnpbU
 **Caption:** In this town, when you're happy, you glow… except me ✨ So I told the worst joke ever. What's the worst joke YOU know? 👇 #viral #trending #inthistown #roblox #animation #story
 **Pinned comment (add by hand):** Drop the WORST joke you know. Best (worst) one gets pinned 😂👇
 vidIQ postId 0da3e2c7-c213-4b26-aa06-199e1adfe4de (TikTok + Instagram timed 18:30; YouTube published at 18:30 by send_later trig_01XsjtsqGd4UWusJwnBCu7Tf).
+Links: YouTube https://www.youtube.com/watch?v=vsx2OnNVevo · TikTok https://www.tiktok.com/@curio.create/video/7716708499295620372 · Instagram https://www.instagram.com/reel/DgqnOHpRZrs/
 
 ## Sun Dec 6, 2026 (nightly autopilot)
 ### 45. In This Town ep.29: embarrassed = invisible… except me (complete story, 79.7 s) — 12:30 pm

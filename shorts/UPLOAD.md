@@ -7,6 +7,7 @@
 **Caption:** In this town, everybody can rewind time 10 seconds… except me ⏪ But I'm the only one who remembers. What would YOU rewind? 👇 #viral #trending #inthistown #roblox #animation #story
 **Pinned comment (add by hand):** You get ONE 10-second rewind today. What are you using it on? ⏪👇
 vidIQ postId 36007db2-e3c1-400a-ba18-62b39ff00ce8 (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later trig_01AvfnLRiozYNX2qX5Axx19j).
+Links: YouTube https://www.youtube.com/watch?v=-h2V1TYnpbU
 
 ### 46. In This Town ep.30: you glow when you're happy… except me (complete story, 84 s) — 6:30 pm
 **File:** `46_itt_glow.mp4`. Source: `shorts/46-itt-glow/` + `pipeline/blox/itt_glow.js` (snowy night town, glow = point lights + 2D halos, A+ test, pink "too bright" couple, birthday room, joke book, blackout (lamps/windows off), lost brother Leo in the park, hero on a car roof telling the Frost joke, Main Street lighting up like a runway, first glow hug, TOWN POWER CO. JOKE NIGHT billboard; last shot loops into the first). Voice: free ITT clone v2. Music: Numbers.

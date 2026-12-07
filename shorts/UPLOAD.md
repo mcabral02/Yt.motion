@@ -1,5 +1,20 @@
 # Upload sheet
 
+## Mon Dec 7, 2026 (nightly autopilot)
+### 47. In This Town ep.31: everybody can rewind 10 seconds… except me (complete story, 84.4 s) — 12:30 pm
+**File:** `47_itt_rewind.mp4`. Source: `shorts/47-itt-rewind/` + `pipeline/blox/itt_rewind.js` (snowy street trip + REWIND, coffee spill, "say something dumb", 7 x 8 test, pancake x6 kitchen, winter festival square with giant tree, ladder, golden star, Grandma's chair, VHS rewind overlay + LOOP #1..#300 counter, star caught one-handed, tree lights up, night scene with Zoe who rewinds "I like you"; last shot loops into the first). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, everyone can REWIND 10 seconds… except me ⏪ #shorts
+**Caption:** In this town, everybody can rewind time 10 seconds… except me ⏪ But I'm the only one who remembers. What would YOU rewind? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** You get ONE 10-second rewind today. What are you using it on? ⏪👇
+vidIQ postId 36007db2-e3c1-400a-ba18-62b39ff00ce8 (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later trig_01AvfnLRiozYNX2qX5Axx19j).
+
+### 46. In This Town ep.30: you glow when you're happy… except me (complete story, 84 s) — 6:30 pm
+**File:** `46_itt_glow.mp4`. Source: `shorts/46-itt-glow/` + `pipeline/blox/itt_glow.js` (snowy night town, glow = point lights + 2D halos, A+ test, pink "too bright" couple, birthday room, joke book, blackout (lamps/windows off), lost brother Leo in the park, hero on a car roof telling the Frost joke, Main Street lighting up like a runway, first glow hug, TOWN POWER CO. JOKE NIGHT billboard; last shot loops into the first). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, when you're happy, you GLOW… except me ✨ #shorts
+**Caption:** In this town, when you're happy, you glow… except me ✨ So I told the worst joke ever. What's the worst joke YOU know? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** Drop the WORST joke you know. Best (worst) one gets pinned 😂👇
+vidIQ postId 0da3e2c7-c213-4b26-aa06-199e1adfe4de (TikTok + Instagram timed 18:30; YouTube published at 18:30 by send_later trig_01XsjtsqGd4UWusJwnBCu7Tf).
+
 ## Sun Dec 6, 2026 (nightly autopilot)
 ### 45. In This Town ep.29: embarrassed = invisible… except me (complete story, 79.7 s) — 12:30 pm
 **File:** `45_itt_poof.mp4`. Source: `shorts/45-itt-poof/` + `pipeline/blox/itt_poof.js` (TOWN SCHOOL front, locker hallway, math classroom, auditorium with stage, curtains, spotlight and two benches; 2D POOF clouds, floating guitar + mic, worst-dance gesture loop, Emma vanishes, last shot loops into the first). Voice: free ITT clone v2. Music: Numbers.

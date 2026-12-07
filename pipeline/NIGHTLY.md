@@ -181,3 +181,15 @@ Subs slowed from ~20/day (Nov 23-29) to ~12/day (Dec 1-3: 158 -> 178). Cause: no
   auditorium, cameras behind the audience see giant heads: shoot from the side or from high on the stage. Walk-ups along z need the camera
   ~10 units out to keep both people in the narrow vertical frame. Renders ~1 h 50 min for both, overlapped (`~/ep/poof_q.sh` pattern).
 
+- 2026-12-06 night run (for Mon Dec 7): made ITT ep.30 "when you're happy you glow… except me" (winter blackout, his worst joke lights up
+  Main Street and brings lost little brother Leo home; 84 s, 6:30 pm) and ITT ep.31 "everybody can rewind 10 seconds… except me" (and he's the
+  only one who remembers: the winter-festival star loop, Zoe rewinds "I like you"; 84.4 s, 12:30 pm). Both follow the Premise rule, end on a
+  question and loop into the opening shot. Pick: second slot = ITT again, on the last measured numbers (Dec 1 run: ITT 4.6 subs per 1k views
+  vs Zack D. 0.4, 3d counter none): Windsor's daily YouTube quota was used up at 8:15 pm again and vidIQ has 0 credits (renews Dec 14).
+  No breakout sequel (last one Dec 4; next due ~Dec 7-8).
+  Lessons: snow = set the kit's cached grass material colour (`mat(PAL.grass, {rough:.95, coat:0, map: tex('grass',110,110)}).color.set(...)`).
+  "Glow" = a fixed pool of PointLights moved to the glowing characters each frame + a 2D 'lighter' halo (clamp its radius, or close-ups
+  white out). Blackout = street lamp/porch/window materials to 0, moon dimmed, exposure 1.85 -> 1.25. A parked car prop near the action
+  blocked 4 cameras on the first stills sheet: keep props 15+ units from other shots. VHS "rewind" = time-remap the shot (forward, reverse
+  0.55 s, forward again) + blue tint/scanline overlay. Whisper base.en misheard "golden star"; `small.en` confirmed it (check before re-voicing).
+  Voices ~60 min for both (no OOM), renders ~2 h overlapped (`rewind_q.sh` pattern). `stills.sh <ep>` makes the sentence-midpoint sheet.

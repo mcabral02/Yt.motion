@@ -15,6 +15,7 @@ Links: YouTube https://www.youtube.com/watch?v=izbI1VKrrUY · TikTok https://www
 **Caption:** In this town, everybody follows the script… except me 🎬 The sky was a painted wall. If YOU could write this town's next rule, what would it be? 👇 #viral #trending #inthistown #roblox
 **Pinned comment (add by hand):** You get the marker. Write this town's NEXT rule 👇 Best one becomes an episode ✍️
 vidIQ postId e44cdb1c-e64c-4cd8-95e6-a5638383db52 (TikTok + Instagram timed 18:30; YouTube published at 18:30 by send_later trig_01A6HpqFd1ck67ETsxGNpBUg).
+Links: YouTube https://www.youtube.com/watch?v=HhtdFm1Dn1k · TikTok https://www.tiktok.com/@curio.create/video/7717079576383376661 · Instagram https://www.instagram.com/reel/DgtMBB2K774/
 
 ## Mon Dec 7, 2026 (nightly autopilot)
 ### 47. In This Town ep.31: everybody can rewind 10 seconds… except me (complete story, 84.4 s) — 12:30 pm

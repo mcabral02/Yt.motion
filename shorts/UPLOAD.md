@@ -7,6 +7,7 @@
 **Caption:** In this town, at 13 everyone gets ONE text from their future self… except me 📱 What would YOUR future self text you? 👇 #viral #trending #inthistown #roblox
 **Pinned comment (add by hand):** Your future self gets ONE text to send you. What does it say? 📱👇
 vidIQ postId 82a7d0d3-2d52-418a-b3e0-fa904403027e (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later trig_016xTkbYe5W5zVKoL7cWYVpZ).
+Links: YouTube https://www.youtube.com/watch?v=izbI1VKrrUY · TikTok https://www.tiktok.com/@curio.create/video/7716987267935456533 · Instagram https://www.instagram.com/reel/Dgsi-9ihaMa/
 
 ### 48. In This Town ep.32: everybody follows the script… except me (one-time special: the town is our TV set, 76.3 s) — 6:30 pm
 **File:** `48_itt_studio.mp4`. Source: `shorts/48-itt-studio/` (lines.txt = speaker|line) + `pipeline/blox/itt_studio.js` (spotlight falls, painted sky panel with a seam tips over, CURIO.CREATE STUDIOS soundstage, control room with monitors of our past sets, red STAFF ONLY hallway with doors named after our past rules, actors on coffee break, writers' room whiteboard, hero writes his own rule, security, clapperboard TAKE 2, "the kid writes the rules"). Voices (all free): hero = ITT clone v2; director = Chatterbox default voice; security = same voice x0.88 (`freeclone/gen_crew.py` + `assemble.py`). Captions tinted per speaker. Music: Numbers.

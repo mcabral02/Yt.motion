@@ -1,5 +1,20 @@
 # Upload sheet
 
+## Tue Dec 8, 2026 (nightly autopilot)
+### 49. In This Town ep.33: everyone gets a text from their future self… except me (complete story, 72 s) — 12:30 pm
+**File:** `49_itt_future.mp4`. Source: `shorts/49-itt-future/` + `pipeline/blox/itt_future.js` (snowy street, future-self text bubbles (2D phone card), cafeteria fish, Grandpa + Rosa bench, Leo's blue bike + trophy, midnight bedroom, classroom theories, Mia "careful who you trust", frozen-lake ice festival, mayor's puppy, cracks, hero slides flat on the ice, hug, midnight text from future me, fish callback; last shot loops into the first). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, everyone gets a text from their future self… except me 📱 #shorts
+**Caption:** In this town, at 13 everyone gets ONE text from their future self… except me 📱 What would YOUR future self text you? 👇 #viral #trending #inthistown #roblox
+**Pinned comment (add by hand):** Your future self gets ONE text to send you. What does it say? 📱👇
+vidIQ postId 82a7d0d3-2d52-418a-b3e0-fa904403027e (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later trig_016xTkbYe5W5zVKoL7cWYVpZ).
+
+### 48. In This Town ep.32: everybody follows the script… except me (one-time special: the town is our TV set, 76.3 s) — 6:30 pm
+**File:** `48_itt_studio.mp4`. Source: `shorts/48-itt-studio/` (lines.txt = speaker|line) + `pipeline/blox/itt_studio.js` (spotlight falls, painted sky panel with a seam tips over, CURIO.CREATE STUDIOS soundstage, control room with monitors of our past sets, red STAFF ONLY hallway with doors named after our past rules, actors on coffee break, writers' room whiteboard, hero writes his own rule, security, clapperboard TAKE 2, "the kid writes the rules"). Voices (all free): hero = ITT clone v2; director = Chatterbox default voice; security = same voice x0.88 (`freeclone/gen_crew.py` + `assemble.py`). Captions tinted per speaker. Music: Numbers.
+**YouTube title:** In this town, everybody follows the script… except me 🎬 #shorts
+**Caption:** In this town, everybody follows the script… except me 🎬 The sky was a painted wall. If YOU could write this town's next rule, what would it be? 👇 #viral #trending #inthistown #roblox
+**Pinned comment (add by hand):** You get the marker. Write this town's NEXT rule 👇 Best one becomes an episode ✍️
+vidIQ postId e44cdb1c-e64c-4cd8-95e6-a5638383db52 (TikTok + Instagram timed 18:30; YouTube published at 18:30 by send_later trig_01A6HpqFd1ck67ETsxGNpBUg).
+
 ## Mon Dec 7, 2026 (nightly autopilot)
 ### 47. In This Town ep.31: everybody can rewind 10 seconds… except me (complete story, 84.4 s) — 12:30 pm
 **File:** `47_itt_rewind.mp4`. Source: `shorts/47-itt-rewind/` + `pipeline/blox/itt_rewind.js` (snowy street trip + REWIND, coffee spill, "say something dumb", 7 x 8 test, pancake x6 kitchen, winter festival square with giant tree, ladder, golden star, Grandma's chair, VHS rewind overlay + LOOP #1..#300 counter, star caught one-handed, tree lights up, night scene with Zoe who rewinds "I like you"; last shot loops into the first). Voice: free ITT clone v2. Music: Numbers.

@@ -1,5 +1,20 @@
 # Upload sheet
 
+## Wed Dec 9, 2026 (nightly autopilot)
+### 51. In This Town ep.35: at 9 pm everybody falls asleep… except me (complete story, 80.4 s) — 12:30 pm
+**File:** `51_itt_nine.mp4`. Source: `shorts/51-itt-nine/` + `pipeline/blox/itt_nine.js` (night town with Zzz overlays, Dad face-first in mashed potatoes, mailman asleep standing, taxi stops mid-road, nobody believes him (Leo, teacher), bakery fire (emissive flames + flicker light + 2D smoke), Mrs. Patel + baby asleep upstairs, garden hose, Mia with the extinguisher, her pretend-sleep flashback, burned bakery next morning, night walks; last shot loops into the first). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, at 9 PM everybody falls asleep… except me 😴 #shorts
+**Caption:** In this town, at exactly 9 PM everybody falls asleep… except me 😴 What would you do if you were the only one awake? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** You're the only one awake at night. What's the FIRST thing you do? 🌙👇
+vidIQ postId 33a3b375-6c64-44c8-b684-1c46a71135e6 (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later trig_01K6Qz4XVsQWV9YpZwoHArim).
+
+### 50. In This Town ep.34: everyone has a theme song… except me (complete story, 77.7 s) — 6:30 pm
+**File:** `50_itt_theme.mp4`. Source: `shorts/50-itt-theme/` + `pipeline/blox/itt_theme.js` (hallway with lockers, "NOW PLAYING" card (logo as the spinning record) + drawn floating notes per character, coach's drum solo gym, Grandpa's tuba on the street, Brad's heavy metal clears the hallway, Mia's pop song, silent hero marked absent, school-dance blackout (dark gym stage), Brad steals the $500 prize, hero tiptoes and snatches it, lights on, duet with Mia, Grandpa's tuba louder; synthesized theme stings in sound.py). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, everyone has a THEME SONG… except me 🎵 #shorts
+**Caption:** In this town, everyone has a theme song when they walk in… except me 🎵 What would yours be? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** What would YOUR theme song be? Drop it below 🎵👇
+vidIQ postId 00448989-86eb-4bfc-a366-d9ed65529631 (TikTok + Instagram timed 6:30; YouTube published at 6:30 by send_later trig_019FvGBARLDX3ia88WJrtPXS).
+
 ## Tue Dec 8, 2026 (nightly autopilot)
 ### 49. In This Town ep.33: everyone gets a text from their future self… except me (complete story, 72 s) — 12:30 pm
 **File:** `49_itt_future.mp4`. Source: `shorts/49-itt-future/` + `pipeline/blox/itt_future.js` (snowy street, future-self text bubbles (2D phone card), cafeteria fish, Grandpa + Rosa bench, Leo's blue bike + trophy, midnight bedroom, classroom theories, Mia "careful who you trust", frozen-lake ice festival, mayor's puppy, cracks, hero slides flat on the ice, hug, midnight text from future me, fish callback; last shot loops into the first). Voice: free ITT clone v2. Music: Numbers.

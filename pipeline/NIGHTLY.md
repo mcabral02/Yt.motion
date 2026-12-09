@@ -11,6 +11,22 @@ Right after cloning Yt.motion (`git checkout -B main origin/main`: the clone sta
 `mkdir -p locks && date +%F > locks/$(date +%F).lock && git add locks && git commit -m "nightly lock $(date +%F)" && git -c push.negotiate=true push`.
 If the push is rejected, `git pull --rebase --depth 1`; if `locks/<today>.lock` was already there, STOP quietly (no message, nothing made).
 
+## STEP 1: nightly upgrade (user, 2026-12-08) — decide, then make the Shorts
+Every night, BEFORE making the Shorts, decide on ONE upgrade that gets us to 1,000 subscribers sooner, or decide that none is needed
+tonight (that's a valid choice; say so in one line). The decision is yours. Options include:
+- a better topic/premise/format/posting strategy (from the data pull),
+- a useful skill or tool (find it, judge it, list it in the report for the user to add; write our own skills/scripts into the repo),
+- asking the user for a new tool, software or account (say exactly what, why, and what it costs; never buy anything),
+- a pipeline improvement (faster renders, better voice, better captions/sound),
+- the next step of **pipeline/STYLE_EVOLUTION.md** (our own original 2.5D look, not mass-produced, gradual, never cheap).
+Limits (BUDGET): the decision step itself <= ~15 min before production; research (<= 5 web searches, a few page reads) and stills prototypes
+happen while waiting on RENDERS (never while the voice is generating: OOM), or after both posts are scheduled. Production of the two
+Shorts always comes first: an upgrade must never delay or degrade them. Rules from AUTOPILOT still apply (visible style changes, identity,
+money, ElevenLabs = ask the user first). Report: one line "Upgrade tonight: …" in the final message (+ any yes/no question at the end).
+Log the upgrade in the Log line (and in STYLE_EVOLUTION.md's Log if it was a style step).
+Skills checked and rejected so far: graphify (2026-12-08: builds a code knowledge graph to save tokens on big codebases; our runs read
+~3 files, and each fresh nightly session would have to reinstall it and rebuild the graph with subagents, costing more tokens than it saves).
+
 ## BUDGET: credits and tokens (user, 2026-12-07: "manage your credit and token responsibly")
 Every run must spend as little as possible while keeping full quality. Rules:
 - **Money:** never buy, upgrade or top up anything. Any paid action that isn't listed as free below needs the user's yes first.
@@ -110,6 +126,8 @@ below on its own, as long as the data supports it and every change is logged her
   clock tower at x=-4; set transforms on the mesh (`add()` returns the parent); lying head points -z; seated audiences: shoot from the side.
   Sidewalk top is y=0.2 (place walkers there). Kid close-ups: distance >= 3.5 or heads get cut. A whiteboard/screen under several point
   lights blows out: use MeshBasicMaterial with a grey tint. A crowd shot from behind its middle member hides everyone: shoot from the side/above.
+- Render speed: a night town (`night: true` + buildTown) with 4+ PointLights renders ~3-5 s/frame per half (vs ~1.9 indoors/day):
+  a night-heavy episode takes ~70 min; keep street PointLights to 2 and reuse one pooled fire/glow light.
 - Cheap effects that read well: 2D overlays (counters, POOF clouds, halos, phone text cards, clapperboard), snow via grass material colour,
   glow via a pooled PointLight set, VHS rewind via time-remap + tint.
 
@@ -133,3 +151,9 @@ below on its own, as long as the data supports it and every change is logged her
   4th-wall, 3 free voices) 6:30 pm. Second slot = ITT again, ep.33 "a text from your future self… except me" 12:30 pm. Windsor (14 d, 48 h+):
   ITT thoughts-sequel 7.0k/+29 (4.2/1k), sneeze 7.6k/+27 (3.6), rain 1.2k/+5 (4.0), wish 2.7k/+8 (2.9) vs Zack D. déjà vu 1.1k/+2 (1.9),
   brain freeze 460/0, neck 130/0, key 102/0 (~1.0); 3d counter no data. Both ~72-76 s (a bit under target: write ~250 words next time).
+- 2026-12-08 (chat): STEP 1 nightly upgrade added (user's request) + pipeline/STYLE_EVOLUTION.md (own original 2.5D look, not mass-produced,
+  user approves visible steps); style Step A fixed for the Dec 8 run. graphify skill checked and not installed (reason in STEP 1).
+- 2026-12-08 run (posts Wed Dec 9): Upgrade tonight: none (style Step A samples were already sent in chat; waiting for the user's pick;
+  TONIGHT line deleted). Windsor (14 d, 48 h+): ITT pickles-sequel 9.7k/+30 (3.1/1k), soulmate 1.4k/+5 (3.5), embarrassed 1.4k/+4 (2.9),
+  huss 2.0k/+1 vs Zack D. brain freeze 446/0, déjà vu 103/0, key 39/0 => second slot = ITT. ep.34 "everyone has a THEME SONG… except me"
+  6:30 pm (77.7 s) + ep.35 "at 9 PM everybody falls asleep… except me" 12:30 pm (80.4 s). New devices: NOW PLAYING card, drawn notes, Zzz.

@@ -7,6 +7,7 @@
 **Caption:** In this town, if you sneeze, you swap bodies… and I sneezed next to my PRINCIPAL 🤧 Who would you never want to sneeze next to? 👇 #viral #trending #inthistown #roblox #animation #story
 **Pinned comment (add by hand):** You sneezed. Who are you stuck as for the whole day? 🤧👇
 vidIQ postId 1665f081-627c-4994-8812-b43d92794214 (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later).
+Links: YouTube https://www.youtube.com/watch?v=7RMaKeACwr4 · TikTok https://www.tiktok.com/@curio.create/video/7717729442046463253 · Instagram https://www.instagram.com/reel/Dgxsop9hhVH/
 
 ### 52. In This Town ep.36: nobody can say no… except me (complete story, 90.5 s) — 6:30 pm
 **File:** `52_itt_no.mp4`. Source: `shorts/52-itt-no/` + `pipeline/blox/itt_no.js` (YES / NO speech bubbles on the spoken word, RULE #1 sign, little brother driving the mail truck, Mister Grimm in a purple suit, SOLD stamps, GRIMM'S signs on the street, hero's first NO, Grimm on his knees, "can you give everything back?" YES!!!, keys back, NEED A NO? stand, Mom and the dishes). Voice: free ITT clone v2. Music: Numbers.

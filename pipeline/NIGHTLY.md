@@ -91,7 +91,7 @@ below on its own, as long as the data supports it and every change is logged her
 
 ## Growth rules
 - End every episode with ONE short question to the viewer tied to the rule. Last image loops into the first frame.
-- ~1 day in 3: a standalone sequel of a breakout (same rule, new complete story, title says it's the same town). Last sequel: Dec 4.
+- ~1 day in 3: a standalone sequel of a breakout (same rule, new complete story, title says it's the same town). Last sequel: Dec 10 (sneeze swap).
 - Trending memes/references: core idea inside our own story; "make it different" = change the premise's POINT OF VIEW, never copy clips,
   lines or characters. Short meme sound effects the user supplies and approves may be mixed in at the narrator's loudness.
 - Titles: "In this town, <rule>… <twist hook>", one emoji, #shorts.
@@ -100,7 +100,8 @@ below on its own, as long as the data supports it and every change is logged her
 - Clone Yt.motion (--depth 1) and curio.upload (`--depth 1 --filter=blob:none --sparse`, then `git sparse-checkout add --no-cone
   /videos/<file>.mp4`). Push with `git -c push.negotiate=true push`. If push fails, add_repo (access "push") for both.
 - Follow `pipeline/blox/README.md`: kit v7 + renderer + Chatterbox ITT clone + `assets/voice/itt_ref2.wav` + "Numbers" (`assets/music/`).
-  Templates: `pipeline/blox/itt_yawn.js`, `itt_hiccup.js`, `itt_name.js`, `itt_flip.js`, `itt_rewind.js` (multi-stage), `itt_studio.js` (multi-voice).
+  Templates: `pipeline/blox/itt_yawn.js`, `itt_hiccup.js`, `itt_name.js`, `itt_flip.js`, `itt_rewind.js` (multi-stage), `itt_studio.js` (multi-voice),
+  `itt_no.js` (best start: word-timed YES/NO speech bubbles, SOLD stamp, fill light for faces turned from the sun, WT() word-time helper).
 - Symlink `/root/blox`, `/root/vc`, `/root/ep`, `/root/cb` to `/home/claude/...`; set `ITT_MUSIC=<repo>/assets/music/numbers_temporex.mp3`.
 - Venv: start `bash setup` FIRST with CPU torch wheels (`--extra-index-url https://download.pytorch.org/whl/cpu`, ~5 min).
 - Page server: `python3 -m http.server 8767 --bind 127.0.0.1` in /root/blox as a background command with the max timeout.
@@ -116,7 +117,8 @@ below on its own, as long as the data supports it and every change is logged her
 - Extra voices (free): `freeclone/gen_crew.py crew.txt dir` (Chatterbox default voice, D = x1.0, G = x0.88) + `freeclone/assemble.py
   lines.txt narrdir crewdir outdir` (lines.txt = `N|D|G|<line>`). Captions tinted per speaker (`SPK` string in the episode .js).
 - **Never render while the voice is generating (OOM).** Make the stills sheet with fake timings while the voice runs? NO render at all
-  during voice; do it right after. `stills.sh <ep>` = sentence-midpoint sheet at 270x480.
+  during voice; do it right after. `stills.sh <ep>` = sentence-midpoint sheet at 270x480;
+  `sheet.sh <ep> <name> t1 t2 …` = 27 chosen times on one sheet (check the beats the midpoints miss).
 - Render 720x1280, `EX='&msaa=2'`, two halves in parallel (START/END), ~3 s/frame per half; overlap episodes (queue ep.2's halves as ep.1's
   finish). Then concat + sound.py (`**ITT_MIX` v2; define `D = lambda i: S1(i) - S0(i)` if used) + mux + lanczos 1080x1920 **crf 22**.
   `pipeline/blox/run_ep.sh`. A background command dies after 2 h: one episode per command (`setsid nohup … & disown` survives);
@@ -129,7 +131,8 @@ below on its own, as long as the data supports it and every change is logged her
 - Render speed: a night town (`night: true` + buildTown) with 4+ PointLights renders ~3-5 s/frame per half (vs ~1.9 indoors/day):
   a night-heavy episode takes ~70 min; keep street PointLights to 2 and reuse one pooled fire/glow light.
 - Cheap effects that read well: 2D overlays (counters, POOF clouds, halos, phone text cards, clapperboard), snow via grass material colour,
-  glow via a pooled PointLight set, VHS rewind via time-remap + tint.
+  glow via a pooled PointLight set, VHS rewind via time-remap + tint,
+  speech bubbles on the spoken word, chest name tags + swap orbs (itt_principal.js).
 
 ## Posting
 - Push the mp4 to curio.upload `videos/`, `vidiq_video_upload` from the raw GitHub URL, one draft for YouTube + TikTok + Instagram.
@@ -157,3 +160,8 @@ below on its own, as long as the data supports it and every change is logged her
   TONIGHT line deleted). Windsor (14 d, 48 h+): ITT pickles-sequel 9.7k/+30 (3.1/1k), soulmate 1.4k/+5 (3.5), embarrassed 1.4k/+4 (2.9),
   huss 2.0k/+1 vs Zack D. brain freeze 446/0, déjà vu 103/0, key 39/0 => second slot = ITT. ep.34 "everyone has a THEME SONG… except me"
   6:30 pm (77.7 s) + ep.35 "at 9 PM everybody falls asleep… except me" 12:30 pm (80.4 s). New devices: NOW PLAYING card, drawn notes, Zzz.
+- 2026-12-09 run (posts Thu Dec 10): Upgrade tonight: word-timed speech bubbles + chest name tags (code in itt_no.js / itt_principal.js) and
+  sheet.sh. No style step: round 4 stills still wait for the user's pick. Windsor (14 d, 48 h+, per 1k): thoughts p2 9.1k/+44 (4.9), sneeze 7.6k/+27 (3.6),
+  pickles 9.8k/+30 (3.1), soulmate 1.7k/+5 (3.0), rewind 1.1k/+6 (5.3, small) vs Zack D. brain freeze 435/0, déjà vu 70/0 => second slot = ITT.
+  ep.36 "nobody can say NO… except me" 6:30 pm (90.5 s) + ep.37 sneeze-swap sequel "I became my PRINCIPAL" 12:30 pm (88.2 s). Drawn moustaches
+  don't show on blk faces: add a mesh (see stone in itt_principal.js). Run took ~3.5 h (voices ~65 min, renders ~2 h).

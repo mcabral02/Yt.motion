@@ -15,6 +15,7 @@ Links: YouTube https://www.youtube.com/watch?v=7RMaKeACwr4 · TikTok https://www
 **Caption:** In this town, nobody can say no… except me 🙅 Then a man in a shiny suit asked for our house. What would YOU ask for? 👇 #viral #trending #inthistown #roblox #animation #story
 **Pinned comment (add by hand):** Nobody can say no to you today. What's the FIRST thing you ask for? 👇🙅
 vidIQ postId c945b210-49f5-41cb-920f-590bba11ee32 (TikTok + Instagram timed 6:30; YouTube published at 6:30 by send_later).
+Links: YouTube https://www.youtube.com/watch?v=WfkJKHl-lfU · TikTok https://www.tiktok.com/@curio.create/video/7717821745280847124 · Instagram https://www.instagram.com/reel/DgyVrRXTXhY/
 
 ## Wed Dec 9, 2026 (nightly autopilot)
 ### 51. In This Town ep.35: at 9 pm everybody falls asleep… except me (complete story, 80.4 s) — 12:30 pm

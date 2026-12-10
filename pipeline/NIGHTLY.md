@@ -90,6 +90,10 @@ below on its own, as long as the data supports it and every change is logged her
 4. Log the numbers and the reason (one line). Sunday: use the `video-performance-audit` skill if listed.
 
 ## Growth rules
+- **OPEN LOOPS (user, 2026-12-10, every format):** write every script as a chain of open/close loops per `pipeline/LOOPS.md`
+  (hook opens the biggest loop, every line answers the last question AND opens a stranger one, max ~6 s without an open, no "and then"
+  lists). Tag it in `shorts/<ep>/loops.txt` and run `python3 pipeline/loopcheck.py shorts/<ep>/loops.txt` BEFORE the voice; rewrite
+  until PASS. TEST from Dec 11: compare % viewed of the next 5 ITT episodes with the 5 before (log "TEST: open loops").
 - End every episode with ONE short question to the viewer tied to the rule. Last image loops into the first frame.
 - ~1 day in 3: a standalone sequel of a breakout (same rule, new complete story, title says it's the same town). Last sequel: Dec 10 (sneeze swap).
 - Trending memes/references: core idea inside our own story; "make it different" = change the premise's POINT OF VIEW, never copy clips,

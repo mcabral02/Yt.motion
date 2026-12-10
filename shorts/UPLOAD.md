@@ -1,5 +1,20 @@
 # Upload sheet
 
+## Thu Dec 10, 2026 (nightly autopilot)
+### 53. In This Town ep.37: I swapped bodies with my principal (standalone sequel of the sneeze swap, complete story, 88.2 s) — 12:30 pm
+**File:** `53_itt_principal.mp4`. Source: `shorts/53-itt-principal/` + `pipeline/blox/itt_principal.js` (hallway sneeze + swap orbs, chest name tags ME / PRINCIPAL showing who is inside, real 3D mustache, pepper + feather tries, principal's office PA announcement, pizza cafeteria chant, "RULE 14" detention, front steps talk, feather on the nose, NOBODY EATS ALONE, Brad swaps with the class hamster). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, if you sneeze you SWAP bodies… so I became my PRINCIPAL 🤧 #shorts
+**Caption:** In this town, if you sneeze, you swap bodies… and I sneezed next to my PRINCIPAL 🤧 Who would you never want to sneeze next to? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** You sneezed. Who are you stuck as for the whole day? 🤧👇
+vidIQ postId 1665f081-627c-4994-8812-b43d92794214 (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later).
+
+### 52. In This Town ep.36: nobody can say no… except me (complete story, 90.5 s) — 6:30 pm
+**File:** `52_itt_no.mp4`. Source: `shorts/52-itt-no/` + `pipeline/blox/itt_no.js` (YES / NO speech bubbles on the spoken word, RULE #1 sign, little brother driving the mail truck, Mister Grimm in a purple suit, SOLD stamps, GRIMM'S signs on the street, hero's first NO, Grimm on his knees, "can you give everything back?" YES!!!, keys back, NEED A NO? stand, Mom and the dishes). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, nobody can say NO… except me 🙅 #shorts
+**Caption:** In this town, nobody can say no… except me 🙅 Then a man in a shiny suit asked for our house. What would YOU ask for? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** Nobody can say no to you today. What's the FIRST thing you ask for? 👇🙅
+vidIQ postId c945b210-49f5-41cb-920f-590bba11ee32 (TikTok + Instagram timed 6:30; YouTube published at 6:30 by send_later).
+
 ## Wed Dec 9, 2026 (nightly autopilot)
 ### 51. In This Town ep.35: at 9 pm everybody falls asleep… except me (complete story, 80.4 s) — 12:30 pm
 **File:** `51_itt_nine.mp4`. Source: `shorts/51-itt-nine/` + `pipeline/blox/itt_nine.js` (night town with Zzz overlays, Dad face-first in mashed potatoes, mailman asleep standing, taxi stops mid-road, nobody believes him (Leo, teacher), bakery fire (emissive flames + flicker light + 2D smoke), Mrs. Patel + baby asleep upstairs, garden hose, Mia with the extinguisher, her pretend-sleep flashback, burned bakery next morning, night walks; last shot loops into the first). Voice: free ITT clone v2. Music: Numbers.

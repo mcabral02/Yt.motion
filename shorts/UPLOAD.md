@@ -7,6 +7,7 @@
 **Caption:** In this town, everyone has a number over their head that shows how many people like them… except me 🔢 Huge number, or no number at all? 👇 #viral #trending #inthistown #roblox #animation #story
 **Pinned comment (add by hand):** What number would be over YOUR head right now? 🔢👇
 vidIQ postId 71da3b65-b650-4e11-8751-e12ee04f49e8 (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later trig_01LBCktYsLFLeQ54pbUoJye4).
+Links: YouTube https://www.youtube.com/watch?v=MPzvWJLdTIc · TikTok https://www.tiktok.com/@curio.create/video/7718100357804559637 · Instagram https://www.instagram.com/reel/Dg0Ra3TSlYs/
 
 ### 54. In This Town ep.38: your heart beats out loud when you like someone… except mine (complete story, 93.5 s) — 6:30 pm
 **File:** `54_itt_heart.mp4`. Source: `shorts/54-itt-heart/` + `pipeline/blox/itt_heart.js` (2D lub-dub hearts with THUMP pops synced to heartbeat SFX, grey silent heart over the hero, mailman + bakery lady, Grandpa + Mrs. Rose, hallway "HEY, ROCK!", Brad's microphone plan, dance blackout with one heartbeat in the dark, it's Mia, "MIA, I LIKE YOU." bubble, his heart finally beats, car alarms on the street). Open-loop script (loops.txt PASS). Voice: free ITT clone v2. Music: Numbers.

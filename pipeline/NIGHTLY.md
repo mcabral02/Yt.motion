@@ -169,3 +169,8 @@ below on its own, as long as the data supports it and every change is logged her
   pickles 9.8k/+30 (3.1), soulmate 1.7k/+5 (3.0), rewind 1.1k/+6 (5.3, small) vs Zack D. brain freeze 435/0, déjà vu 70/0 => second slot = ITT.
   ep.36 "nobody can say NO… except me" 6:30 pm (90.5 s) + ep.37 sneeze-swap sequel "I became my PRINCIPAL" 12:30 pm (88.2 s). Drawn moustaches
   don't show on blk faces: add a mesh (see stone in itt_principal.js). Run took ~3.5 h (voices ~65 min, renders ~2 h).
+- 2026-12-10 run (posts Fri Dec 11): Upgrade tonight: none; the open-loops TEST starts with these two episodes (one change at a time).
+  Windsor (14 d, 48 h+, per 1k): rewind 1.1k/+6 (5.2), soulmate 1.7k/+5 (2.9), embarrassed 1.4k/+4 (2.8), glow 1.2k/+3 (2.4), future text
+  1.5k/+3 (2.0), script 1.1k/+2 (1.8) vs Zack D. brain freeze 375/0, deja vu 28/0, neck 23/0 => second slot = ITT. Note: new "except me" eps
+  plateau ~1.1-1.7k; breakouts stay secrets/body-swap (thoughts, sneeze). ep.38 "heart beats out loud... except mine" 6:30 pm (93.5 s) +
+  ep.39 "a number over your head... except me" 12:30 pm (80.9 s). Python 3.13 breaks chatterbox: make the venv with python3.11. ~3.5 h run.

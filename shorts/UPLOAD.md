@@ -1,5 +1,20 @@
 # Upload sheet
 
+## Fri Dec 11, 2026 (nightly autopilot)
+### 55. In This Town ep.39: everyone has a number over their head… except me (complete story, 80.9 s) — 12:30 pm
+**File:** `55_itt_number.mp4`. Source: `shorts/55-itt-number/` + `pipeline/blox/itt_number.js` (2D number tags over every head, live countdown 9,000 -> 2 on the spoken words, empty dashed tag over the hero, doctor's office, cafeteria benches, Brad's rumor bubble, hero stands on the bench "BRAD MADE IT UP!", next morning tag "1", Brad: 3 = mom, dog, goldfish). Open-loop script (loops.txt PASS). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, everyone has a NUMBER over their head… except me 🔢 #shorts
+**Caption:** In this town, everyone has a number over their head that shows how many people like them… except me 🔢 Huge number, or no number at all? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** What number would be over YOUR head right now? 🔢👇
+vidIQ postId 71da3b65-b650-4e11-8751-e12ee04f49e8 (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later trig_01LBCktYsLFLeQ54pbUoJye4).
+
+### 54. In This Town ep.38: your heart beats out loud when you like someone… except mine (complete story, 93.5 s) — 6:30 pm
+**File:** `54_itt_heart.mp4`. Source: `shorts/54-itt-heart/` + `pipeline/blox/itt_heart.js` (2D lub-dub hearts with THUMP pops synced to heartbeat SFX, grey silent heart over the hero, mailman + bakery lady, Grandpa + Mrs. Rose, hallway "HEY, ROCK!", Brad's microphone plan, dance blackout with one heartbeat in the dark, it's Mia, "MIA, I LIKE YOU." bubble, his heart finally beats, car alarms on the street). Open-loop script (loops.txt PASS). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, your heart beats OUT LOUD when you like someone… except mine 💓 #shorts
+**Caption:** In this town, when you like someone, your heart beats out loud… except mine 💓 Would you want yours loud or silent? 👇 #viral #trending #inthistown #roblox #animation #story
+**Pinned comment (add by hand):** Your heart beats out loud for your crush. Who would hear it first? 💓👇
+vidIQ postId 235e19f0-a3e4-4cac-b894-780b95f37e38 (TikTok + Instagram timed 6:30; YouTube published at 6:30 by send_later trig_019J6tyjhxUwQZM9VXtBnDYo).
+
 ## Thu Dec 10, 2026 (nightly autopilot)
 ### 53. In This Town ep.37: I swapped bodies with my principal (standalone sequel of the sneeze swap, complete story, 88.2 s) — 12:30 pm
 **File:** `53_itt_principal.mp4`. Source: `shorts/53-itt-principal/` + `pipeline/blox/itt_principal.js` (hallway sneeze + swap orbs, chest name tags ME / PRINCIPAL showing who is inside, real 3D mustache, pepper + feather tries, principal's office PA announcement, pizza cafeteria chant, "RULE 14" detention, front steps talk, feather on the nose, NOBODY EATS ALONE, Brad swaps with the class hamster). Voice: free ITT clone v2. Music: Numbers.

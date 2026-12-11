@@ -2,7 +2,7 @@
 
 Fresh workspace (about 5 min):
 1. `mkdir -p ~/blox && cp -r pipeline/blox/* ~/blox/ && cd ~/blox && npm init -y && npm i three@0.187.0 @fontsource/nunito @fontsource/inter`
-2. `python3 -m venv ~/cb && . ~/cb/bin/activate && pip install chatterbox-tts "setuptools<81" soundfile faster-whisper scipy`
+2. `python3.11 -m venv ~/cb && . ~/cb/bin/activate && pip install chatterbox-tts "setuptools<81" soundfile faster-whisper scipy`
 3. `mkdir -p ~/vc && cp assets/voice/itt_ref2.wav ~/vc/ref2.wav` (clean ITT narrator reference, raw pitch about 182 Hz)
 4. `python3 -m http.server 8767 &` in ~/blox
 

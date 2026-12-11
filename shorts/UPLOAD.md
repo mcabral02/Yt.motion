@@ -15,6 +15,7 @@ Links: YouTube https://www.youtube.com/watch?v=MPzvWJLdTIc · TikTok https://www
 **Caption:** In this town, when you like someone, your heart beats out loud… except mine 💓 Would you want yours loud or silent? 👇 #viral #trending #inthistown #roblox #animation #story
 **Pinned comment (add by hand):** Your heart beats out loud for your crush. Who would hear it first? 💓👇
 vidIQ postId 235e19f0-a3e4-4cac-b894-780b95f37e38 (TikTok + Instagram timed 6:30; YouTube published at 6:30 by send_later trig_019J6tyjhxUwQZM9VXtBnDYo).
+Links: YouTube https://www.youtube.com/watch?v=3Gru-JuIOvM · TikTok https://www.tiktok.com/@curio.create/video/7718192830170090772 · Instagram https://www.instagram.com/reel/Dg06dvyt6JJ/
 
 ## Thu Dec 10, 2026 (nightly autopilot)
 ### 53. In This Town ep.37: I swapped bodies with my principal (standalone sequel of the sneeze swap, complete story, 88.2 s) — 12:30 pm

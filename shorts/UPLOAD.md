@@ -1,5 +1,26 @@
 # Upload sheet
 
+## Sun Dec 13, 2026 (nightly autopilot, Dec 12 run)
+### 58. In This Town Compilation #1 (long-form, 12 episodes, 16:31) — 11:00 am
+**File:** not in curio.upload (232 MB, over GitHub's 100 MB limit): uploaded to vidIQ straight from the workspace (vidiq_video_upload localFile, uploadId 946ab6c3-b3c9-4196-b962-f5b00454500c). Build: `shorts/compilation1_build.sh` (1920x1080, episode centered on its blurred copy, whoosh at each start, crf 22).
+Episodes (best subs/1k first): rewind, hiccup, 9 PM, theme song, rain, sneeze, hair, pickles, soulmate, principal, wish, embarrassed. Chapters in the description; thumbnail = rewind close-up frame.
+**YouTube title:** In This Town Roblox Stories Compilation #1 (12 stories) 🏘️ (public, category 24)
+vidIQ postId 6616b2ce-7867-494b-9382-6563a1cbb233 (YouTube published at 11:00 by send_later trig_01WTRbMm9EMXvgKdorDh8mg1). TEST: compilation.
+
+### 59. In This Town ep.43: your breath spells what you really want… except mine (Christmas, complete story, 89.5 s) — 12:30 pm
+**File:** `59_itt_breath.mp4`. Source: `shorts/59-itt-breath/` + `pipeline/blox/itt_breath.js` (2D breath clouds beside each mouth spelling wishes, empty fog cloud for the hero, snowy street + falling snow, CRANE TOYS store on the square, PRICE x2 / x3, wish-list board + piggy banks, hero carrying a growing pile of toys, Crane breathes A NEW JOB, hero's first word: SOCKS). Open-loop script (loops.txt PASS). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, your breath spells what you REALLY want… except mine ❄️ #shorts
+**Caption:** In this town, when it's cold, your breath spells what you really want… except mine ❄️ So the toy store owner couldn't read me 😏 #viral #trending #inthistown #roblox #animation #christmas
+**Pinned comment (add by hand):** It's freezing outside. What would YOUR breath spell right now? ❄️👇
+vidIQ postId 916b942f-4d50-4aa7-9144-a0c6f174b221 (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later trig_01WABsZ3GTemijFdmqazmGYq).
+
+### 60. In This Town ep.42: everyone hears your thoughts… so Christmas has NO surprises (Christmas sequel of the thoughts breakout, complete story, 100.3 s) — 6:30 pm
+**File:** `58_itt_xmas_thoughts.mp4`. Source: `shorts/58-itt-xmas-thoughts/` + `pipeline/blox/itt_xmas.js` (snowy street + 2D falling snow, thought bubbles, LOCKED bubble over the hero, Christmas tree + gifts living room, garage with the red bike, BIKE/GARAGE loud bubbles, side-view Christmas Eve dinner, "don't think about a pink elephant", pink PINK ELEPHANT bubbles everywhere, Grandpa's elephant in a hat, Christmas-morning bike reveal, Mia asks Santa for a pink elephant). Open-loop script (loops.txt PASS). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, everyone hears your thoughts… so Christmas has NO surprises 🎄 #shorts
+**Caption:** In this town, everyone hears your thoughts… so nobody has EVER been surprised at Christmas 🎄 Until I said 3 words at dinner 🐘 #viral #trending #inthistown #roblox #animation #christmas
+**Pinned comment (add by hand):** Christmas dinner, everyone can hear your thoughts. What's the ONE thing you'd be trying not to think? 🐘👇
+vidIQ postId 1d1a96a9-2dae-45d3-9c1e-04753178d1fb (TikTok + Instagram timed 6:30; YouTube published at 6:30 by send_later trig_01QwU5ozZkDWGVsuuU2ACaRw).
+
 ## Fri Dec 11, 2026 (nightly autopilot)
 ### 55. In This Town ep.39: everyone has a number over their head… except me (complete story, 80.9 s) — 12:30 pm
 **File:** `55_itt_number.mp4`. Source: `shorts/55-itt-number/` + `pipeline/blox/itt_number.js` (2D number tags over every head, live countdown 9,000 -> 2 on the spoken words, empty dashed tag over the hero, doctor's office, cafeteria benches, Brad's rumor bubble, hero stands on the bench "BRAD MADE IT UP!", next morning tag "1", Brad: 3 = mom, dog, goldfish). Open-loop script (loops.txt PASS). Voice: free ITT clone v2. Music: Numbers.

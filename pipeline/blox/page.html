@@ -11,7 +11,7 @@ await document.fonts.load('900 80px Nunito'); await document.fonts.load('900 80p
 const ep = await import('./' + (q.get('ep') || 'sample.js'));
 const gl = document.getElementById('gl'), out = document.getElementById('out'); out.width = W; out.height = H;
 const ctx = out.getContext('2d'); const opt = {}; for (const k of ['ao','msaa','shadow']) if (q.has(k)) opt[k] = k==='ao' ? q.get(k)!=='0' : +q.get(k);
-const S = ep.build(gl, W, H, opt);
+const S = await ep.build(gl, W, H, opt);
 window.DURATION = ep.DURATION; window.FPS = ep.FPS;
 window.shot = (t, caps = true) => { S.frame(t); ctx.drawImage(gl, 0, 0); if (caps && S.captions) S.captions(ctx, t); window.lastCheck = S.check ? S.check(t) : []; return out.toDataURL('image/jpeg', 0.92); };
 window.ready = true;

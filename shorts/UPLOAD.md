@@ -1,5 +1,20 @@
 # Upload sheet
 
+## Mon Dec 14, 2026 (nightly autopilot, Dec 13 run)
+### 61. Zack D. 3D: why beavers build dams (user's special request, realistic beaver built in Blender, 48 s) — 12:30 pm
+**File:** `61_zd_beaver.mp4`. Source: `shorts/61-zd-beaver/` (script, loops, build_beaver.py = Blender metaball beaver -> GLB, assemble_bv.py, sound.py) + `pipeline/blox/beaver.js` (solid river diorama with cut-away lodge + dam, shell-fur beaver, ice, food pile, speaker test, 850 m map) + `assets/models/beaver.glb`. Open-loop script (PASS). Voice: free Chatterbox default voice. Music: our own synth.
+**YouTube title:** Why beavers build dams (it's not what you think) 🦫 #shorts (public, category 27)
+**Caption:** Beavers don't build dams to stop water… they build them to DISAPPEAR 🦫 #viral #trending #shorts #animals #science #howitworks
+**Pinned comment (add by hand):** What would YOU build if you had to hide your house underwater? 🦫👇
+vidIQ postId c0097246-8deb-4f72-a5de-6d1baeeb499d (TikTok + Instagram timed 12:30; YouTube published at 12:30 by send_later trig_01TswpiWF4JFeGo4fPhRSrYE).
+
+### 62. In This Town ep.44: every snowman tells your secret… except mine (Christmas, complete story, 87.6 s) — 6:30 pm
+**File:** `60_itt_snowman.mp4`. Source: `shorts/60-itt-snowman/` + `pipeline/blox/itt_snowman.js` (talking snowmen with wobbling heads + amber shout bubbles, silent "..." snowman, CHRISTMAS SNOWMAN CONTEST plaza, judges, 1st-prize ribbon, Derek runs home, Mia's "I LIKE YOU", hero's snowman says FINALLY). Open-loop script (PASS). Voice: free ITT clone v2. Music: Numbers.
+**YouTube title:** In this town, every snowman tells your secret… except mine ☃️ #shorts
+**Caption:** In this town, every snowman tells the secret of the kid who built it… except mine ☃️ So I built HERS 🤫 #viral #trending #inthistown #roblox #animation #christmas
+**Pinned comment (add by hand):** Be honest… what secret would YOUR snowman shout? ☃️👇
+vidIQ postId bc688ce5-1625-4551-9178-9a12b53a1423 (TikTok + Instagram timed 6:30; YouTube published at 6:30 by send_later trig_015Crj3VbgYqcBRSk6TgERvb).
+
 ## Sun Dec 13, 2026 (nightly autopilot, Dec 12 run)
 ### 58. In This Town Compilation #1 (long-form, 12 episodes, 16:31) — 11:00 am
 **File:** not in curio.upload (232 MB, over GitHub's 100 MB limit): uploaded to vidIQ straight from the workspace (vidiq_video_upload localFile, uploadId 946ab6c3-b3c9-4196-b962-f5b00454500c). Build: `shorts/compilation1_build.sh` (1920x1080, episode centered on its blurred copy, whoosh at each start, crf 22).

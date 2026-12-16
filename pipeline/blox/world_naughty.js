@@ -179,8 +179,8 @@ export function build(gl, W, H, opt = {}) {
     hero.pose({ t, sit: 1, blink: autoBlink(t, 1), ...exprAt(t, eh), ...(eg ? mixPose(eg) : {}), talk: tk === 'h' ? 0.6 : 0 }); gpa.pose({ t, sit: 1, blink: autoBlink(t, 9), ...exprAt(t, gH), ...(gG ? mixPose(gG) : {}), talk: tk === 'g' ? 0.6 : 0 }); };
   shot(S0(8), day, (t) => { const b1 = MID(8, 0.3);
     if (t < b1) { const u = seg(t, S0(8), b1); place(hero, BNX - 0.1, BNZ - 0.92, -Math.PI / 2, 0.36); hero.pose({ t, sit: 1, blink: autoBlink(t, 1), ...exprAt(t, [[S0(8), 'sad']]), ...mixPose(gesture('slump', t, S0(8), 2)) });
-      place(gpa, BNX - 0.1 - (1 - u) * 1.6, BNZ + 0.92 + (1 - u) * 1.2, -Math.PI / 2 - (1 - u) * 0.8, 0.28 * u); gpa.pose({ t, sit: u, gait: 1 - u, dist: u * 1.8, blink: autoBlink(t, 9), ...exprAt(t, [[S0(8), 'neutral']]) });
-      label = 'GRANDPA LOU'; camLerp(day, t, S0(8), b1, V(BNX - 5.0, 1.4, BNZ + 2.0), V(BNX - 4.5, 1.4, BNZ + 1.6), V(BNX, 1.0, BNZ), V(BNX, 1.0, BNZ), 0.02); day.focus(5, 0.001); items(hero, gpa); }
+      place(gpa, BNX - 0.1 - (1 - u) * 0.5, BNZ + 0.92 + (1 - u) * 1.4, -Math.PI / 2 - (1 - u) * 1.2, 0.28 * u); gpa.pose({ t, sit: u, gait: 1 - u, dist: u * 1.8, blink: autoBlink(t, 9), ...exprAt(t, [[S0(8), 'neutral']]) });
+      label = 'GRANDPA LOU'; camLerp(day, t, S0(8), b1, V(BNX - 9.0, 1.15, BNZ + 0.6), V(BNX - 8.2, 1.15, BNZ + 0.5), V(BNX, 1.25, BNZ + 0.6), V(BNX, 1.25, BNZ + 0.4), 0.02); day.focus(5, 0.001); items(hero, gpa); }
     else { benchPair(t, [[b1, 'sad'], [MID(8, 0.75), 'confused']], null, [[b1, 'smug']], gesture('think', t, b1, D(8)), 'g'); say(gpa, 'WHAT DOES SANTA DO WITH HIS LIST?', t, b1 + 0.1);
       label = null; close(day, gpa, t, b1, S1(8) + 0.3, 2.9, 2.3, 0.45, 0.1); items(hero, gpa); } });
   // 9. "He makes it." "And then?"

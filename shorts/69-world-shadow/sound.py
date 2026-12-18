@@ -52,13 +52,6 @@ def bang(): t = t_(0.5); n = rnd.standard_normal(len(t)); return n * np.exp(-t *
 def stretch(d=0.8): t = t_(d); return np.sin(2 * np.pi * (220 + 260 * t / d) * t + 2 * np.sin(2 * np.pi * 11 * t)) * np.sin(np.pi * t / d) * 0.3
 def crunch(): t = t_(0.6); n = rnd.standard_normal(len(t)); return n * (np.sin(2 * np.pi * 40 * t) > 0.3) * np.exp(-t * 6) * 0.7
 def disco(d): t = t_(d); return (np.sin(2 * np.pi * 55 * t) * (np.sin(2 * np.pi * 2 * t) > 0.6)) * 0.4 + np.sin(2 * np.pi * 440 * t) * (np.sin(2 * np.pi * 4 * t) > 0.8) * 0.06
-for i in range(1, 14): add(max(0, S0(i) - 0.15), whoosh(0.45), 0.3)
-add(0.05, stretch(1.0), 0.45); add(0.1, mood(), 0.45); add(WT(0, "car", 0, 0.9), boing(), 0.4)
-add(WT(1, "lifted", 0, 0.5), stretch(1.0), 0.5); add(WT(2, "tiny", 0, 0.7), squeak(), 0.4); add(WT(2, "donut", 0, 0.8), boing(), 0.4)
-add(WT(3, "none", 0, 0.4), ding(), 0.35); add(WT(4, "mia", 0, 0.9), sting(), 0.45)
-add(S0(5), disco(D(5) + D(6) + D(7)), 0.35); add(WT(5, "floor", 0, 0.5), stretch(0.7), 0.45); add(WT(5, "chairs", 0, 0.8), stretch(0.7), 0.5)
-add(WT(6, "pop", 0, 0.2), gasp(), 0.3); add(WT(7, "gym", 0, 0.8), crowd(1.4), 0.3)
-add(WT(8, "like", 0, 0.8), shimmer(), 0.45); add(WT(9, "pop", 0, 0.1), bang(), 0.7); add(WT(9, "snack", 0, 0.7), crunch(), 0.6)
 def harp(): t = t_(1.6); return sum(np.sin(2 * np.pi * f * (t - k * 0.07)) * (t > k * 0.07) * np.exp(-np.maximum(0, t - k * 0.07) * 3) for k, f in enumerate((784, 988, 1175, 1568, 1976))) * 0.18
 def tap(): t = t_(0.08); return rnd.standard_normal(len(t)) * np.exp(-t * 90) * 0.8
 def horn(d=0.8): t = t_(d); return (np.sign(np.sin(2 * np.pi * 220 * t)) * 0.3 + np.sign(np.sin(2 * np.pi * 277 * t)) * 0.2) * np.sin(np.pi * t / d) ** 0.3 * 0.5

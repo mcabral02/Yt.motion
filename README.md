@@ -1,10 +1,11 @@
-# xplain.motion
+# Curio.Create
 
-Animated explainer Shorts, scripted, voiced, animated and captioned by Claude Code agents.
+Code and assets for the Curio.Create Shorts.
 
-- `pipeline/script.json`: the script (what gets said, scene by scene)
-- `pipeline/voice.py`: the narrator (free offline AI voice)
-- `pipeline/render.py`: the animator and captioner (draws frames, renders the video)
-- `pipeline/test3d.py`: first 3D (Blender) test
-- `setup.sh`: one-time install for a new workspace
-- `CLAUDE.md`: the channel's rules, read automatically by Claude in every session
+- `CLAUDE.md`: what the channel is and where the rules live
+- `pipeline/blox/`: the Worlds series (blocky 3D kit)
+- `pipeline/powers/`: the Powers series (wooden hero, power carousel)
+- `pipeline/premium2d/`: long-form 2D style
+- `shorts/`: the script and scene of every episode
+- `assets/`, `tools/`: music, voices, animation clips, helper tools
+- `archive/`: old versions, kept for reference

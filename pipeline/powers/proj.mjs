@@ -1,0 +1,3 @@
+import puppeteer from 'puppeteer-core'; import fs from 'node:fs';
+const b = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', headless: true, args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--no-sandbox', '--ignore-gpu-blocklist'] }); const p = await b.newPage(); await p.goto('http://localhost:8124/ep.html?w=270&h=480'); await p.waitForFunction('window.READY === true', { timeout: 180000 });
+const o = {}; for (let f = 312; f < 445; f++) o[f] = await p.evaluate(f => window.proj(f), f); fs.writeFileSync('proj.json', JSON.stringify(o)); await b.close(); console.log(o[380]);

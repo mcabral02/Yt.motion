@@ -1,0 +1,15 @@
+# Powers series kit
+
+Episode 1 (Time Control) is the working example. What to change for a new episode is in the project doc `pipeline/POWERS_SERIES.md`.
+
+## Run it
+1. In a work folder: copy this folder, `npm i three@0.175 puppeteer-core`, `pip install scikit-image scipy faster-whisper`.
+2. Put the audio in `aud/` (episode 1's is in `aud/ep01/`: a = "Spin the wheel", b = the power's name and promise, c = narration, c_words.json = word times).
+3. `python3 sculpt.py` writes `kidhead.json`.
+4. Serve the folder on port 8124, then `node proj.mjs` writes `proj.json` (where props sit on screen, for the labels).
+5. `bash epfull.sh` renders clean frames into `epfull/`. It resumes after an interruption. Paths inside point to `/home/claude/rick`: edit them.
+6. Render `text.html` with `render.mjs` into `final/`. This adds captions and labels and takes about 5 minutes for a whole episode.
+7. `python3 epsound.py` writes `ep_mix.wav`. Then mux with ffmpeg (`-crf 19`).
+
+## Speed
+About 50 minutes for 1,821 frames on two cloud CPUs. The Kaggle GPU path (`tools/kaggle/`) has not been tried with this kit yet: test it on 10 frames first, and fall back to the CPU if frames come out black.

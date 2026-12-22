@@ -15,7 +15,7 @@ Episode 1 (Time Control) is the working example. What to change for a new episod
 About 50 minutes for 1,821 frames on two cloud CPUs. The Kaggle GPU path (`tools/kaggle/`) has not been tried with this kit yet: test it on 10 frames first, and fall back to the CPU if frames come out black.
 
 ## The street set (`street.js`)
-Version 2, Dec 21, 2026: a regular, muted city street (brick, concrete, glass), no pedestrians, hero on the sidewalk, as the user asked. Append it to `ep.js` in place of the last line (`window.renderFrame = frame...`), then add `window.READY = true;`. It hides the lab, adds the street, the city from above and the Flight outfit (white and sky blue, wings on the chest).
+Approved Dec 21, 2026: a simple, muted city street (brick, concrete, glass) in plain matte materials, no cars, no pedestrians, little street furniture, hero on the sidewalk, as the user asked. Append it to `ep.js` in place of the last line (`window.renderFrame = frame...`), then add `window.READY = true;`. It hides the lab, adds the street, the city from above and the Flight outfit (white and sky blue, wings on the chest).
 - Shots: question on the sidewalk, take-off, flight over the rooftops (`setSt`).
 - `DIS.uLine` must be 999 outside the lab, or the hero suit dissolves above 9 units of height.
 - Render cost at 1080x1920 on 2 CPUs: about 2.7 s a frame; take-off frames cost five times more (motion blur).

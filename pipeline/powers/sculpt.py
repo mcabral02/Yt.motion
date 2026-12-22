@@ -62,10 +62,10 @@ def maskf(d):
     m=smax(m,Y-top,.012); m=smax(m,bot-Y,.012); m=smax(m,-(Z-.02),.012)
     return smax(m,-ell(AX,Y,Z,(EC[0],EC[1],EC[2]+.085),(.094,.077,.16)),.01)
 def hairf():
-    h=ell(X,Y,Z,(0,.655,-.07),(.375,.395,.42))
-    sw=ell(X,Y,Z,(.03,.93,.16),(.29,.115,.2)); h=smin(h,sw,.09)           # volume swept over the forehead
-    h=smin(h,ell(X,Y,Z,(-.17,.86,.24),(.13,.085,.1)),.07)
-    line=.755+.10*X*1.0-.05*np.cos(X*9)                                      # front hairline
+    h=ell(X,Y,Z,(0,.67,-.07),(.398,.43,.445))
+    sw=ell(X,Y,Z,(.03,.96,.17),(.325,.15,.225)); h=smin(h,ell(AX,Y,Z,(.225,.79,.13),(.135,.15,.15)),.06); h=smin(h,sw,.09)           # volume swept over the forehead
+    h=smin(h,ell(X,Y,Z,(-.16,.875,.25),(.16,.115,.12)),.07)
+    line=.742+.08*X-.045*np.cos(X*9)                                      # front hairline
     cut=np.where(Z>-.0, line-Y, -9.)
     side=(.50+.62*ss(-.12,.14,Z)*.45)-Y; back=.27-Y
     lower=np.where(Z<-.12, back+(side-back)*ss(-.3,-.12,Z), side)

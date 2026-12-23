@@ -1,0 +1,15 @@
+# ep02.js = the lab opening of ep.js (Flight wins) + street.js (set only) + flight.js (this episode)
+L=open('ep.js').read().split('\n'); lab='\n'.join(L[:572])
+i0=next(i for i,l in enumerate(L) if l.startswith("  ['TIME CONTROL'")); i1=next(i for i,l in enumerate(L) if l.startswith("  ['FLIGHT'"))
+i2=next(i for i,l in enumerate(L) if l.startswith("  ['INVISIBILITY'")); i6=next(i for i,l in enumerate(L) if l.startswith("  ['SUPER STRENGTH'")); i7=next(i for i,l in enumerate(L) if l.startswith("  ['SHRINKING'"))
+L2=L[:i0]+L[i1:i2]+L[i6:i7]+L[i2:i6]+L[i0:i1]+L[i7:572]; lab='\n'.join(L2)     # 0 FLIGHT, 1 SUPER STRENGTH (near miss) ... 5 stays X-RAY? checked below
+def rep(a,b,s,n=1):
+    assert s.count(a)>=1,a; return s.replace(a,b)
+lab=rep("FREEZE = sec(5.24)","FREEZE = 1e9",lab)
+lab=rep("wt = Math.min(t, FREEZE / FPS)","wt = t",lab)
+lab=rep("mix(vec3(y), col, 1.12)","mix(vec3(y), col, uSat)",lab); lab=rep("uPulse: { value: -1 } }","uPulse: { value: -1 }, uSat: { value: 1.12 } }",lab); lab=rep("uniform float uFlash, uCool, uPulse;","uniform float uFlash, uCool, uPulse, uSat;",lab)
+S=open('street.js').read().split('\n'); k=next(i for i,l in enumerate(S) if l.startswith('// ====') and 'sample' in l); st='\n'.join(S[:k])
+st=rep("LABK.forEach(o => { o.visible = false; });","",st); st=rep("sign: 'COFFEE'","sign: 'CURIO.CREATE CAFE'",st)
+st=rep("scene.add(new THREE.HemisphereLight('#cfe6ff', '#b59a7c', 1.15));","const hemiS = new THREE.HemisphereLight('#cfe6ff', '#b59a7c', 1.15); scene.add(hemiS);",st); st=rep("scene.environmentIntensity = 0.5; scene.fog = new","const FOGS = new",st)
+st=rep('{ mergeGeometries } = await','{ mergeGeometries, mergeVertices } = await',st); st=rep('gg.computeVertexNormals(); const m = new THREE.Mesh(gg, cloudM)',"gg.deleteAttribute('uv'); gg.deleteAttribute('normal'); const gs = mergeVertices(gg, 1e-3); gs.computeVertexNormals(); const m = new THREE.Mesh(gs, cloudM)",st)
+open('ep02.js','w').write(lab+'\n'+st+'\n'+open('flight.js').read()); print(len(L2))

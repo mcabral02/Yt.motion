@@ -22,3 +22,8 @@ Approved Dec 21, 2026: a simple, muted city street (brick, concrete, glass) in p
 - `street_sound.py` makes the sample's sound; `aud/street/` holds the question line.
 - The build also changes the grade's saturation in `ep.js` from 1.12 to 1.03: `mix(vec3(y), col, 1.12)`.
 - Layout: the hero's sidewalk is y = 0 and x -1.9 to 1.3; the road is y = -0.1 and x 1.35 to 5.35.
+
+## Lettering (changed Dec 23, 2026, user: "less comics like, still captivating but still educative looking")
+- Poppins (`font/poppins-800.woff2` captions, `poppins-700.woff2` labels, open licence). Sentence case, no comic outline, no 3D letters, no bursts.
+- Plain words are white and slide up. Key words (`FX`) sit on a colour marker that wipes in; colour carries the meaning (gold = idea, blue = air/cold, red = danger, purple = the power).
+- Labels are navy plates: `chip`, `panel`, `dial`, `bar`, `thermo`, and `question(te, rows)` for the big opening question, all in `text.js`. An episode's HUD file only calls them. Write label text in sentence case ("Wind speed", not "WIND SPEED!"). No "BONK!" style stickers.

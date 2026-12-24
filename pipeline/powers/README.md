@@ -1,6 +1,6 @@
 # Powers series kit
 
-Episode 1 (Time Control) is the working example. What to change for a new episode is in the project doc `pipeline/POWERS_SERIES.md`.
+**Start a new episode from `ep03/`** (newest template; its README lists the order and the reusable parts). Episode 1 (Time Control) is explained below. What to change for a new episode is in the project doc `pipeline/POWERS_SERIES.md`.
 
 ## Run it
 1. In a work folder: copy this folder, `npm i three@0.175 puppeteer-core`, `pip install scikit-image scipy faster-whisper`.

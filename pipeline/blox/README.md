@@ -17,3 +17,10 @@ sound.py (itt_music + voicefirst ITT_MIX v2, music ~8 dB louder) -> mux + upscal
 Music: assets/music/numbers_temporex.mp3 (private repo only).
 
 Voice v2 (2026-11-30): gen_voice.py voices up to 3 sentences per take and applies ONE constant x1.093 lift; never per-line pitch fixes.
+
+## New in World #61 (`world_thoughts.js`)
+- `cloud()` thought bubbles: white = someone at the table, navy with a cyan glow = the thought without an owner, gold = the good ones.
+- `lens(stage, fov)`: 58-60 for a whole table or five people in a portrait frame, 46 for a close-up with a bubble above it, 40-42 otherwise. Turn seated people about 0.75 towards the camera so their faces show.
+- Interiors have no wall behind the camera: add one (window, pictures, logo) when a shot looks back, or the background is plain sky.
+- `tsheet.sh <ep> <name>` makes a labelled contact sheet of 80 stills in about 2 minutes on the CPU.
+- A full contact sheet next to the voice job can run out of memory. Voice takes are cached, so wrap `gen_voice.py` in a retry loop.

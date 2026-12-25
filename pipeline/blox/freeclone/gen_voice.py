@@ -31,6 +31,10 @@ RAW = float(os.environ.get('ITT_RAW', 0)) or fingerprint(REF)['pitch']   # locke
 print('locked raw pitch', RAW, flush=True)
 
 GAIN = {}
+# 2026-12-24: takes are judged with pyin (median pitch). The old autocorrelation guess called 209 Hz '-0.6 st' and 159 Hz '-1.3 st'.
+def pyin(f):
+    import librosa
+    p, _, _ = librosa.pyin(load(f, 16000), fmin=80, fmax=400, sr=16000); return float(np.nanmedian(p))
 def take(i, k, l):
     f = f'{out}/c{i:02d}_{k}.wav'
     if not os.path.exists(f):
@@ -62,14 +66,14 @@ def cuts(f, idx):
     ww = [(w.start, w.end) for s_ in segs for w in s_.words]
     env = np.convolve(np.abs(x), np.ones(320) / 320, 'same')
     def quiet(a, b):                       # quietest 10 ms point between a and b
-        ia, ib = int(a * 16000), max(int(b * 16000), int(a * 16000) + 1); return (ia + int(np.argmin(env[ia:ib]))) / 16000
+        ia = min(max(int(a * 16000), 0), len(env) - 2); ib = min(max(int(b * 16000), ia + 1), len(env)); return (ia + int(np.argmin(env[ia:ib]))) / 16000
     out, c = [], 0
     for k in range(len(idx) - 1):
         c += words[k]
         if len(ww) == sum(words): out.append(quiet(ww[c - 1][1], ww[c][0]))
         else:                              # fallback: quietest point near the length-proportional guess
             g = len(x) / 16000 * sum(len(lines[j]) for j in idx[:k + 1]) / sum(len(lines[j]) for j in idx)
-            out.append(quiet(g - 0.6, g + 0.6))
+            out.append(quiet(max(0.3, g - 0.6), max(0.5, g + 0.6)))
     return out
 
 parts = [None] * len(lines)
@@ -77,7 +81,7 @@ for ci, idx in enumerate(chunks):
     text = ' '.join(lines[j] for j in idx); best = None
     for k in range(TAKES):
         f = take(ci, k, text)
-        fp = fingerprint(f); st = 12 * np.log2(max(fp['pitch'], 1) / RAW)
+        fp = {'pitch': pyin(f), 'dur': len(load(f)) / 24000}; st = 12 * np.log2(max(fp['pitch'], 1) / RAW)
         dur_ok = 0.25 * len(text.split()) < fp['dur'] < 1.0 + len(text) * 0.11      # catch runaway / swallowed takes
         score = abs(st) + (0 if dur_ok else 10)
         if best is None or score < best[0]: best = (score, f, st)

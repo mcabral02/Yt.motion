@@ -10,10 +10,10 @@ function hud(f) { const te = f / FPS - C0, cut = (a, b) => te > a && te < b;
   if (cut(19.3, 21.05)) gbars(H * 0.12, pop(te, 19.35), [['Water in your body', 0.6 * ease((te - 19.5) / 0.7), CYAN, `${Math.round(60 * ease((te - 19.5) / 0.7))}%`]]);
   if (cut(21.1, 23.7)) chip(W * 0.5, H * 0.12, te > 22.6 ? 'Same trick as the straw' : 'Water bends light', 'hot', te > 22.6 ? 54 : 62, pop(te, te > 22.6 ? 22.6 : 21.15));
   if (cut(25.0, 28.7)) { const b = te > 27.45; chip(W * 0.5, H * 0.12, b ? 'Fire!' : te > 26.0 ? 'All the sunlight in one spot' : 'Your head = a lens', b ? 'red' : 'hot', b ? 84 : te > 26 ? 50 : 60, pop(te, b ? 27.45 : te > 26 ? 26.0 : 25.05)); }
-  if (cut(28.95, 31.75)) { const n = lerp(1.33, 1.0, ease((te - 29.3) / 1.4)); gbars(H * 0.125, pop(te, 29.0), [['How much you bend light', (n - 1) / 0.36, CYAN, te > 30.65 ? 'Same as air' : n.toFixed(2)]]); }
+  if (cut(28.95, 31.75)) { const n = lerp(1.33, 1.0, ease((te - 29.3) / 1.4)); gbars(H * 0.125, pop(te, 29.0), [['Light bending', (n - 1) / 0.36, CYAN, te > 30.65 ? '1.00, like air' : n.toFixed(2)]]); }
   if (cut(35.5, 39.3)) { const b = te > 37.7; chip(W * 0.5, H * 0.105, b ? 'Light goes straight through' : te > 36.36 ? 'Eyes stop the light' : 'Light goes in', b ? 'red' : 'hot', 54, pop(te, b ? 37.7 : te > 36.36 ? 36.36 : 35.55)); if (te > 36.55) chip(W * 0.5, H * 0.17, b ? 'You see nothing' : 'You can see', b ? 'red' : 'ice', 54, pop(te, b ? 38.1 : 36.6)); }
   if (cut(40.45, 41.6)) chip(W * 0.5, H * 0.12, 'Eyes: visible again', 'ice', 58, pop(te, 40.5));
   if (cut(42.55, 44.4)) chip(W * 0.5, H * 0.12, 'You: 99% invisible', 'ice', 60, pop(te, 42.6));
-  if (cut(50.95, 52.8)) { chip(W * 0.5, H * 0.105, 'One snowman', 'base', 60, pop(te, 51.0)); chip(W * 0.5, H * 0.172, 'One sandwich', 'hot', 60, pop(te, 51.9)); }
+  if (cut(50.95, 52.8)) { const b = te > 51.85; chip(W * 0.5, H * 0.088, b ? 'One lunch' : 'One snowman', b ? 'hot' : 'base', 62, pop(te, b ? 51.85 : 51.0)); }
   if (cut(55.6, 57.9)) question(te, [['Would you', 55.68], ['still pick it?', 56.0, 'hot']], H * 0.115);
 }

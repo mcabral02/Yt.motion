@@ -10,7 +10,7 @@ Fresh workspace (about 5 min):
 4. `python3 -m http.server 8767 &` in ~/blox
 
 Episode: script.txt (one sentence per line, no audio tags) ->
-`ITT_RAW=182 python freeclone/gen_voice.py script.txt v1 <long-gap line idx>` ->
+`ITT_RAW=200 ITT_REF=/root/vc/ref2.wav python freeclone/gen_voice.py script.txt v1 <long-gap line idx>` ->
 `python freeclone/align2.py v1 script.txt <ep>_timing.js` -> episode .js (copy the newest world_*.js) ->
 stills `python3 render.py ep.js 360 640 /tmp/st t1 t2 ...` -> render (two halves in parallel, START/END, EX='&ao=0&msaa=2', 720x1280) ->
 sound.py (itt_music + voicefirst ITT_MIX v2, music ~8 dB louder) -> mux + upscale to 1080x1920.
@@ -24,3 +24,9 @@ Voice v2 (2026-11-30): gen_voice.py voices up to 3 sentences per take and applie
 - Interiors have no wall behind the camera: add one (window, pictures, logo) when a shot looks back, or the background is plain sky.
 - `tsheet.sh <ep> <name>` makes a labelled contact sheet of 80 stills in about 2 minutes on the CPU.
 - A full contact sheet next to the voice job can run out of memory. Voice takes are cached, so wrap `gen_voice.py` in a retry loop.
+
+## New in World #62 (`world_present.js`)
+- `talker(c1, c2, s)`: a talking present (the lid is the mouth, frog eyes on top); drive it with `box(k, t, x, z, yaw, { open, talk, wide, half, shake, hop, lx, ly })`.
+- `makePuppy()` (exported): blocky puppy with walk, wag, tongue, blink; `pup(..., 'box' | 'peek' | 'free')` puts it in a gift box, peeking out, or loose.
+- `stamp('YES' | 'NO')`: big answer stamp. `missing()`: dashed outline where something should be.
+- `gen_voice.py` now measures pitch with pyin; aim for `ITT_RAW=200`.

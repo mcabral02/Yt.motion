@@ -110,7 +110,11 @@ function setIv(f) {
   bokeh.uniforms.focus.value = foc ? camera.position.distanceTo(tmp.set(...foc)) : camera.position.distanceTo(tmp.set(kid.position.x, kid.position.y + 1.1, kid.position.z + 0.1)); bokeh.uniforms.aperture.value = ap; grade.uniforms.uFlash.value = flash; }
 function setLab(f) { mode4('lab'); kid.visible = true; hs.scale.setScalar(HS); kid.position.set(-0.1, 0.05, 0.8); kid.rotation.set(0, 0, 0); body.position.set(0, 0, 0); body.rotation.set(0, 0, 0); EYES.forEach(({ ballE }) => { ballE.parent.scale.setScalar(1); ballE.position.z = 0; }); bokeh.uniforms.aperture.value = 0.0021; camera.fov = 39; setScene(f); }
 const FASTB = [[POOF, POOF + 0.45, 1]]; void FASTB;
-window.renderFrame = (f) => { const te = f / FPS - C0, open = f < OPEN - 5; let n = 1;
+// now and then one bad pixel (NaN) is smeared into a black block by the blur passes: spot it and draw the frame again 1/5 frame later
+const bcv = document.createElement('canvas'); bcv.width = 54; bcv.height = 96; const bcx = bcv.getContext('2d', { willReadFrequently: true });
+function blackK() { bcx.drawImage(out, 0, 0, 54, 96); const d = bcx.getImageData(0, 0, 54, 96).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i] + d[i + 1] + d[i + 2] < 6) n++; return n / 5184; }
+window.renderFrame = (f0) => { let u = ''; for (const o of [0, 0.2, -0.2, 0.35, -0.35]) { u = renderOne(f0 + o); if (DARK > 0 || blackK() < 0.01) break; console.warn('black block at', f0, o); } return u; };
+const renderOne = (f) => { const te = f / FPS - C0, open = f < OPEN - 5; let n = 1;
   if (open) { const v = Math.abs(carPos(f + 0.5) - carPos(f - 0.5)); n = v > 0.2 ? 5 : v > 0.09 ? 3 : (f >= T1 + 3 && f < T2 - 1) ? 3 : 1; } if (P.get('fast')) n = 1;
   for (let k = 0; k < n; k++) { const g = n > 1 ? f + (k / n - 0.5 + 0.5 / n) * 0.7 : f; if (open) setLab(g); else setIv(g); composer.render(); octx.globalAlpha = 1 / (k + 1); octx.drawImage(renderer.domElement, 0, 0); } octx.globalAlpha = 1;
   if (!open && DARK > 0) { const R = lerp(H * 0.75, 0, DARK), g = octx.createRadialGradient(W / 2, H * 0.45, Math.max(0, R * 0.55), W / 2, H * 0.45, Math.max(1, R)); g.addColorStop(0, `rgba(4,6,14,${0.96 * ease((DARK - 0.75) / 0.25)})`); g.addColorStop(1, `rgba(4,6,14,${0.985 * ease(DARK * 3)})`); octx.fillStyle = g; octx.fillRect(0, 0, W, H); }

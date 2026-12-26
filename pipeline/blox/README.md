@@ -30,3 +30,11 @@ Voice v2 (2026-11-30): gen_voice.py voices up to 3 sentences per take and applie
 - `makePuppy()` (exported): blocky puppy with walk, wag, tongue, blink; `pup(..., 'box' | 'peek' | 'free')` puts it in a gift box, peeking out, or loose.
 - `stamp('YES' | 'NO')`: big answer stamp. `missing()`: dashed outline where something should be.
 - `gen_voice.py` now measures pitch with pyin; aim for `ITT_RAW=200`.
+
+## New in World #63 (`world_basement.js`)
+- Sets: arrest wall with red and blue police light (`police(t)`), laundry basement with a sliding washing machine and a hidden door, comedy club (stage, curtain, string lights, seat cushions, back door).
+- `muffle(c, k)`: a pillow at the chest (0) or pressed on the mouth (1). `crowd(t, mood, k, {...})` poses up to 15 seated people at once. `bag`: paper-bag head on any character.
+- A SpotLight in this kit needs an intensity of about 7-10. 40-60 burns the picture white.
+- For a crowd from the stage, keep the camera at least 5 units from the first row and above 3, or one head fills the frame.
+- Voice: pick `ITT_RAW` AFTER looking at the takes. When most takes land near 185 Hz (the reference narrator is about 182), run the script again with `ITT_RAW=185`: takes are cached, and it picks the ones that match each other.
+- `sound.py` ends with a soft limiter (about -16 to -17 LUFS); without it a loud peak left the whole mix 4 dB too quiet.

@@ -1,15 +1,15 @@
-# Powers episode 5: Super Strength (newest template: start here). First episode of the CHAIN test
-Every fix causes the next problem, and at the end all the fixes together turn out to be something else (a forklift). The episode is `strength.js`.
+# Powers episode 6: Walking Through Walls (newest template: start here). Second CHAIN episode, first with the short lab opening
+Every fix causes the next problem, and he ends up as a coat hook next to a door. The episode is `walls.js`.
 
-Order: work folder with the whole kit + `ep02/` + `ep05/`; `python3 sculpt.py`; voice into `aud/ep05/` (a wheel, b power, c narration, d cold open); word times with `ep02/tw.py`; **`ep05/tighten.py`** shortens the pauses and lifts the tempo a little (67.4 s became 58.9 s, still one take); word times again; copy `ep05/ep05.html` and `ep05/text05.html` to the work folder; `python3 ep05/build.py`; stills with `ep05/still.sh`; `ep05/ep5full.sh` (setsid); `ep05/finish.sh` (text, sound, join).
+**New opening, no cold open:** `C0 = 3.35`, `OPEN = 113`. `warp()` in `walls.js` squeezes the old lab (spin 2.25 s, swap 1.26 s) and shows it until 3.6 s; `epsound06.py` has the same warp. Change both together.
 
-**Check for name clashes first**: the parts are joined into one file. `cp ep05.js x.mjs && node --check x.mjs` finds a name used twice in a second. The renderer now stops at the first page error instead of waiting for ten minutes.
+Order: work folder `/home/claude/rick` with the whole kit + `ep02/` + `ep04/` + `ep06/`; `python3 sculpt.py`; voice into `aud/ep06/` (a wheel, b power, c narration); word times with `ep02/tw.py`, then match them to the script (a small fix in the word list: "20" -> "twenty", "mid -air" -> "mid-air"); copy `ep06.html` and `text06.html` to the work folder; `python3 ep06/build.py`; stills with `ep06/still.sh`; `ep06/ep6full.sh` (setsid, resumable); `ep06/finish.sh`.
 
 New reusable parts:
-- **Park set** (`PK`): lawn with grass tufts, path, hedge, trees, a Curio.Create park sign, bench, a row of quiet buildings. `mode5('st')` shows it and hides the street.
-- **Toy car** (`CAR`, front looks to -x, `CK` = size) with a loose bumper (`BMP`). `carGround()` parks it, `carHeld()` puts it on his hands.
-- **Gear that adds up**: `gear(n)` shows the first n fixes (steel hands, weight, manhole shoes, frame, wheels). All of it hangs on `kid`, so it leans, sinks and rolls with him. `paintY(k)` paints it yellow.
-- `rig(x, z, turn, {pitch, roll, y})` tips him about his toes; `reach(i, [x,y,z])` makes an arm find a point; `earth()` clods, `sparks_5()`, `SPIN` spine drawn on top of the body.
-- When he looks to the right of the screen, a NEGATIVE head turn brings his face to the camera.
+- **See-through hero** (`GH` 0..1): the renderer draws the picture without him and with him and blends the two. No inner parts ever show. It doubles the render time of those frames (about 5 s each on two CPUs).
+- **Wall set** (`WS`): sidewalk, brick wall (`bBox` = bricks at world scale) with a door that swings, trees, buildings on three sides. `WL.position.z = -0.78` moves the wall back so he stays visible from the side.
+- **Falling through the ground** (`LY`, `layers(u)`), **the Earth with a slice cut out** (`EG`), `ripples()`, wrist switch (`swOn`), ruler, cracks, brick crumbs, coat and hat, bare feet (`FEET`), shoes that stay behind (`SHC`).
+- `fly(x, y, b)` flying pose, `run6()` run cycle, `walk()`.
+- A new capsule for the wheel is added in `build.py` (`blk['WALLS']`).
 
-Physics (calculated): car 1,500 kg = 3,300 lb, 20 times his 75 kg; its front half is about 1,800 lb; the car's middle is about 1.1 m in front of his toes, so about 3 tons (2,700 kg) half a metre behind him balances it; together 4.7 US tons, an Asian elephant is about 4.5; on two shoe soles (about 62 square inches) that is about 150 psi, far more than soft soil carries (about 10-15 psi); two steel discs 2 feet wide bring it down to about 10 psi; a lumbar vertebra of an average adult breaks at roughly 1 ton, and about 4.6 tons rest on his.
+Physics (calculated): wall 0.20 m + body 0.30 m = 0.5 m. Walking 1.4 m/s: 0.36 s inside, fall 0.6 m = 2 feet. Running 6.7 m/s (15 mph): 0.075 s, fall 2.7 cm = 1 inch. Free fall to the centre of the Earth without friction: about 19 minutes with the real density (21 with an even one), about 9.9 km/s = 22,000 mph there. Light passes through his eyes, so he can't see.

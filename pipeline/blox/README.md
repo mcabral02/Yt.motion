@@ -38,3 +38,12 @@ Voice v2 (2026-11-30): gen_voice.py voices up to 3 sentences per take and applie
 - For a crowd from the stage, keep the camera at least 5 units from the first row and above 3, or one head fills the frame.
 - Voice: pick `ITT_RAW` AFTER looking at the takes. When most takes land near 185 Hz (the reference narrator is about 182), run the script again with `ITT_RAW=185`: takes are cached, and it picks the ones that match each other.
 - `sound.py` ends with a soft limiter (about -16 to -17 LUFS); without it a loud peak left the whole mix 4 dB too quiet.
+
+## New in the future-kid episode (`world_kid.js`, Dec 27)
+- `makeWorld({ num: null })`: no WORLD stamp and no end card.
+- `ghost(c)` (exported): clean see-through characters. `c.fade({ all, body, arms, legs })` with 0..1 fades the whole body or one part.
+- `glasses3d()`: round glasses as a mesh, on a head or floating. `entry(x, wall, banner, doorColour, balloons)`: front hall with a door that opens. Kitchen, night living room, Mia's porch in the night town, a cat, clocks with `set(hour)`.
+- `lens()` in this file widens every angle by 19%: two people side by side need it.
+- **`run_seg.sh <ep.js> <folder> <frames>`**: renders in 5-second pieces and skips finished ones. A restart or a small fix costs one piece instead of the whole video. Use this instead of `run_ep.sh`.
+- `ksheet.sh`: labelled stills per sentence, about 1 second each.
+- Voice: chunks that stay too low after `SEED_OFF=37` can be regenerated one sentence at a time (`freeclone/patch_voice.py`). A sentence that starts with a quoted shout ("Nobody!") comes out in a deep voice; write it with a comma for the voice.

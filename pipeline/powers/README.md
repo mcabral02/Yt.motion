@@ -27,3 +27,6 @@ Approved Dec 21, 2026: a simple, muted city street (brick, concrete, glass) in p
 - Poppins (`font/poppins-800.woff2` captions, `poppins-700.woff2` labels, open licence). Sentence case, no comic outline, no 3D letters, no bursts.
 - Plain words are white and slide up. Key words (`FX`) sit on a colour marker that wipes in; colour carries the meaning (gold = idea, blue = air/cold, red = danger, purple = the power).
 - Labels are navy plates: `chip`, `panel`, `dial`, `bar`, `thermo`, and `question(te, rows)` for the big opening question, all in `text.js`. An episode's HUD file only calls them. Write label text in sentence case ("Wind speed", not "WIND SPEED!"). No "BONK!" style stickers.
+
+## When a renderer runs out of memory (Dec 27, 2026)
+Two Powers workers next to two Worlds workers used up the 8 GB: the browser lost its graphics context and wrote 199 black frames before anyone looked. `render_skip.mjs` now stops a worker at a lost context or at a frame under `MINKB` (40 KB at full size), and the loop in `ep07/ep7full.sh` starts a new one. Copy that loop for the next episode. Render the two videos one after the other: it takes the same total time.

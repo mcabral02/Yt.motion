@@ -11,5 +11,6 @@ function hud(f) { const te = f / FPS - C0, cut = (a, b) => te > a && te < b, Y =
   C(37.75, 39.1, 'Fix 3: wax', 'ice', 70); C(40.0, 41.14, 'Waterproof', 'ice', 68); C(41.75, 42.42, 'Grip: zero', 'red', 72);
   if (cut(43.5, 45.75)) { const n = [43.50, 43.92, 44.30, 44.68].filter(d => te > d).length; chip(W * 0.5, Y, n < 4 ? `Fix 4: +${n} leg${n > 1 ? 's' : ''}` : 'Fix 4: +4 legs', 'ice', 66, pop(te, [43.50, 43.92, 44.30, 44.68][n - 1])); } C(46.95, 48.25, 'Unstoppable', 'hot', 70);
   C(50.2, 50.9, 'Shell', 'hot', 76); C(51.15, 51.76, 'Six legs', 'hot', 72); C(52.1, 52.94, 'Sugar diet', 'hot', 70); C(54.8, 55.52, 'A bug', 'red', 96);
+  C(57.45, 59.08, 'Incoming: one slipper', 'red', 58);
   if (cut(60.4, 61.32)) question(te, [['Would you', 60.45], ['still pick it?', 60.68, 'hot']], H * 0.075);
 }

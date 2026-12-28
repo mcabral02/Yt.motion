@@ -157,6 +157,6 @@ function blackK() { bcx.drawImage(out, 0, 0, 54, 96); const d = bcx.getImageData
 window.renderFrame = (f0) => { let u = ''; for (const o of [0, 0.2, -0.2, 0.35, -0.35]) { u = renderOne(f0 + o); if (blackK() < 0.01) break; console.warn('black block at', f0, o); } return u; };
 const FAST = [[7.70, 7.95], [9.58, 9.80], [10.84, 11.3], [41.2, 42.4], [45.9, 48.2], [54.5, 54.85], [56.95, 57.9], [61.25, 61.6]];
 const renderOne = (f) => { const te = f / FPS - C0, open = f < OPEN - 5; let n = 1;
-  if (open) { const v = Math.abs(carPos(warp(f + 0.5)) - carPos(warp(f - 0.5))), w = warp(f); n = v > 0.2 ? 5 : v > 0.09 ? 3 : (w >= T1 + 3 && w < T2 - 1) ? 3 : 1; } else if (FAST.some(([a, b]) => te > a && te < b)) n = 2; if (P.get('fast')) n = 1;
+  if (open) { const v = Math.abs(carPos(warp(f + 0.5)) - carPos(warp(f - 0.5))), w = warp(f); n = v > 0.2 ? 5 : v > 0.09 ? 3 : (w >= T1 + 3 && w < T2 - 1) ? 3 : 1; } else if (FAST.some(([a, b]) => te > a && te < b)) n = te > 10.84 && te < 11.3 ? 5 : 2; if (P.get('fast')) n = 1;
   for (let k = 0; k < n; k++) { const g = n > 1 ? f + (k / n - 0.5 + 0.5 / n) * 0.7 : f; if (open) setLab(g); else setPw(g); octx.globalAlpha = 1 / (k + 1); composer.render(); octx.drawImage(renderer.domElement, 0, 0); } octx.globalAlpha = 1; return out.toDataURL('image/jpeg', 0.93); };
 window.NF = EPN; window.READY = true;

@@ -1,4 +1,4 @@
-# Powers episode 6: Walking Through Walls (newest template: start here). Second CHAIN episode, first with the short lab opening
+# Powers episode 6: Walking Through Walls. Second CHAIN episode, first with the short lab opening
 Every fix causes the next problem, and he ends up as a coat hook next to a door. The episode is `walls.js`.
 
 **New opening, no cold open:** `C0 = 3.35`, `OPEN = 113`. `warp()` in `walls.js` squeezes the old lab (spin 2.25 s, swap 1.26 s) and shows it until 3.6 s; `epsound06.py` has the same warp. Change both together.

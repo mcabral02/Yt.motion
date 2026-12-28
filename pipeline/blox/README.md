@@ -47,3 +47,11 @@ Voice v2 (2026-11-30): gen_voice.py voices up to 3 sentences per take and applie
 - **`run_seg.sh <ep.js> <folder> <frames>`**: renders in 5-second pieces and skips finished ones. A restart or a small fix costs one piece instead of the whole video. Use this instead of `run_ep.sh`.
 - `ksheet.sh`: labelled stills per sentence, about 1 second each.
 - Voice: chunks that stay too low after `SEED_OFF=37` can be regenerated one sentence at a time (`freeclone/patch_voice.py`). A sentence that starts with a quoted shout ("Nobody!") comes out in a deep voice; write it with a comma for the voice.
+
+## New in the one-dollar-lies episode (`world_lies.js`, Dec 28)
+- `money(c, from, to, t0, t, size)`: a live dollar counter over a head. It turns red, shakes and drops a "-$1" at `t0`. Speech bubbles move up by themselves when a counter is there.
+- Sets: our kitchen with a dinner table for three (`dinner(t, [from, to, when], moods, options)`), plates with pasta (`fill(0..1)`), soup pot, pizza boxes, cake; classroom; **a house front with a real window you can look through** and the houses across the street.
+- Seated people: `legsOf(c, false)` hides the legs under a table, because the blocky legs stick through the tabletop. Turn the body 0.6 further than the face and give the difference to `look`.
+- Hold something in both hands: `root.localToWorld(V(0, 1.02, 0.86))` times height / 2.34.
+- `freeclone/align3.py` replaces `align2.py`: numbers are heard as words and every word is matched, so captions and hits land on the word.
+- Check a cut between two sentences when `verify.py` flags one: the splitter can cut in the middle of a sentence.

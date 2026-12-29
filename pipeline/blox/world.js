@@ -8,6 +8,8 @@
 //   E.shot(t0, IN, (t) => { E.place(hero, 0, 0, 0); E.P(hero, t, [[t0, 'shock']], gesture('holdHead', t, t0, 1)); E.close(IN, hero, t, a, b); E.items(hero); });
 //   return E.finish({ reset: () => {...}, overlay: (ctx, t) => {...} });
 import { THREE, gesture, mixPose, exprAt, autoBlink, overlapCheck, drawWordCaptions, drawLogo, handheld, seg, lerp, clamp, backOut } from './kit.js';
+import { drawBubble, drawBadge, drawDelta, drawLabel } from './bubbles.js';
+export { drawBadge, drawDelta };
 export const V = (x, y, z) => new THREE.Vector3(x, y, z);
 
 export function makeWorld({ W, H, num, SENT, WORDS, VDUR, hot = [], cast = [], props = [], stages = [], DURATION }) {
@@ -22,6 +24,12 @@ export function makeWorld({ W, H, num, SENT, WORDS, VDUR, hot = [], cast = [], p
   E.sitOn = (c, x, z, yaw, seat = 0.45) => E.place(c, x, z, yaw, seat - 0.56 * E.SC(c));
   E.shoot = (stg, pos, look, t, hh = 0.03) => { stg.camera.position.copy(pos).add(handheld(t, hh)); stg.camera.lookAt(look); };
   E.camLerp = (stg, t, a, b, p0, p1, l0, l1, hh = 0.03) => { const k = seg(t, a, b); E.shoot(stg, p0.clone().lerp(p1, k), l0.clone().lerp(l1, k), t, hh); };
+  // ONE continuous take over several beats: keys = [[time, camera, look, fov?], ...]. Passes smoothly through every key without stopping; two keys with the same position = a hold.
+  E.path = (stg, t, keys, hh = 0.02) => { const n = keys.length; let i = 0; while (i + 2 < n && t >= keys[i + 1][0]) i++; const a = keys[i], b = keys[Math.min(i + 1, n - 1)], dt = Math.max(1e-6, b[0] - a[0]), u = clamp((t - a[0]) / dt), u2 = u * u, u3 = u2 * u;
+    const H = (f) => { const p = f(a), q = f(b), tan = (k) => { const l = keys[k - 1], m = keys[k], r = keys[k + 1]; if (!l || !r) return 0; const d0 = (f(m) - f(l)) / (m[0] - l[0]), d1 = (f(r) - f(m)) / (r[0] - m[0]); return d0 * d1 <= 0 ? 0 : 2 * d0 * d1 / (d0 + d1); }; return (2 * u3 - 3 * u2 + 1) * p + (u3 - 2 * u2 + u) * dt * tan(i) + (3 * u2 - 2 * u3) * q + (u3 - u2) * dt * tan(Math.min(i + 1, n - 1)); };
+    if (a[3]) { stg.camera.fov = H((k) => k[3] ?? a[3]); stg.camera.updateProjectionMatrix(); } const p = V(H((k) => k[1].x), H((k) => k[1].y), H((k) => k[1].z)), l = V(H((k) => k[2].x), H((k) => k[2].y), H((k) => k[2].z)); E.shoot(stg, p, l, t, hh); return p.distanceTo(l); };
+  // like E.shot, but the camera TRAVELS from where the previous shot ends instead of cutting. Same stage, and people and props must stand where they stood.
+  E.glide = (t0, stg, fn, dur = 0.7, arc = 0.25) => SH.push([t0, stg, fn, { dur, arc }]);
   E.headP = (c) => { const p = new THREE.Vector3(); c.head.getWorldPosition(p); p.y += 0.3 * c.root.scale.x * (c.height / 2.34); return p; };
   // close-up: camera d0 -> d1 from the face (+1.05 x height ratio, so heads never get cut), side = yaw offset from the face direction
   E.close = (stg, c, t, a, b, d0 = 3.0, d1 = 2.4, side = 0.35, dy = 0.1, hh = 0.03, ly = -0.3) => {
@@ -32,7 +40,7 @@ export function makeWorld({ W, H, num, SENT, WORDS, VDUR, hot = [], cast = [], p
   E.P = (c, t, e, g, seed = 1, extra = {}) => c.pose({ t, blink: autoBlink(t, seed), ...exprAt(t, e), ...(g ? mixPose(...[].concat(g)) : { idle: seed }), ...extra });
   E.inHand = (c, obj, dx = -0.62, dy = 0.9, dz = 0.5, tilt = 0) => { c.root.updateMatrixWorld(true); const sc = c.height / 2.34; obj.visible = true; obj.position.copy(c.root.localToWorld(V(dx * sc, dy * sc, dz * sc))); obj.rotation.set(tilt, c.root.rotation.y, 0); };
   E.spark = (obj, t, t0) => { if (t >= t0 && t < t0 + 0.6) sparks.push([obj, t0]); };
-  E.bub = (c, txt, t, t0, o = {}) => { if (t >= t0 && t < (o.end ?? 1e9)) bubs.push([c, txt, t0, o.col ?? '#0E1630', o.s ?? 1]); };
+  E.bub = (c, txt, t, t0, o = {}) => { if (t >= t0 && t < (o.end ?? 1e9)) bubs.push([c, txt, t0, o]); };
   E.say = (c, txt, t, t0, end, col) => E.bub(c, txt, t, t0, { end, s: 0.62, col });
   E.tag = (c, txt, col = '#FFB547') => tags.push([c, txt, col]);
   E.flow = (a, b, col = '#FFB547', kind = 'rings') => streams.push([a, b, col, kind]); // glowing stream from a's head to b's head
@@ -45,12 +53,16 @@ export function makeWorld({ W, H, num, SENT, WORDS, VDUR, hot = [], cast = [], p
     const R = stages[0].renderer;
     const clear = () => { cast.forEach((c) => { c.root.visible = false; c.root.scale.setScalar(1); c.root.rotation.set(0, 0, 0); }); props.forEach((o) => { o.visible = false; });
       items = []; sparks = []; bubs = []; tags = []; streams = []; E.label = null; E.flashA = 0; E.allow = []; if (reset) reset(); };
+    { const cuts = SH.filter((q) => !q[3]).length, end = DURATION ?? VDUR; E.stats = { cuts, glides: SH.length - cuts }; console.info(`CAMERA ${cuts} cuts, ${SH.length - cuts} glides, ${(end / cuts).toFixed(1)} s per take (cuts inside a shot function are not counted)`); }
+    let lblAge = 9; const at = (t) => { let i = 0; while (i + 1 < SH.length && t >= SH[i + 1][0]) i++; return i; }, run = (t) => { const i = at(t); E.stage = SH[i][1]; clear(); SH[i][2](t); return i; };
     return {
       frame(t) {
-        let i = 0; while (i + 1 < SH.length && t >= SH[i + 1][0]) i++;
+        run(t); { const L = E.label; lblAge = 9; if (L) { const has = (d) => { if (t - d < 0) return false; run(t - d); return E.label === L; }; if (t >= 0.6 && !has(0.6)) { let lo = 0, hi = 0.6; for (let k = 0; k < 6; k++) { const m = (lo + hi) / 2; if (has(m)) lo = m; else hi = m; } lblAge = lo; } } } // how long the label has been up; at t = 0 it is already there
+        const i = at(t), G = SH[i][3], ug = G ? (t - SH[i][0]) / G.dur : 1; let from = null; if (G && ug < 1 && i > 0 && SH[i - 1][1] === SH[i][1]) { run(SH[i][0] - 1e-4); run(SH[i][0] - 1e-4); const c = SH[i][1].camera; from = { p: c.position.clone(), q: c.quaternion.clone(), f: c.fov }; }
         E.stage = SH[i][1]; clear(); SH[i][2](t);              // pass 1 moves the camera, pass 2 lets face()/close() see it
         cast.forEach((c) => { if (c.root.parent !== E.stage.scene) E.stage.scene.add(c.root); });
         clear(); SH[i][2](t);
+        if (from) { const c = E.stage.camera, k = seg(ug, 0, 1), d = from.p.distanceTo(c.position), up = Math.sin(Math.PI * k) * G.arc * Math.min(1, d / 3); c.position.lerpVectors(from.p, c.position, k); c.position.y += up; c.quaternion.slerpQuaternions(from.q, c.quaternion, k); c.fov = lerp(from.f, c.fov, k); c.updateProjectionMatrix(); }
         R.toneMappingExposure = E.stage.expo ?? 1;
         const c = E.stage.camera, dir = new THREE.Vector3(); c.getWorldDirection(dir); E.stage.aim(c.position.clone().addScaledVector(dir, 6));
         E.stage.render();
@@ -65,13 +77,9 @@ export function makeWorld({ W, H, num, SENT, WORDS, VDUR, hot = [], cast = [], p
           ctx.restore(); }
         for (const [o, t0] of sparks) { const q = proj(o, 0.1); if (!q) continue; const u = clamp((t - t0) / 0.6); ctx.save(); ctx.globalAlpha = 1 - u; ctx.fillStyle = '#FFD23F'; for (let k = 0; k < 8; k++) { const a = k * 0.785, r = W * (0.03 + 0.09 * u); ctx.beginPath(); ctx.arc(q[0] + Math.cos(a) * r, q[1] + Math.sin(a) * r, W * 0.012 * (1 - u), 0, 7); ctx.fill(); } ctx.restore(); }
         for (const [o, txt, col] of tags) { const q = proj(o, -0.62 * (o.height / 2.34)); if (!q) continue; const p2 = proj(o, -1.62 * (o.height / 2.34)); if (!p2) continue; const u = Math.abs(p2[1] - q[1]); ctx.save(); const fs = clamp(u * 0.2, W * 0.038, W * 0.065); ctx.font = `900 ${fs}px Nunito`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; const w = ctx.measureText(txt).width + fs * 0.9, h = fs * 1.5; q[0] = clamp(q[0], w / 2 + W * 0.02, W * 0.98 - w / 2); if (Math.abs(q[1] - H * 0.62) < H * 0.05) q[1] = q[1] < H * 0.635 ? H * 0.565 : H * 0.685; ctx.fillStyle = col; ctx.strokeStyle = '#0b0f1e'; ctx.lineWidth = W * 0.007; ctx.beginPath(); ctx.roundRect(q[0] - w / 2, q[1] - h / 2, w, h, fs * 0.35); ctx.stroke(); ctx.fill(); ctx.fillStyle = '#0b0f1e'; ctx.fillText(txt, q[0], q[1] + fs * 0.05); ctx.restore(); }
-        for (const [o, txt, t0, col, sc] of bubs) { const q = proj(o, o.money ? 0.70 + 0.55 * (o.money.s ?? 1) : 0.55); if (!q) continue; const k = backOut(clamp((t - t0) / 0.22)); let fs = W * 0.085 * sc; ctx.save(); ctx.font = `900 ${fs}px Nunito`; const words = txt.split(' '); let lines = [txt]; if (ctx.measureText(txt).width > W * 0.5) { let l = ''; lines = []; for (const w of words) { if (l && ctx.measureText(l + ' ' + w).width > W * 0.42) { lines.push(l); l = w; } else l = l ? l + ' ' + w : w; } lines.push(l); }
-          const bw = Math.max(...lines.map((l) => ctx.measureText(l).width)) + fs * 0.9, bh = lines.length * fs * 1.05 + fs * 0.55, x = clamp(q[0], bw / 2 + W * 0.03, W * 0.97 - bw / 2), y = clamp(q[1] - bh / 2 - W * 0.05, H * 0.145 + bh / 2, H * 0.52);
-          ctx.translate(x, y); ctx.scale(k, k); ctx.rotate(0.03 * Math.sin(t * 3)); ctx.fillStyle = '#ffffff'; ctx.strokeStyle = '#0b0f1e'; ctx.lineWidth = W * 0.009; ctx.lineJoin = 'round'; const tx = clamp(q[0] - x, -bw * 0.3, bw * 0.3);
-          ctx.beginPath(); ctx.moveTo(tx - W * 0.03, bh / 2 - 3); ctx.lineTo(tx + (q[0] - x - tx) * 0.5, bh / 2 + W * 0.05); ctx.lineTo(tx + W * 0.03, bh / 2 - 3); ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.roundRect(-bw / 2, -bh / 2, bw, bh, fs * 0.45); ctx.stroke(); ctx.fill(); ctx.beginPath(); ctx.moveTo(tx - W * 0.026, bh / 2 - W * 0.012); ctx.lineTo(tx + W * 0.026, bh / 2 - W * 0.012); ctx.lineTo(tx, bh / 2 + W * 0.012); ctx.closePath(); ctx.fill();
-          ctx.fillStyle = col; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; lines.forEach((l, i) => ctx.fillText(l, 0, (i - (lines.length - 1) / 2) * fs * 1.05 + fs * 0.05)); ctx.restore(); }
+        { const taken = []; for (const [c, txt, t0, o] of bubs) { const q = proj(c, c.money ? 0.80 + 0.62 * (c.money.s ?? 1) : 0.62); if (q) drawBubble(ctx, W, H, { ...o, x: q[0], y: q[1], txt, t, t0, taken, top: E.label ? H * 0.145 : H * 0.06 }); } }
         if (overlayTop) overlayTop(ctx, t);
-        if (E.label) { const y = H * 0.1; ctx.save(); let fs = W * 0.062; ctx.font = `900 ${fs}px Nunito`; let w = ctx.measureText(E.label).width; if (w > W * 0.82) { fs *= W * 0.82 / w; ctx.font = `900 ${fs}px Nunito`; w = ctx.measureText(E.label).width; } w += W * 0.1; const h = fs * 1.85; ctx.fillStyle = 'rgba(14,22,48,0.85)'; ctx.beginPath(); ctx.roundRect(W / 2 - w / 2, y - h / 2, w, h, h / 2); ctx.fill(); ctx.fillStyle = '#FFB547'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(E.label, W / 2, y + h * 0.04); ctx.restore(); }
+        if (E.label) drawLabel(ctx, W, H, E.label, lblAge);
         if (E.flashA > 0) { ctx.fillStyle = `rgba(255,255,255,${E.flashA})`; ctx.fillRect(0, 0, W, H); }
         drawWordCaptions(ctx, W, H, t, WORDS, { hot });
         // WORLD #N stamp (first 0.7 s) and the catalogue card closing on the last line

@@ -9,10 +9,10 @@
 const q = new URLSearchParams(location.search), W = +(q.get('w') || 1080), H = +(q.get('h') || 1920);
 await document.fonts.load('900 80px Nunito'); await document.fonts.load('900 80px Inter');
 const ep = await import('./' + (q.get('ep') || 'sample.js'));
-const gl = document.getElementById('gl'), out = document.getElementById('out'); out.width = W; out.height = H;
+const gl = document.getElementById('gl'), out = document.getElementById('out'); const OS = +(q.get('os') || (W === 720 ? 1.5 : 1)); out.width = Math.round(W * OS); out.height = Math.round(H * OS); // text and bubbles are drawn at 1080x1920 even when the 3D is 720x1280
 const ctx = out.getContext('2d'); const opt = {}; for (const k of ['ao','msaa','shadow']) if (q.has(k)) opt[k] = k==='ao' ? q.get(k)!=='0' : +q.get(k);
 const S = await ep.build(gl, W, H, opt);
 window.DURATION = ep.DURATION; window.FPS = ep.FPS;
-window.shot = (t, caps = true) => { S.frame(t); ctx.drawImage(gl, 0, 0); if (caps && S.captions) S.captions(ctx, t); window.lastCheck = S.check ? S.check(t) : []; return out.toDataURL('image/jpeg', 0.92); };
+window.shot = (t, caps = true) => { S.frame(t); ctx.setTransform(OS, 0, 0, OS, 0, 0); ctx.imageSmoothingQuality = 'high'; ctx.drawImage(gl, 0, 0, W, H); if (caps && S.captions) S.captions(ctx, t); window.lastCheck = S.check ? S.check(t) : []; return out.toDataURL('image/jpeg', 0.92); };
 window.ready = true;
 </script></body></html>

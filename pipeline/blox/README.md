@@ -63,3 +63,12 @@ Voice v2 (2026-11-30): gen_voice.py voices up to 3 sentences per take and applie
 - Three stages (night, day, indoor) use a lot of memory: do stills only after the voice has finished, or the voice job is killed.
 - Too long by a few seconds? Align first, then speed the finished voice up by one constant (`atempo=1.045`) and divide every time in the timing file by it.
 - `tsh.sh`: stills at any list of times.
+
+## Bubbles and camera, redesigned Dec 29 (user: the text bubbles looked cheap and plain; more camera movement instead of cuts)
+- **`bubbles.js`** draws every speech bubble, counter and label. `E.bub`, `E.say` and `E.label` use it by themselves, so older episode code gets the new look. The bubble grows out of the speaker, the words pop in one by one, the outline breathes, and it shrinks back when `end` is given: **always pass `end`**, or it vanishes on the cut.
+- `E.bub(c, 'TEXT', t, t0, { end, col, s, mood })`. `col` = the speaker's own colour, the same all episode (me: default blue, Mom #1f7f74, Dex #e8622a, Mia #d8402f, Lou #3f8a45, Hart #5a6270). `mood` is found from the text (! = shout, ? = ask); 'whisper' and 'say' can be set. Keep it under about 5 words.
+- Counters: `drawBadge(ctx, { x, y, fs, pre: '$', from, to, u })` rolls to the new number, `drawDelta` throws the "-$1". Don't draw flat pills by hand in an episode any more; add new shapes to `bubbles.js`. `cloud()` in `world_thoughts.js` still has the old look: restyle it with `bubbles.js` before using it again.
+- Text is drawn at 1080x1920 even when the 3D is 720x1280 (`os` in `page.html`), so it is sharp.
+- **`E.path(stage, t, keys)`**: one continuous take. `keys = [[time, camera, look, fov], ...]`; it flows through every key and returns the focus distance. Write the beats of one place as ONE shot, with the acting on the same clock. Model: `world_lies_onetake.js`, sentences 12-14 (three old shots in one move of 12 s).
+- **`E.glide(t0, stage, fn, 0.7)`** instead of `E.shot`: the camera travels from where the last shot ended. Same stage, and people and props must already stand where they stood, or they jump.
+- Cut only for a new place, a jump in time, or a hit that needs the shock. In between: follow a person, move from a face to what they look at, push in on a reaction, pull back for a reveal. Keep moving all the time and arrive on the word. Check a path with stills at every key and halfway between them (nothing blocked, camera not through a wall or a person).

@@ -1,0 +1,18 @@
+// ---- Survival 1 HUD
+function thermoBig(x, y, h, u, k, txt) { if (k <= 0) return; const w = 58 * S; g.save(); g.translate(x, y); g.globalAlpha *= clamp(k); g.scale(lerp(0.9, 1, k), lerp(0.9, 1, k)); plate(w * 2.5, h + 170 * S, 44); g.fillStyle = '#2b3a66'; g.beginPath(); g.roundRect(-w * 0.30, -h / 2 - 20 * S, w * 0.60, h, w * 0.3); g.fill(); g.fillStyle = PAL.red[1]; g.beginPath(); g.arc(0, h / 2, w * 0.66, 0, TAU); g.fill(); const q = h * clamp(u); g.beginPath(); g.roundRect(-w * 0.30, h / 2 - 20 * S - q, w * 0.60, q, w * 0.3); g.fill(); for (let i = 0; i < 6; i++) { g.fillStyle = '#a9b6d8'; g.fillRect(w * 0.42, -h / 2 + i * h / 6.4, w * 0.34, 5 * S); } g.restore(); }
+function hud(f) { const te = f / FPS, cut = (a, b) => te > a && te < b, Y = H * 0.105, C = (a, b, w, p, px = 62, y = Y) => { if (cut(a, b)) chip(W * 0.5, y, w, p, px, pop(te, a)); };
+  if (te < 2.74) question(te + 0.3, [['Can you survive', 0.0], ['the hottest desert', 0.12, 'hot'], ['on Earth?', 0.24, 'hot']], H * 0.075);
+  if (cut(3.3, 6.18)) { const u = clamp((te - 3.4) / 1.5), v = Math.round(lerp(75, 177, ease(u))); chip(W * 0.44, Y, `Sand: ${v}°F`, u > 0.5 ? 'red' : 'hot', 74, pop(te, 3.3)); if (u >= 1) chip(W * 0.44, Y + 118 * S, '81°C', 'red', 48, pop(te, 4.9)); thermoBig(W * 0.885, H * 0.155, 250 * S, 0.12 + 0.86 * ease(u), pop(te, 3.3)); }
+  C(6.9, 8.1, 'Feet: medium rare', 'red', 60);
+  C(9.0, 9.94, 'Fix 1: long legs', 'ice', 66); if (cut(10.3, 12.38)) { chip(W * 0.5, Y, 'Up here: cooler', 'ice', 60, pop(te, 11.1)); chip(W * 0.5, H * 0.665, 'Down here: 177°F', 'red', 52, pop(te, 10.3)); } C(13.95, 15.0, 'Sinking', 'red', 72);
+  C(16.1, 17.78, 'Fix 2: snowshoe feet', 'ice', 60); C(18.2, 19.45, 'Walking on sand', 'ice', 62); C(20.0, 21.48, 'Sandstorm', 'red', 78); C(22.3, 23.8, te < 23.1 ? 'Eyes: full of sand' : 'Nose: full of sand', 'red', 58);
+  C(25.1, 26.0, 'Fix 3: two rows of lashes', 'ice', 54); C(26.7, 28.58, te < 27.46 ? 'Nostrils: open' : 'Nostrils: closed', te < 27.46 ? 'red' : 'ice', 64); C(30.5, 31.62, 'Lunch: gone', 'red', 70); C(32.1, 33.46, 'Food for miles: none', 'red', 58);
+  if (cut(34.95, 36.58)) { const v = te < 35.34 ? 25 : te < 35.94 ? 50 : 80; chip(W * 0.5, Y, `Fix 4: ${v} lb of fat`, 'ice', 62, pop(te, v === 25 ? 34.95 : v === 50 ? 35.34 : 35.94)); }
+  if (cut(37.2, 39.8)) { chip(W * 0.5, Y, te < 38.5 ? 'Fat traps your heat' : 'Overheating', 'red', 62, pop(te, te < 38.5 ? 37.2 : 38.5)); }
+  C(40.7, 43.46, te < 42.5 ? 'Fix 5: one lump' : 'Now the heat gets out', 'ice', te < 42.5 ? 66 : 56); C(44.6, 45.14, 'Water: zero', 'red', 70); C(46.2, 47.16, 'Fix 6: keep your sweat', 'ice', 58);
+  if (cut(47.9, 50.3)) { const u = ease((te - 48.0) / 1.9), v = Math.round(lerp(0, 7, u)); chip(W * 0.45, Y, `Body heat: +${v}°F`, v > 4 ? 'red' : 'hot', 66, pop(te, 47.9)); thermoBig(W * 0.885, H * 0.155, 250 * S, 0.30 + 0.62 * u, pop(te, 47.9)); }
+  C(50.8, 51.56, 'Water', 'ice', 84); if (cut(52.4, 55.16)) { const u = clamp((te - 52.45) / 1.95); chip(W * 0.5, Y, `${Math.round(30 * ease(u))} gallons`, 'ice', 78, pop(te, 52.4)); if (te > 53.9) chip(W * 0.5, Y + 122 * S, `${String(Math.round(13 * clamp((te - 53.9) / 0.6))).padStart(2, '0')}:00 minutes`, 'hot', 52, pop(te, 53.9)); }
+  C(55.5, 57.26, 'Desert: beaten', 'ice', 70); C(59.1, 60.3, 'Long legs', 'hot', 70); C(60.5, 61.28, 'Wide feet', 'hot', 70); C(61.45, 62.4, 'One big lump', 'hot', 70); C(64.45, 65.34, 'A camel', 'red', 96);
+  if (cut(66.8, 68.34)) question(te, [['Would you still', 66.8], ['want to survive?', 67.05, 'hot']], H * 0.075);
+  if (te >= 68.36) question(te - 68.36, [['Can you survive', 0.0], ['the hottest desert', 0.10, 'hot'], ['on Earth?', 0.20, 'hot']], H * 0.075);
+}

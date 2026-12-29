@@ -55,3 +55,11 @@ Voice v2 (2026-11-30): gen_voice.py voices up to 3 sentences per take and applie
 - Hold something in both hands: `root.localToWorld(V(0, 1.02, 0.86))` times height / 2.34.
 - `freeclone/align3.py` replaces `align2.py`: numbers are heard as words and every word is matched, so captions and hits land on the word.
 - Check a cut between two sentences when `verify.py` flags one: the splitter can cut in the middle of a sentence.
+
+## New in the walking-house episode (`world_house.js`, Dec 29)
+- `walker({ wall, roof, door, feet: 'sneaker' | 'slipper' })`: a house on two legs. `setH(house, x, z, turn, dist, up, { shut, open, glow })` drives it: `dist` moves the feet without sliding, `up` 0..1 makes it stand up, `shut` closes the blinds (sleeping eyes). `zzz(house, t)` makes the chimney snore.
+- `strip()`: two rows of lots, two roads and a park, built in the day and the night stage. Lots at `PX`, `MX`, `LX`; `lotB()` is the row across the road, which the sun doesn't reach, so it switches a fill light on.
+- `slip(c, colour)`: slippers on any character. `porch()`: chair, blanket and giant mug. A town map on the kitchen wall with a route that draws itself (`drawMap(k)`).
+- Three stages (night, day, indoor) use a lot of memory: do stills only after the voice has finished, or the voice job is killed.
+- Too long by a few seconds? Align first, then speed the finished voice up by one constant (`atempo=1.045`) and divide every time in the timing file by it.
+- `tsh.sh`: stills at any list of times.

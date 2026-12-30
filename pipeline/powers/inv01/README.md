@@ -12,3 +12,5 @@
 - Add `close=1` to the page address for a close-up of him.
 - `window.CRAB` gives the machine's functions to an episode file. A script that loads something with `await` must set `window.READY = false` first and `true` at the end.
 - **Time per frame on this CPU at 810x1440, one frame at a time:** about 28 s with 7 sub-frames, so about 4 s with one. At 1080x1920 with 7: 53 s. For a whole episode render at 810x1440 and scale up: one sub-frame for calm shots, 3 for spinning chains (7 only for the reveal). Do the sum before starting.
+
+**No eyelashes on Woody (user, Dec 30).** They came with the desert kit (`ep08/desert.js`), where he grew them to become a camel. Call `lashes(0, 0)` in every scene that uses that kit; its default draws the first row.

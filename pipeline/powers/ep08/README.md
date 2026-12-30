@@ -9,3 +9,5 @@ Order: work folder `/home/claude/rick` with the whole kit + `ep02/`, `ep06/`, `e
 Lessons: something fast needs 5-7 sub-frames, two look like a double exposure. Captions sit at 77% of the height, so aim the camera lower when feet matter.
 
 Facts: ground of 80.8 C in the Lut Desert (Zhao et al., BAMS, par.nsf.gov/biblio/10284611; the Sonoran Desert ties). Up to 80 lb of fat in a hump, two rows of lashes, closing nostrils, 30 gallons in 13 minutes (National Geographic, Arabian camel). Fat in one place keeps heat from being trapped, long legs keep the body off the hot ground (San Diego Zoo). Wide feet don't sink (Natural History Museum). Thirsty camels' body temperature swings 3.8 C = 7 F a day (PMC4270234).
+
+**When you reuse this kit: `lashes(0, 0)`.** The user doesn't want eyelashes on Woody (Dec 30); they belong to the camel story only.

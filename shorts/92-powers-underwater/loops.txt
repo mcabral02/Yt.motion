@@ -1,0 +1,11 @@
+O	So what would REALLY happen if you could breathe underwater?
+CO	You jump into a pool, and breathe in. And it works! But water holds thirty times less oxygen than air. Just to sit still, you need a whole bathtub of it. Every three minutes.
+CO	Your lungs can't pump that much. So you grow gills! But gills put all your blood right next to the water. And the water steals your heat. Even in a warm pool, you're freezing in three minutes.
+CO	So you grow a thick layer of fat. It helps, a little. But fat floats. And you pop up like a cork.
+CO	So you get a giant tail, to push yourself back down. But swimming that hard takes ten times more oxygen. So, ten times more water... and you're freezing again.
+CO	So you close the gills. For good. Now you're warm. You just can't breathe.
+CO	So you swim up, and take one big breath. Through a hole on top of your head.
+CO	But look at yourself. Fat. A tail. A blowhole.
+O	You're not a superhero. You're a whale.
+CO	And the worst part? Whales can't breathe underwater.
+C	So be honest. Would you still pick it?

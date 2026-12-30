@@ -75,3 +75,12 @@ Voice v2 (2026-11-30): gen_voice.py voices up to 3 sentences per take and applie
 - **`E.path(stage, t, keys)`**: one continuous take. `keys = [[time, camera, look, fov], ...]`; it flows through every key and returns the focus distance. Write the beats of one place as ONE shot, with the acting on the same clock. Model: `world_lies_onetake.js`, sentence 12 (calendar, table, face, burning bill in one move).
 - **`E.glide(t0, stage, fn, 0.7)`** instead of `E.shot`: the camera travels from where the last shot ended. Same stage, and people and props must already stand where they stood, or they jump.
 - Cut only for a new place, a jump in time, or a hit that needs the shock. In between: follow a person, move from a face to what they look at, push in on a reaction, pull back for a reveal. Keep moving all the time and arrive on the word. Check a path with stills at every key and halfway between them (nothing blocked, camera not through a wall or a person).
+
+## New in World #64 (`world_bandage.js`, Dec 30): the first one with one take per place and no bubbles
+- 12 camera takes for 82 s. Each `E.shot` is one `cam(stage, t, keys)` path (it widens every angle by 1.2, which two people side by side need). The acting runs on the same clock.
+- Twin bedroom with a **window you can fly through** (`bedroom(x, night)`), couch, front hall, a night street strip (bakery, house, school, gym) with **roofs you can stand on**.
+- `angel()`: `band(n)` = how many bandages, `flap`, `halo`; `A(t, point, yaw, face, gesture, {...})` puts her anywhere and draws her glow. Skateboard, sticky notes, cap bed, armour for Dex (`armour(helmet, knees, mattress)`).
+- Three.js sprites come out as black squares in this kit (the shading pass sees them as solid): draw glows in `overlay` instead.
+- Orange or peach clothes look like bare skin at night: Dex wears a stronger orange hoodie there.
+- `bsheet.sh out "sentence:fraction,... or seconds" columns w h`: labelled stills at about a third of a second each. Do one every 0.6 s before the final render; it shows where the camera passes through something.
+- `freeclone/patch_voice.py`: set the folder and script at the top. Measure each sentence first: a whole chunk can look fine while one sentence is 3 semitones low.

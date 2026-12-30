@@ -1,7 +1,7 @@
 # regenerate stubborn chunks in smaller pieces and pick the take closest to 185 Hz; writes sNN.wav like gen_voice.py
 import sys,os,subprocess,numpy as np,torch,torchaudio,librosa
 from chatterbox.tts import ChatterboxTTS
-torch.set_num_threads(2); D='/root/blox/v85'; L=[l.strip() for l in open('/home/claude/yt.motion/shorts/85-world-futurekid/script.txt') if l.strip()]
+torch.set_num_threads(2); D='/root/ep/bandage/v1'; L=[l.strip() for l in open('/root/ep/bandage/pscript.txt') if l.strip()]
 m=ChatterboxTTS.from_pretrained(device='cpu'); m.prepare_conditionals('/root/vc/ref2.wav',exaggeration=.5)
 for j in map(int,sys.argv[1:]):
     best=None

@@ -12,7 +12,7 @@ import { drawBubble, drawBadge, drawDelta, drawLabel } from './bubbles.js';
 export { drawBadge, drawDelta };
 export const V = (x, y, z) => new THREE.Vector3(x, y, z);
 
-export function makeWorld({ W, H, num, SENT, WORDS, VDUR, hot = [], cast = [], props = [], stages = [], DURATION }) {
+export function makeWorld({ W, H, num, SENT, WORDS, VDUR, hot = [], cast = [], props = [], stages = [], DURATION, endCard = true }) {
   const S0 = (i) => SENT[i][0], S1 = (i) => SENT[i][1], D = (i) => S1(i) - S0(i), MID = (i, f = 0.5) => S0(i) + D(i) * f;
   const WT = (i, pre, n = 0, f = 0.8) => { const h = WORDS.filter((w) => w.s >= S0(i) - 0.05 && w.s < S1(i) && w.w.toLowerCase().replace(/[^a-z']/g, '').startsWith(pre)); return h[n] ? h[n].s : MID(i, f); };
   const E = { S0, S1, D, MID, WT, cast, props, label: null, flashA: 0, allow: [], stage: stages[0] };
@@ -84,7 +84,7 @@ export function makeWorld({ W, H, num, SENT, WORDS, VDUR, hot = [], cast = [], p
         drawWordCaptions(ctx, W, H, t, WORDS, { hot });
         // WORLD #N stamp (first 0.7 s) and the catalogue card closing on the last line
         if (num && t < 0.7) { const a = 1 - seg(t, 0.5, 0.7); ctx.save(); ctx.globalAlpha = a; ctx.fillStyle = 'rgba(14,22,48,0.85)'; ctx.beginPath(); ctx.roundRect(W * 0.04, H * 0.008, W * 0.42, W * 0.1, W * 0.05); ctx.fill(); drawLogo(ctx, W * 0.09, H * 0.008 + W * 0.05, W * 0.075); ctx.font = `900 ${W * 0.048}px Nunito`; ctx.fillStyle = '#FFB547'; ctx.textBaseline = 'middle'; ctx.fillText('WORLD #' + num, W * 0.14, H * 0.008 + W * 0.053); ctx.restore(); }
-        { const te = S1(SENT.length - 1) - 0.1; if (num && t > te) { const u = backOut(clamp((t - te) / 0.45)); ctx.save(); ctx.translate(W / 2, H * 0.27); ctx.rotate(-0.08); ctx.scale(u, u); ctx.fillStyle = '#f4ecd8'; ctx.strokeStyle = '#0E1630'; ctx.lineWidth = W * 0.008; ctx.beginPath(); ctx.roundRect(-W * 0.27, -W * 0.16, W * 0.54, W * 0.32, W * 0.03); ctx.fill(); ctx.stroke(); drawLogo(ctx, -W * 0.15, 0, W * 0.15); ctx.fillStyle = '#0E1630'; ctx.font = `900 ${W * 0.05}px Nunito`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('WORLD', W * 0.09, -W * 0.05); ctx.fillStyle = '#e63946'; ctx.font = `900 ${W * 0.075}px Nunito`; ctx.fillText('#' + num, W * 0.09, W * 0.04); ctx.restore(); } }
+        { const te = S1(SENT.length - 1) - 0.1; if (num && endCard && t > te) { const u = backOut(clamp((t - te) / 0.45)); ctx.save(); ctx.translate(W / 2, H * 0.27); ctx.rotate(-0.08); ctx.scale(u, u); ctx.fillStyle = '#f4ecd8'; ctx.strokeStyle = '#0E1630'; ctx.lineWidth = W * 0.008; ctx.beginPath(); ctx.roundRect(-W * 0.27, -W * 0.16, W * 0.54, W * 0.32, W * 0.03); ctx.fill(); ctx.stroke(); drawLogo(ctx, -W * 0.15, 0, W * 0.15); ctx.fillStyle = '#0E1630'; ctx.font = `900 ${W * 0.05}px Nunito`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('WORLD', W * 0.09, -W * 0.05); ctx.fillStyle = '#e63946'; ctx.font = `900 ${W * 0.075}px Nunito`; ctx.fillText('#' + num, W * 0.09, W * 0.04); ctx.restore(); } }
       },
       check: (t) => overlapCheck(t, items, { camera: E.stage.camera, capY: 0.62, allow: E.allow }),
     };

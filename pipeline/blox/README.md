@@ -84,3 +84,12 @@ Voice v2 (2026-11-30): gen_voice.py voices up to 3 sentences per take and applie
 - Orange or peach clothes look like bare skin at night: Dex wears a stronger orange hoodie there.
 - `bsheet.sh out "sentence:fraction,... or seconds" columns w h`: labelled stills at about a third of a second each. Do one every 0.6 s before the final render; it shows where the camera passes through something.
 - `freeclone/patch_voice.py`: set the folder and script at the top. Measure each sentence first: a whole chunk can look fine while one sentence is 3 semitones low.
+
+## New in World #66 (`world_word.js`, Jan 1, 2027)
+- **`wordTag(c, 'HELP', { w, y, z })`**: a word as gold letter tiles on a chain around the neck. `tag.at(t, t0, big)` makes the tiles fly out of the mouth and click into place, `tag.on(t, hop)` shows it (hop 0..1 makes it jump), `tag.empty()` is the bare chain. Any spoken word can be a real object this way; the mailman's SUBSCRIBE is the ask.
+- Sets: snowy street by day with three houses (sun from the front: `sun: [-0.42, 0.66, 0.62]`, `expo 1.32`, or the fronts are dark), Lou's back yard with icy steps (`louStoop` + ice), Lou's room with Rose's picture and ten name plates, pizza place with a booth (`BOOTH` is hidden for the counter shot), classroom, kitchen with a cake, living room at midnight.
+- Both hands over the mouth: `MUTE` = arms `R: [-1.80, 0.78], L: [-1.80, -0.78]` with `selfOk`. Seated people show their soles to the camera: they are brown now, and a blanket covers Lou's legs.
+- Falling snow: keep it at least 2 units in front of the camera, or one flake fills the frame.
+- `wbs.sh out columns w h "times | sentence:fraction,... | every0.6"`: labelled stills of this episode (change the two file names at the top for the next one).
+- Render scripts need the system Python (`/usr/local/bin/python3`, it has Playwright); voice and sound need the venv in `~/cb`.
+- `freeclone/patch_voice.py`: a take can come back without a pitch (nan). Treat it as a bad take, or it is never replaced.

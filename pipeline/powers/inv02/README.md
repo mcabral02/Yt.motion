@@ -7,6 +7,7 @@
 
 **Reusable:** `makeFire()` = a burning well of any size as ONE shader plane (k strength, lift, lean; looks far better than puffs and costs nothing), `SKY` (black smoke lid that clears with `out` 0..1), `makeJet()` (jet blast, `wet` = storm of mist), `engine2()` jet engine, trolley, giant fan that melts, flatbed truck, well head that glows (`hotK`), cradle with cabin and water pipes on the tank, control box with cable, candle, fire helmet.
 **Lessons:** film the blast from the side, from behind the machine hides it. A tank must face us when the gun matters. The effects were 10 dB too loud at first: run `clar.py mix voice words.json` (speech band, per word) and aim for a median of 15 dB or more.
+**Render workers draw blocks of 60 frames each, so a part moved in one shot stays there in the next one a worker draws** (the cradle floated above the tank in 400 frames; stills in order never showed it). Everything that moves has to be put back in `reset()` (`build2.py` adds the list). Test with stills that jump back: first a drop shot, then later ones. Look at a contact sheet of the FINISHED frames before posting.
 **Layout:** he stands near z = 0 and faces the camera; the fire is at (0.55, -8.5), so it towers behind him.
 
 ## Facts (checked Jan 1, 2027)

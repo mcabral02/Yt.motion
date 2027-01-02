@@ -14,7 +14,7 @@ k=b.index("window.renderFrame = "); e=b.index("window.NF = 78;"); b=b[:k]+"windo
 # shared half of mine.js: helpers, army, smoke, reset
 L=m.split('\n'); i=next(k for k,x in enumerate(L) if x.startswith('// ---- cuts')); sh='\n'.join(L[1:i]).replace('/aud/inv1/','/aud/inv2/')
 sh=rep("LE(11) + 0.45","LE(12) + 0.75",sh)
-sh=rep("const ALLG = [","const ALLG = [...MORE, ",sh); sh=rep("function reset() {","function reset() { FD.visible = false; if (CAB) CAB.visible = false; TU.visible = false; FANB.children.forEach(o => { o.visible = true; }); TRU.scale.setScalar(1); canL.intensity = 0; cheeks(0); ",sh)
+sh=rep("const ALLG = [","const ALLG = [...MORE, ",sh); sh=rep("function reset() {","function reset() { FD.visible = false; if (CAB) CAB.visible = false; TU.visible = false; FANB.children.forEach(o => { o.visible = true; }); TRU.scale.setScalar(1); CRD.position.set(0, 0, 0); PIP.scale.setScalar(1); TRO.rotation.set(0, 0, 0); FAN.position.set(0, 0, 0); FANH.rotation.set(0, 0, 0); BOARD.rotation.set(0, 0, 0); canL.intensity = 0; cheeks(0); ",sh)
 i2=sh.index("// ---- helpers for the shots")
 ep=sh[:i2]+open('inv02/parts.js').read()+sh[i2:]+'\n'+open('inv02/big.js').read()
 # look: navy hoodie, red fire helmet with a comb and a brass badge, yellow scarf

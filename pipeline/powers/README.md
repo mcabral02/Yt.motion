@@ -1,6 +1,6 @@
 # Powers series kit
 
-**Survival episodes: `ep08/`.** **Start a new Powers episode from `ep10/`** (Powers 9, short opening, newest template; its README lists the order and the reusable parts; `ep09/` is Powers 8). Episode 1 (Time Control) is explained below. What to change for a new episode is in the project doc `pipeline/POWERS_SERIES.md`.
+**Machine videos: start from `inv02/`** (the fire tank, newest template). **Survival episodes: `ep08/`.** **Start a new Powers episode from `ep10/`** (Powers 9, short opening, newest template; its README lists the order and the reusable parts; `ep09/` is Powers 8). Episode 1 (Time Control) is explained below. What to change for a new episode is in the project doc `pipeline/POWERS_SERIES.md`.
 
 ## Run it
 1. In a work folder: copy this folder, `npm i three@0.175 puppeteer-core`, `pip install scikit-image scipy faster-whisper`.

@@ -133,7 +133,7 @@ add(WT(4, "plan", 0, 0.2) - 0.05, think(), 0.8); add(WT(4, "never", 0, 0.75) - 0
 q = WT(5, "to", 1, 0.33); add(q, whoosh(0.3), 0.4); steps(q, WT(5, "to", 2, 0.55), 3.6, 0.7); q = WT(5, "to", 2, 0.55); add(q, whoosh(0.3), 0.4); add(WT(5, "he", 0, 0.8) - 0.35, creak(), 0.9); add(WT(5, "questions", 0, 0.95), noS(), 0.3)
 # the sign
 h = WT(6, "happened", 0, 0.9); steps(S0(6) - 0.1, h - 0.25, 2.8, 0.6); add(h - 0.3, creak(), 1.3); add(h + 0.15, crack(), 0.7); s7 = S0(7); m = S0(8) + 0.08; add(s7, sting(), 0.5); n = t_(m - s7); add(s7, np.sin(2 * np.pi * np.cumsum(1250 - 850 * n / (m - s7)) / SR) * (n / (m - s7)) ** 0.7 * 0.16, 1.0); add(s7 + 0.1, gasp(), 0.5); [add(s7 + 0.5 * k, heart(), 0.8) for k in range(int((m - s7) / 0.5))]
-add(m, boomL(), 1.2); add(m, bang(), 0.9); add(m + 0.25, thud(), 0.5); add(m + 0.1, wind(1.2), 0.4); add(WT(8, "gus", 0, 0.35), birds(), 0.9); add(WT(8, "shoe", 0, 0.97), squeak(), 0.5); add(WT(8, "shoe", 0, 0.97) + 0.2, pop(), 0.5)
+add(m - 0.06, boomL(), 0.55); add(m - 0.06, bang(), 0.32); add(m + 1.0, wind(1.2), 0.3); add(WT(8, "gus", 0, 0.35), birds(), 0.9); add(WT(8, "shoe", 0, 0.97), squeak(), 0.5); add(WT(8, "shoe", 0, 0.97) + 0.2, pop(), 0.5)
 # not the bee
 add(WT(9, "sign", 0, 0.2), noS(), 0.3); be = WT(9, "bee", 0, 0.42); add(be - 0.9, buzzB(1.7), 1.0); add(be + 0.2, noS(), 0.3); me = WT(9, "meatball", 0, 0.68); add(me - 0.35, up(), 0.5); add(me + 0.35, noS(), 0.3); add(WT(9, "what", 0, 0.78), think(), 0.6)
 w = WT(10, "weeks", 0, 0.2); add(w - 0.1, rip(), 0.8); add(w + 0.1, ticking(1.2, 6), 0.35); add(WT(10, "forgot", 0, 0.45), chime(), 0.55); b = WT(10, "because", 0, 0.65); add(b, boing(), 0.6); f = WT(10, "funny", 0, 0.95); add(f - 0.4, giggle(1.3, 300, 7), 0.9); add(f - 0.3, giggle(1.3, 230, 6.2), 0.8)

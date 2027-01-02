@@ -93,3 +93,11 @@ Voice v2 (2026-11-30): gen_voice.py voices up to 3 sentences per take and applie
 - `wbs.sh out columns w h "times | sentence:fraction,... | every0.6"`: labelled stills of this episode (change the two file names at the top for the next one).
 - Render scripts need the system Python (`/usr/local/bin/python3`, it has Playwright); voice and sound need the venv in `~/cb`.
 - `freeclone/patch_voice.py`: a take can come back without a pitch (nan). Treat it as a bad take, or it is never replaced.
+
+## New in World #67 (`world_string.js`, Jan 2, 2027)
+- **`string(i, A, B, t, { sag, buzz, wav, floor })`**: a red string between two wrists as a real object: it hangs, lies slack on the floor, or goes tight and trembles. `loose(i, c, side, T, t)`: a string that falls from a wrist and trails on the floor with a frayed end. `wr(c, 'L' | 'R')` = the front of a wrist, `band(c, side)` = bracelet with a knot. Use it for leads, ropes, cables, balloons.
+- Sets: cafeteria with long tables and a lunch counter, school front with a giant sign that falls (`signAt(q)`; the ask), school bus, fire truck, snowy field with a collapsed bike shed whose last wall falls (`wall(t)`), bathroom stall with a door.
+- People at a table: `atTable()` hides the legs. Keep tabletops darker than #b0bfb9, or the lamps blow them out. A bright window behind a pale face washes the face out: move the window.
+- Props with a memory (the calendar page) need their state set in `reset` and in each shot, because every 5-second piece starts fresh.
+- Running people: give the camera path one key per half second of the run, or the camera gets ahead of the runner.
+- Voice: a sentence that starts with a quoted word ("Subscribe, said the sign") comes out 4-6 semitones low. "Subscribe was painted on the sign" works. `patch_voice.py` with 4 takes, alone in memory: about 20 s a take.

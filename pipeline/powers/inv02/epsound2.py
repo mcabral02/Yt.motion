@@ -42,4 +42,5 @@ for i_,q_ in enumerate((392,494,587,784,988)): bell(E(T(11,'big')+.06*i_),q_,.15
 # 12 candle
 ca=T(12,'candle'); t=x(.30); put(band(nz(len(t)),800,5000)*sin(np.pi*t/.30)**.7,E(ca-.28),.45); bells(ca+.05,(784,988,1319,1568),.10,.08,.8); sizzle(ca-.05,.5,.07)
 b=src.index("# soft music bed"); cc=src.index("FG=1.45"); exec(src[b:cc].replace('25.8<e<30.7',f'{c(21):.2f}<e<{c(23):.2f}'))
-c2=src.index("def load("); exec(re.sub(r"for s,at in\(.*?\):\n","for s,at in((load('aud/inv2/c.mp3',0,%f),0),):\n"%(EN+.5),src[c2:],count=1,flags=re.S).replace("ep02_mix.wav","inv2_mix.wav"))
+mix=np.tanh(mix*.50/.55)*.55*.86   # effects stay under the narrator: loud hits are rounded off, and words duck them harder (-11 dB)
+c2=src.index("def load("); exec(re.sub(r"for s,at in\(.*?\):\n","for s,at in((load('aud/inv2/c.mp3',0,%f),0),):\n"%(EN+.5),src[c2:],count=1,flags=re.S).replace("1-.55*d","1-.72*d").replace("ep02_mix.wav","inv2_mix.wav"))

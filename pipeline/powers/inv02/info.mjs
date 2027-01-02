@@ -1,0 +1,4 @@
+// writes inv02/NF (number of frames) and inv02/cuts.json (cut times), needed by the text layer and the sound
+import puppeteer from 'puppeteer-core'; import fs from 'node:fs';
+const b = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', headless: true, protocolTimeout: 900000, args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--no-sandbox', '--ignore-gpu-blocklist'] }); const p = await b.newPage(); await p.setViewport({ width: 90, height: 160 });
+await p.goto('http://localhost:8124/inv2ep.html?w=90&h=160', { waitUntil: 'load', timeout: 600000 }); await p.waitForFunction('window.READY === true', { timeout: 600000 }); const r = await p.evaluate(() => ({ NF: window.NF, C: window.CUTL })); fs.writeFileSync('inv02/NF', String(r.NF)); fs.writeFileSync('inv02/cuts.json', JSON.stringify(r.C.map(x => +x.toFixed(3)))); console.log(r.NF, r.C.map(x => x.toFixed(2)).join(' ')); await b.close();
